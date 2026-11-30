@@ -4,7 +4,7 @@
     "name": "Ressonância Magnética",
     "icon": "mri",
     "short_description": "Já em operação em Maracanaú. Exame de alta definição, sem radiação, para crânio, coluna, articulações e pelve.",
-    "description": "A ressonância magnética utiliza campo magnético e ondas de rádio — sem qualquer radiação ionizante — para gerar imagens de altíssima definição das estruturas do corpo. É o exame mais detalhado para avaliar cérebro e medula, coluna, articulações (joelho, ombro, quadril, tornozelo, punho) e pelve. Também realizamos angiorressonância. No momento, os exames são feitos sem contraste, e a ressonância de abdome ainda não é realizada. Agora você realiza sua ressonância aqui em Maracanaú, no nosso espaço no Feira Center (open mall), sem precisar se deslocar até Fortaleza, com laudo assinado por médico radiologista e resultado no portal online.",
+    "description": "A ressonância magnética utiliza campo magnético e ondas de rádio — sem qualquer radiação ionizante — para gerar imagens de alta definição das estruturas do corpo. É um dos exames mais detalhados para avaliar cérebro e medula, coluna, articulações (joelho, ombro, quadril, tornozelo, punho) e pelve. Também realizamos angiorressonância. No momento, os exames são feitos sem contraste, e a ressonância de abdome ainda não é realizada. Agora você realiza sua ressonância aqui em Maracanaú, no nosso espaço no Feira Center (open mall), sem precisar se deslocar até Fortaleza, com laudo assinado por médico radiologista e resultado no portal online.",
     "preparations": [
       "Jejum de 4 a 6 horas nos exames de pelve — nossa equipe confirma no agendamento",
       "Avise se possui marca-passo, implante coclear, clipe de aneurisma, neuroestimulador, bomba de insulina ou fragmento metálico no corpo",
@@ -32,7 +32,7 @@
     "name": "Biópsias e Punções",
     "icon": "syringe",
     "short_description": "Procedimentos guiados por imagem para coleta de material biológico com precisão e segurança.",
-    "description": "As biópsias e punções são procedimentos minimamente invasivos guiados por imagem (ultrassonografia ou tomografia) para coleta de material biológico para análise. São realizados por médicos especializados em radiologia intervencionista, garantindo precisão e segurança.",
+    "description": "As biópsias e punções são procedimentos minimamente invasivos guiados por imagem (ultrassonografia ou tomografia) para coleta de material biológico para análise. São realizados por médicos especializados em radiologia intervencionista, com a agulha acompanhada pela imagem durante todo o procedimento.",
     "preparations": [
       "Jejum de 8 horas (conforme orientação médica)",
       "Informe medicamentos em uso, especialmente anticoagulantes",
@@ -98,7 +98,7 @@
     "id": "mamografia",
     "name": "Mamografia",
     "icon": "mammography",
-    "short_description": "Exame de rastreamento e diagnóstico de doenças mamárias com tecnologia avançada.",
+    "short_description": "Exame de rastreamento e diagnóstico de doenças mamárias com mamógrafo digital.",
     "description": "A mamografia é o principal exame para rastreamento e diagnóstico precoce do câncer de mama. Utiliza raios-X de baixa dose para produzir imagens detalhadas das mamas, permitindo a detecção de lesões em estágio inicial.",
     "preparations": [
       "Agende preferencialmente após o período menstrual",

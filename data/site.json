@@ -1,7 +1,7 @@
 {
   "name": "Uno Diagnóstico",
   "tagline": "Diagnóstico por imagem com precisão e credibilidade",
-  "description": "Clínica de diagnóstico por imagem em Maracanaú/CE, oferecendo exames com tecnologia de ponta e equipe médica especializada.",
+  "description": "Clínica de diagnóstico por imagem em Maracanaú/CE, oferecendo exames com equipamentos modernos e equipe médica especializada.",
   "phone": "(85) 2181-6818",
   "whatsapp": "558521816818",
   "whatsapp_message": "Olá! Vim pelo site da Uno Diagnóstico e gostaria de mais informações.",
@@ -26,9 +26,10 @@
   },
   "hours": "Todos os dias | 7h às 22h",
   "unit_name": "Unidade Maracanaú",
-  "technical_director": "Dr. Leonardo Alcântara, CRM 10914/RQE 7848",
+  "technical_director": "Dr. Leonardo Alcântara, médico, CRM-CE 10914, Radiologia e Diagnóstico por Imagem, RQE 7848",
   "legal_name": "Uno - Clínica de Diagnósticos por Imagem LTDA",
   "cnpj": "33.446.906/0001-93",
+  "crm_registration": "Registro no CRM-CE nº 3090",
   "privacy": {
     "dpo_name": "Leonardo José Araújo Macêdo de Alcântara",
     "dpo_email": "uno@unodiagnostico.com"

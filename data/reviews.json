@@ -10,18 +10,6 @@
       "badge": "Local Guide"
     },
     {
-      "name": "Maria Matos",
-      "rating": 5,
-      "text": "Da recepção ao atendimento médico nota 10, estou super satisfeita!",
-      "badge": ""
-    },
-    {
-      "name": "Marcelo A.",
-      "rating": 5,
-      "text": "Os médicos e funcionários estão de parabéns por serem altamente profissionais e educados. Salas de exames de alta qualidade. Estão de parabéns!",
-      "badge": "Local Guide"
-    },
-    {
       "name": "Yana Jéssyca",
       "rating": 5,
       "text": "Atendimento super humanizado, foram atenciosos. Gostei e indico!",
@@ -31,24 +19,6 @@
       "name": "Tais Almeida",
       "rating": 5,
       "text": "Recepção ótima, atendimento rápido e tudo muito limpo e organizado. Super indico!",
-      "badge": ""
-    },
-    {
-      "name": "Rayany Gomes",
-      "rating": 5,
-      "text": "Muito organizado, excelente atendimento e obstetra sensível e atencioso. Atendimento sempre bem humanizado, amei!",
-      "badge": ""
-    },
-    {
-      "name": "Washington Luiz",
-      "rating": 5,
-      "text": "UNO Diagnóstico sempre com resultados excelentes e se preocupando em dar aos clientes os resultados em primeira mão. As atendentes são ótimas, bastante atenciosas e educadas!",
-      "badge": ""
-    },
-    {
-      "name": "Cida Brito",
-      "rating": 5,
-      "text": "Excelente atendimento, muito boa! Parabéns, vocês merecem sim 5 estrelas, se possível eu daria muito mais!",
       "badge": ""
     }
   ]
