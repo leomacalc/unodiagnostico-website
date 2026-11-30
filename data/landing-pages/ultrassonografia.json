@@ -27,7 +27,7 @@
     "paragraphs": [
       "A ultrassonografia é um exame de imagem que utiliza ondas sonoras de alta frequência para gerar imagens em tempo real dos órgãos e estruturas do corpo. É um exame seguro, indolor e que não utiliza radiação — por isso é o exame de escolha para crianças, gestantes e acompanhamento frequente.",
       "O Doppler é uma técnica complementar que avalia o fluxo sanguíneo nos vasos, essencial para investigar tromboses, varizes, obstruções arteriais e alterações circulatórias.",
-      "Na Uno Diagnóstico, todos os ultrassons são realizados por médicos radiologistas com título de especialista, garantindo precisão no diagnóstico e rapidez na entrega do laudo."
+      "Na Uno Diagnóstico, todos os ultrassons são realizados por médicos radiologistas com título de especialista, e o laudo sai em até 40 minutos."
     ]
   },
   "indications": {
@@ -88,7 +88,7 @@
       },
       {
         "title": "Sem radiação",
-        "text": "O ultrassom é totalmente seguro — ideal para crianças, gestantes e pacientes que precisam de acompanhamento frequente."
+        "text": "O ultrassom não usa radiação e pode ser feito em crianças, gestantes e pacientes que precisam de acompanhamento frequente."
       }
     ]
   },
@@ -134,7 +134,7 @@
   "faq": [
     {
       "question": "O ultrassom dói ou tem algum risco?",
-      "answer": "Não. O ultrassom é um exame totalmente indolor e seguro. Não utiliza radiação, podendo ser repetido quantas vezes for necessário, inclusive em crianças e gestantes."
+      "answer": "Não. O ultrassom é um exame indolor. Não utiliza radiação, podendo ser repetido quantas vezes for necessário, inclusive em crianças e gestantes."
     },
     {
       "question": "Quanto tempo dura um ultrassom?",

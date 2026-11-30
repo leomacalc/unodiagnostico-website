@@ -27,14 +27,14 @@
   "about": {
     "title": "O que é a ressonância magnética?",
     "paragraphs": [
-      "A ressonância magnética é um exame de imagem que usa um campo magnético e ondas de rádio — e nenhuma radiação ionizante — para gerar imagens muito detalhadas do interior do corpo. É o exame mais preciso para avaliar cérebro, medula, coluna, músculos, ligamentos, tendões e cartilagens, além de trazer informações complementares às da tomografia e do ultrassom na pelve.",
+      "A ressonância magnética é um exame de imagem que usa um campo magnético e ondas de rádio — e nenhuma radiação ionizante — para gerar imagens muito detalhadas do interior do corpo. É um dos exames mais detalhados para avaliar cérebro, medula, coluna, músculos, ligamentos, tendões e cartilagens, além de trazer informações complementares às da tomografia e do ultrassom na pelve.",
       "Durante anos, pacientes de Maracanaú e região precisaram se deslocar até Fortaleza para fazer ressonância: tempo em trânsito, custo com transporte, dificuldade para idosos e pessoas com mobilidade reduzida e demora na marcação. Esse cenário mudou — a ressonância da Uno Diagnóstico já está em operação aqui, no Feira Center (open mall), no Jereissati.",
       "O exame é conduzido por equipe técnica treinada e laudado por médicos radiologistas com título de especialista, seguindo os mesmos padrões de qualidade, rapidez e acolhimento que a Uno já pratica há mais de 7 anos nos demais exames."
     ]
   },
   "indications": {
     "title": "Para que serve a ressonância magnética?",
-    "subtitle": "A ressonância é um dos exames mais completos e precisos da medicina. Veja as principais indicações:",
+    "subtitle": "A ressonância mostra em detalhe órgãos e tecidos de várias regiões do corpo. Veja as principais indicações:",
     "items": [
       {
         "title": "Ressonância de Crânio e Encéfalo",
@@ -181,7 +181,7 @@
     },
     {
       "question": "Preciso de pedido médico para fazer ressonância?",
-      "answer": "Sim. Como em todos os exames de diagnóstico por imagem, é necessário apresentar o pedido médico, com o tipo de exame e a região a ser examinada. Isso garante que o protocolo correto seja realizado."
+      "answer": "Sim. Como em todos os exames de diagnóstico por imagem, é necessário apresentar o pedido médico, com o tipo de exame e a região a ser examinada. Assim o exame é feito com o protocolo correto."
     },
     {
       "question": "Quanto custa a ressonância particular?",

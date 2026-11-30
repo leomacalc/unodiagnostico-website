@@ -2,6 +2,7 @@
   "slug": "ecocardiografia",
   "exam_name": "Ecocardiografia",
   "exam_short": "Ecocardiograma",
+  "doctors_subtitle": "O ecocardiograma é realizado e laudado por médico da equipe da Uno. Abaixo, os médicos responsáveis pela clínica.",
   "seo": {
     "title": "Ecocardiograma em Maracanaú | Uno Diagnóstico",
     "description": "Ecocardiograma (eco) em Maracanaú com equipe especializada e laudo em até 40 minutos. Avaliação completa do coração. Agende pelo WhatsApp: (85) 2181-6818.",
@@ -12,7 +13,7 @@
   "hero": {
     "badge": "Ecocardiograma em Maracanaú",
     "headline": "Avalie o seu <em>coração</em> com precisão e rapidez",
-    "subtitle": "O ecocardiograma é o exame não-invasivo mais completo para avaliar o coração. Indolor, sem radiação e com resultado confiável. Na Uno Diagnóstico, você faz seu eco com equipe especializada e recebe o laudo em até 40 minutos.",
+    "subtitle": "O ecocardiograma é um dos principais exames não invasivos para avaliar o coração. Indolor e sem radiação. Na Uno Diagnóstico, você faz seu eco com equipe especializada e recebe o laudo em até 40 minutos.",
     "cta_primary": "Agende seu Ecocardiograma pelo WhatsApp",
     "cta_secondary": "Particular {{PRICE_FROM}}",
     "trust_badges": [
@@ -25,7 +26,7 @@
   "about": {
     "title": "O que é o Ecocardiograma?",
     "paragraphs": [
-      "O ecocardiograma — também conhecido como eco, eco-doppler cardíaco ou ultrassom do coração — é um exame de imagem que utiliza ondas sonoras de alta frequência para gerar imagens em tempo real do coração em funcionamento. É o exame não-invasivo mais completo para avaliar a estrutura e a função cardíaca.",
+      "O ecocardiograma — também conhecido como eco, eco-doppler cardíaco ou ultrassom do coração — é um exame de imagem que utiliza ondas sonoras de alta frequência para gerar imagens em tempo real do coração em funcionamento. É um dos principais exames não invasivos para avaliar a estrutura e a função cardíaca.",
       "Com o ecocardiograma é possível avaliar o tamanho das câmaras cardíacas, a espessura e contratilidade do músculo, o funcionamento das válvulas, a presença de líquido ao redor do coração e a direção do fluxo sanguíneo — tudo isso de forma indolor, rápida e sem radiação.",
       "Na Uno Diagnóstico, o ecocardiograma é realizado com equipamento moderno e laudo assinado por médico especializado. É um exame seguro, rápido e com alto valor diagnóstico, fundamental tanto em check-up cardiológico quanto na investigação de sintomas."
     ]
@@ -73,7 +74,7 @@
       },
       {
         "title": "Sem radiação, sem dor",
-        "text": "O eco utiliza ultrassom — totalmente seguro, podendo ser repetido quantas vezes forem necessárias."
+        "text": "O eco utiliza ultrassom, sem radiação, e pode ser repetido sempre que o médico indicar."
       },
       {
         "title": "Atendimento acolhedor",
@@ -130,7 +131,7 @@
   "faq": [
     {
       "question": "O ecocardiograma dói?",
-      "answer": "Não. O ecocardiograma é um exame totalmente indolor. Você sente apenas o contato do transdutor com um gel morno sobre o tórax."
+      "answer": "Não. O ecocardiograma é um exame indolor. Você sente apenas o contato do transdutor com um gel morno sobre o tórax."
     },
     {
       "question": "Qual a diferença entre ecocardiograma e eletrocardiograma?",
