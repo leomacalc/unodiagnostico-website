@@ -79,6 +79,10 @@ Editar `data/site.json`. Campos que o build usa além dos óbvios:
 - `tracking`: IDs do Google Ads e do GA4 (ver "Tracking de conversão").
 - `second_unit` (opcional): segundo endereço mostrado na home, abaixo do principal — hoje o espaço
   da ressonância no Feira Center. Campos: `label`, `full`, `maps_query`, `maps_place_id`.
+- `technical_director` e `crm_registration`: a identificação que a Resolução CFM 2.336/2023 exige
+  (regra 16). `technical_director` leva nome, "médico", CRM com UF, especialidade e RQE.
+  `crm_registration` é o registro da clínica no CRM ("Registro no CRM-CE nº 3090") e sai ao lado
+  da razão social, no rodapé de todas as páginas.
 Os links de WhatsApp são montados pelo build (`waLink()`); `social.whatsapp_link` não é mais usado.
 
 A nota e o total de avaliações do Google ficam em `data/reviews.json` (`google_rating`,
@@ -220,6 +224,9 @@ As landing pages ficam em URLs tipo `unodiagnostico.com/<slug>` e são 100% gera
      `price_items` (opcional) lista os produtos do feed que valem para a página.
    - `sticky_cta` (opcional): texto do botão fixo do celular. O padrão é "Agendar <exam_short>
      pelo WhatsApp"; acima de 38 caracteres ele não cabe em tela de 360 px (o build avisa).
+   - `doctors_subtitle` (opcional): frase abaixo de "Corpo clínico especializado". O padrão diz
+     que os exames são laudados por médicos radiologistas; página de exame feito por outro
+     médico troca a frase. Hoje só o ecocardiograma usa.
    - **Subpágina de exame** (ex.: `/ultrassom-abdome-total/`, filha de `/ultrassonografia/`):
      `"parent": "<slug da página-mãe>"`. A subpágina usa o ícone e a foto da mãe (até ter foto
      própria em `public/images/exames/<slug>.jpg`), entra no rodapé logo depois dela, ganha a
@@ -349,6 +356,12 @@ Abre em http://localhost:3000
     - **Privacidade (25/11/2026):** encarregado pelo tratamento de dados: Leonardo José Araújo
       Macêdo de Alcântara, contato uno@unodiagnostico.com. Cookies de medição só com consentimento;
       sem remarketing. A avaliação de conflito de interesse do encarregado ficou com o jurídico.
+    - **Publicidade médica (29/11/2026):** registro da clínica no CRM-CE nº 3090. Os ultrassons
+      são feitos por médicos radiologistas; o ecocardiograma é feito por outro médico da equipe,
+      que não é radiologista. O Dr. Tácio tem dois RQE: Radiologia e Diagnóstico por Imagem e
+      Radiologia Intervencionista. Os números da faixa de estatísticas (200 mil exames, 100 tipos
+      de exame, 7 anos) foram confirmados. Os posts não levam assinatura pessoal de médico. O que
+      isso muda na escrita está na regra 16.
 15. **Mais de uma sessão publica neste repositório** (em 25/11/2026, outra sessão trocou o rótulo
     do Google Ads enquanto esta mexia nos títulos). O envio pelo navegador substitui o arquivo
     inteiro: antes de enviar, rodar `git fetch` e conferir que o arquivo não mudou em
@@ -356,6 +369,36 @@ Abre em http://localhost:3000
     **Nunca publicar pela pasta do computador (OneDrive) com a Vercel CLI:** ela está atrás do
     repositório e o deploy traria de volta a versão antiga do site. O que sai da pasta (por
     exemplo, o post que a tarefa semanal escreve lá) entra no site pelo repositório.
+16. **Publicidade médica: Resolução CFM nº 2.336/2023.** Tudo o que a clínica publica segue a
+    resolução: site, blog, feed de anúncios e redes sociais. Decisão do Dr. Leonardo, diretor
+    técnico, em 29/11/2026; vale para os posts futuros e para qualquer atualização, em qualquer
+    plataforma. Na prática:
+    - **Identificação em toda peça:** razão social com o registro da clínica no CRM
+      (`crm_registration`) e diretor técnico com "médico", CRM com UF, especialidade e RQE
+      (`technical_director`). O build põe os dois no rodapé de todas as páginas. Médico citado pelo
+      nome leva CRM e, se a peça anunciar especialidade ou área de atuação, o RQE de cada uma. Arte
+      de rede social leva a mesma identificação.
+    - **Não escrever:** garantia ou promessa de resultado ("garante", "garantindo", "o melhor
+      caminho para a cura"); aparelho ou método com qualidade privilegiada ("última geração",
+      "tecnologia de ponta", "altíssima definição", "o exame mais completo", "o melhor exame");
+      absolutos ("totalmente seguro", "totalmente indolor", "sem risco"); comparação com outros
+      serviços ("mesma qualidade dos grandes centros", "por que escolher a Uno"); medo como gancho
+      ("antes do primeiro susto", "antes que seja tarde").
+    - **Pode:** descrever o aparelho de forma factual ("mamógrafo digital", "alta definição", "baixa
+      dose de radiação"); informar horário, convênios, formas de pagamento, prazo de laudo e o
+      preço "a partir de"; linguagem educativa de campanha ("sinais de alerta", "detecção precoce
+      salva vidas", "não adie"); estatística com fonte, sem inflar.
+    - **Quem faz o exame:** não escrever "radiologistas" em texto de ecocardiograma (regra 14). A
+      página do eco usa `doctors_subtitle`.
+    - **Depoimentos** (`data/reviews.json`): só os que falam de recepção, organização e atendimento,
+      sem nota para médico, sem elogio a resultado e sem superlativo. O texto de um depoimento não
+      se edita: entra inteiro ou não entra.
+    - **Fotos:** equipe, fachada e aparelhos podem aparecer. Rosto de quem está na posição de
+      paciente sai borrado (art. 14); as fotos de densitometria, ultrassom e tomógrafo foram
+      borradas em 29/11/2026. Foto nova com paciente: borrar antes de publicar.
+    - **O build avisa** quando um texto traz uma dessas expressões (lista `AD_RULES`, no
+      `build.js`). Post ou página só vai ao ar com o build sem esse aviso: reescrever a frase, não
+      afrouxar a lista.
 
 ---
 

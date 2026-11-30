@@ -15,6 +15,9 @@ function loadJSON(filename) {
 }
 
 const site = loadJSON('site.json');
+// Razao social como sai no rodape: com o registro da clinica no CRM, quando informado em
+// data/site.json > crm_registration (Resolucao CFM 2.336/2023, art. 5o; regra 16 do CLAUDE.md).
+const LEGAL_LINE = site.legal_name + (site.crm_registration ? ' \u00b7 ' + site.crm_registration : '');
 const services = loadJSON('services.json');
 const doctors = loadJSON('doctors.json');
 const insurance = loadJSON('insurance.json');
@@ -841,7 +844,7 @@ const replacements = {
   '{{UNIT_NAME}}': site.unit_name,
   '{{HOURS}}': site.hours,
   '{{TECHNICAL_DIRECTOR}}': site.technical_director,
-  '{{LEGAL_NAME}}': site.legal_name,
+  '{{LEGAL_NAME}}': LEGAL_LINE,
   '{{RESULTS_URL}}': site.results_url,
   '{{INSTAGRAM}}': site.social.instagram,
   '{{FACEBOOK}}': site.social.facebook,
@@ -1227,6 +1230,7 @@ function buildLandingPage(lp) {
     '{{REVIEWS_HTML}}': lpReviewsHTML,
     '{{INSURANCE_HTML}}': lpInsuranceHTML,
     '{{DOCTORS_HTML}}': lpDoctorsHTML,
+    '{{DOCTORS_SUBTITLE}}': escapeHTML(lp.doctors_subtitle || 'Todos os exames são laudados por médicos radiologistas com título de especialista.'),
     '{{SCHEMA_MEDICAL}}': schemaMedical,
     '{{SCHEMA_FAQ}}': schemaFAQ,
     '{{SCHEMA_BREADCRUMB}}': schemaBreadcrumb,
@@ -1241,7 +1245,7 @@ function buildLandingPage(lp) {
     '{{UNIT_NAME}}': lpLoc && lpLoc.unit_name ? escapeHTML(lpLoc.unit_name) : site.unit_name,
     '{{HOURS}}': lpHours.text ? escapeHTML(lpHours.text) : site.hours,
     '{{TECHNICAL_DIRECTOR}}': site.technical_director,
-    '{{LEGAL_NAME}}': site.legal_name,
+    '{{LEGAL_NAME}}': LEGAL_LINE,
     '{{RESULTS_URL}}': site.results_url,
     '{{STATS_YEARS}}': site.stats ? site.stats.years : '7+',
     '{{STATS_EXAMS}}': site.stats ? site.stats.exams : '200mil+',
@@ -1295,7 +1299,7 @@ var blogCommon = {
   '{{FACEBOOK}}': site.social.facebook,
   '{{RESULTS_URL}}': site.results_url,
   '{{TECHNICAL_DIRECTOR}}': site.technical_director,
-  '{{LEGAL_NAME}}': site.legal_name,
+  '{{LEGAL_NAME}}': LEGAL_LINE,
   '{{ICON_WHATSAPP}}': icons.whatsapp,
   '{{ICON_WHATSAPP_LARGE}}': icons['whatsapp-large'],
   '{{ICON_INSTAGRAM}}': icons.instagram,
@@ -1485,6 +1489,40 @@ function buildBlogIndex() {
     }
     seenSeoTitles[key] = where;
   });
+})();
+
+// Publicidade medica (Resolucao CFM 2.336/2023; regra 16 do CLAUDE.md). Avisa quando um texto do
+// site traz expressao de garantia, de superioridade ou absoluta. Nao para o build: quem publica
+// reescreve a frase. Depoimentos e a politica de privacidade ficam de fora.
+var AD_RULES = [
+  [/\bgarant(?:e|em|a|am|imos|indo|ir|iu|ido|ida)\b|garantia de (?:resultado|cura|sucesso|precis[ãa]o)|cura garantida|melhor caminho para a cura/i, 'garantia ou promessa de resultado'],
+  [/[úu]ltima gera[çc][ãa]o|(?:tecnologia|equipamentos?|aparelhos?) de ponta|tecnologia avan[çc]ada|alt[íi]ssim[oa]s?|precis[ãa]o milim[ée]trica/i, 'aparelho com qualidade privilegiada'],
+  [/[ée] o melhor exame|melhor(?:es)? (?:cl[íi]nica|equipe|m[ée]dicos?|equipamentos?|aparelhos?)|exame (?:n[ãa]o[- ]invasivo )?mais (?:completo|preciso|moderno|avan[çc]ado)|mais (?:complet[oa]|precis[oa]|modern[oa])s? d[aeo] (?:regi[ãa]o|cidade|Maracana[úu]|Cear[áa]|mercado|medicina)/i, 'superlativo de exame, aparelho ou equipe'],
+  [/totalmente (?:segur[oa]|indolor)|100 ?% (?:segur[oa]|eficaz|garantid[oa])|sem (?:nenhum |qualquer )?riscos?\b/i, 'absoluto'],
+  [/mesma qualidade d|grandes centros|por que escolher|incompar[áa]vel|imbat[íi]vel|n[úu]mero 1\b|\bl[íi]der (?:em|d[aeo])\b/i, 'comparacao ou autopromocao']
+];
+(function () {
+  function check(where, value) {
+    if (typeof value === 'string') {
+      AD_RULES.forEach(function (rule) {
+        var m = value.match(rule[0]);
+        if (m) {
+          console.warn('  ! ' + where + ': "' + m[0] + '" (' + rule[1] + ') — publicidade medica, regra 16 do CLAUDE.md');
+        }
+      });
+    } else if (Array.isArray(value)) {
+      value.forEach(function (v) { check(where, v); });
+    } else if (value && typeof value === 'object') {
+      Object.keys(value).forEach(function (k) { check(where, value[k]); });
+    }
+  }
+  blogPosts.forEach(function (post) {
+    check('/' + postPath(post) + '/', [post.title, post.seo_title, post.excerpt, post.content]);
+  });
+  landingPages.forEach(function (lp) { check('/' + lp.slug + '/', lp); });
+  check('data/services.json', services);
+  check('data/equipment.json', equipment);
+  check('data/site.json', [site.tagline, site.description, site.seo, site.faq]);
 })();
 
 var blogIndexSize = buildBlogIndex();
