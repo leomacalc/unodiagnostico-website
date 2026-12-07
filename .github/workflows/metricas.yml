@@ -1,0 +1,47 @@
+# Lê os números do site no GA4 e no Search Console (scripts/metricas.js) toda segunda,
+# antes da avaliação semanal, e grava no ramo "metricas" (metricas/AAAA-MM-DD.json e
+# metricas/latest.json). O ramo só guarda os relatórios: a Vercel não publica nada dele.
+# A chave da conta de serviço (só leitura) está no segredo GOOGLE_SA_KEY.
+name: Métricas semanais
+on:
+  schedule:
+    - cron: '40 10 * * 1'   # segunda, 7h40 em Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/metricas.js
+      - .github/workflows/metricas.yml
+permissions:
+  contents: write
+concurrency: metricas
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Lê GA4 e Search Console
+        env:
+          GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
+        run: node scripts/metricas.js "$RUNNER_TEMP/metricas.json"
+      - name: Grava no ramo metricas
+        if: always()
+        run: |
+          test -f "$RUNNER_TEMP/metricas.json" || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin metricas >/dev/null; then
+            git fetch origin metricas && git checkout -B metricas origin/metricas
+          else
+            git checkout --orphan metricas && git rm -rfq . && git clean -fdq
+            echo '{ "git": { "deploymentEnabled": false } }' > vercel.json
+          fi
+          mkdir -p metricas
+          cp "$RUNNER_TEMP/metricas.json" "metricas/$(date -u +%F).json"
+          cp "$RUNNER_TEMP/metricas.json" metricas/latest.json
+          git add vercel.json metricas
+          git commit -qm "Atualiza métricas: $(date -u +%F)" || exit 0
+          git push origin metricas

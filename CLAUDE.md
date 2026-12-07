@@ -496,6 +496,11 @@ Regras:
   (`.github/workflows/indexnow.yml`) gera o site antes e depois, espera a Vercel publicar e manda ao
   IndexNow só as URLs cujo HTML mudou (`scripts/indexnow.js`). A chave é o arquivo
   `public/<32 hex>.txt`: não apagar nem renomear. O aviso vale para Bing, Yandex, Naver e Seznam.
+  **Métricas pelas APIs do Google, desde 07/12/2026:** toda segunda às 7h40 de Brasília o GitHub
+  Actions (`.github/workflows/metricas.yml`) roda `scripts/metricas.js`, que lê GA4 e Search Console
+  com a conta de serviço `uno-site-leitura@uno-site-517021.iam.gserviceaccount.com` (só leitura; chave
+  no segredo `GOOGLE_SA_KEY`) e grava `metricas/latest.json` no ramo `metricas` (a Vercel não publica
+  esse ramo). A avaliação semanal lê esse arquivo.
   **Não ligar o Microsoft Clarity** que o painel oferece: é ferramenta de medição e cai na
   regra acima (consentimento e tabela de cookies).
 
