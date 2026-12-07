@@ -930,6 +930,20 @@ function copyDir(src, dest) {
 }
 
 // --- Build Landing Pages ---
+// Exames com pagina propria citados no post (titulo/resumo pesam mais que o corpo).
+// Vira o bloco "Exames citados neste artigo", com link para cada pagina de exame.
+var EXAM_KEYWORDS = {
+  'ressonancia-magnetica': /resson[aâ]ncia/gi,
+  'tomografia': /tomografia/gi,
+  'ultrassonografia': /ultrass|doppler/gi,
+  'ultrassom-abdome-total': /abdom(?:e|inal) total|ultrassom (?:de |do )?abdom/gi,
+  'ultrassom-obstetrico': /obst[eé]tric|ultrassom morfol[oó]gico|morfol[oó]gico d[eo]|pr[eé]-natal/gi,
+  'ultrassom-doppler': /doppler (?:vascular|arterial|venoso)|doppler d[eao]s? (?:car[oó]tidas|pernas|membros)|trombose|varizes/gi,
+  'mamografia': /mamografia/gi,
+  'densitometria-ossea': /densitometria|osteoporose/gi,
+  'ecocardiografia': /ecocardiogra/gi,
+  'radiografia-digital': /raio[\s-]?x|radiografia/gi
+};
 function buildLandingPage(lp) {
   // Preco particular: {{PRICE_FROM}} em qualquer texto do JSON vira "a partir de R$ X"
   // (ou "sob consulta" quando o feed nao tem produto para esta pagina).
@@ -1218,6 +1232,7 @@ function buildLandingPage(lp) {
     '{{INDICATIONS_SUBTITLE}}': lp.indications.subtitle || '',
     '{{INDICATIONS_HTML}}': indicationsHTML,
     '{{RELATED_EXAMS_HTML}}': relatedExamsHTML,
+    '{{LP_ARTICLES_HTML}}': landingArticlesHTML(lp),
     '{{DIFFERENTIALS_TITLE}}': lp.differentials.title,
     '{{DIFFERENTIALS_HTML}}': differentialsHTML,
     '{{PROCESS_TITLE}}': lp.process.title,
@@ -1328,29 +1343,34 @@ function postNavLink(post, kind) {
     '<strong>' + escapeHTML(post.title) + '</strong></a>';
 }
 
-// Exames com pagina propria citados no post (titulo/resumo pesam mais que o corpo).
-// Vira o bloco "Exames citados neste artigo", com link para cada pagina de exame.
-var EXAM_KEYWORDS = {
-  'ressonancia-magnetica': /resson[aâ]ncia/gi,
-  'tomografia': /tomografia/gi,
-  'ultrassonografia': /ultrass|doppler/gi,
-  'ultrassom-abdome-total': /abdom(?:e|inal) total|ultrassom (?:de |do )?abdom/gi,
-  'ultrassom-obstetrico': /obst[eé]tric|ultrassom morfol[oó]gico|morfol[oó]gico d[eo]|pr[eé]-natal/gi,
-  'ultrassom-doppler': /doppler (?:vascular|arterial|venoso)|doppler d[eao]s? (?:car[oó]tidas|pernas|membros)|trombose|varizes/gi,
-  'mamografia': /mamografia/gi,
-  'densitometria-ossea': /densitometria|osteoporose/gi,
-  'ecocardiografia': /ecocardiogra/gi,
-  'radiografia-digital': /raio[\s-]?x|radiografia/gi
-};
-function relatedExamPages(post) {
+// Pontos de um post para uma pagina de exame (titulo/resumo/endereco pesam 5x o corpo).
+function postExamScore(post, lp) {
+  var re = EXAM_KEYWORDS[lp.slug];
+  if (!re) return 0;
   var head = (post.title || '') + ' ' + (post.excerpt || '') + ' ' + postSlug(post).replace(/-/g, ' ');
   var body = post.content || '';
+  return (head.match(re) || []).length * 5 + (body.match(re) || []).length;
+}
+// Bloco "Artigos sobre <exame>" da landing: ate 4 posts que mais falam do exame.
+// Liga as paginas de exame (as mais fortes do site) aos posts, para o Google achar e rastrear todos.
+function landingArticlesHTML(lp) {
+  var posts = blogPosts.map(function (p) { return { p: p, score: postExamScore(p, lp) }; })
+    .filter(function (x) { return x.score >= 3; })
+    .sort(function (a, b) { return b.score - a.score || (a.p.date < b.p.date ? 1 : -1); })
+    .slice(0, 4);
+  if (!posts.length) return '';
+  return '<section class="lp-section lp-articles">' +
+    '<div class="lp-container">' +
+    '<div class="lp-section-header"><h2>Artigos sobre ' + escapeHTML(lcFirst(lp.exam_short || lp.exam_name)) + '</h2></div>' +
+    '<ul class="lp-articles-list">' + posts.map(function (x) {
+      return '<li><a href="/' + postPath(x.p) + '/">' + escapeHTML(x.p.title) + '</a></li>';
+    }).join('') + '</ul>' +
+    '<p class="lp-articles-more"><a href="/blog/">Ver todos os artigos do blog &rarr;</a></p>' +
+    '</div></section>';
+}
+function relatedExamPages(post) {
   return examPages.map(function (lp) {
-    var re = EXAM_KEYWORDS[lp.slug];
-    if (!re) return { lp: lp, score: 0 };
-    var inHead = (head.match(re) || []).length;
-    var inBody = (body.match(re) || []).length;
-    return { lp: lp, score: inHead * 5 + inBody };
+    return { lp: lp, score: postExamScore(post, lp) };
   }).filter(function (x) { return x.score >= 3; })
     .sort(function (a, b) { return b.score - a.score; })
     .slice(0, 3)
@@ -1367,11 +1387,23 @@ function postExamsHTML(post) {
     '</aside>';
 }
 
+// "Leia tambem": posts que citam os mesmos exames (mais afinidade primeiro); completa com os mais recentes.
+function relatedPosts(post, n) {
+  var mine = relatedExamPages(post);
+  var scored = blogPosts.filter(function (p) { return p !== post; }).map(function (p, i) {
+    var score = 0;
+    mine.forEach(function (lp) { score += Math.min(postExamScore(post, lp), 10) * Math.min(postExamScore(p, lp), 10); });
+    return { p: p, score: score, i: i };
+  });
+  scored.sort(function (a, b) { return b.score - a.score || a.i - b.i; });
+  return scored.slice(0, n).map(function (x) { return x.p; });
+}
+
 function buildBlogPost(post, index) {
   // blogPosts esta ordenado do mais novo pro mais antigo
   var newer = blogPosts[index - 1] || null;
   var older = blogPosts[index + 1] || null;
-  var related = blogPosts.filter(function (p) { return p !== post; }).slice(0, 3);
+  var related = relatedPosts(post, 3);
   var imageUrl = assetUrl(post.image || 'images/og-image.png');
 
   var schemaArticle = JSON.stringify({

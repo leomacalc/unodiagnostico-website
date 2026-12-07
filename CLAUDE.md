@@ -321,6 +321,11 @@ Abre em http://localhost:3000
     o `id` do exame for igual ao `slug` da landing ou o `name` for igual ao `exam_name` dela.
     Para os posts citarem uma landing nova na caixa "Exames citados neste artigo", incluir o slug
     dela em `EXAM_KEYWORDS` (no `build.js`), com as palavras que identificam o exame.
+    O mesmo `EXAM_KEYWORDS` (pontuação em `postExamScore()`) também monta, desde 07/12/2026:
+    a seção "Artigos sobre <exame>" de cada landing, abaixo das perguntas frequentes (até 4 posts
+    que mais falam do exame, `landingArticlesHTML()`), e o "Leia também" de cada post (posts que
+    citam os mesmos exames, `relatedPosts()`; completa com os mais recentes). Assim todo post novo
+    ganha link das páginas de exame, que são as mais fortes do site, sem nenhum passo manual.
 14. **Fatos da clínica confirmados pelo Dr. Leonardo em 23/11/2026** — não publicar nada que
     contradiga, a não ser que ele diga que mudou:
     - **Ressonância: só sem contraste, por enquanto.** Nada de orientação de contraste (jejum por
