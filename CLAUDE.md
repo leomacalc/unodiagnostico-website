@@ -233,7 +233,8 @@ As landing pages ficam em URLs tipo `unodiagnostico.com/<slug>` e são 100% gera
      linha "Veja também" (mãe e irmãs), leva a mãe no caminho de navegação do schema.org e fica
      fora da lista de preços da FAQ da home. Na página-mãe, `"page": "<slug>"` em um cartão de
      `indications.items` cria o link "Saiba mais sobre <exame>". Hoje: ultrassom obstétrico e
-     morfológico, abdome total e Doppler vascular.
+     morfológico, abdome total, Doppler vascular, tireoide, transvaginal, mamas e biópsia guiada
+     (as quatro últimas aprovadas pelo Dr. Leonardo em 07/12/2026).
 3. Rode `node build.js` — a landing é gerada em `dist/<slug>/index.html` automaticamente.
 4. A landing reutiliza automaticamente: reviews do Google (`reviews.json`), convênios (`insurance.json`), corpo clínico (`doctors.json`) e dados gerais (`site.json`).
 
