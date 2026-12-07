@@ -1,0 +1,27 @@
+# Avisa o Bing (IndexNow) das páginas que mudaram a cada envio ao main.
+# Espera a Vercel publicar e manda só as URLs cujo HTML mudou (scripts/indexnow.js).
+name: IndexNow
+on:
+  push:
+    branches: [main]
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build antes do envio
+        run: |
+          git worktree add ../antes ${{ github.event.before }} || exit 0
+          cd ../antes && node build.js > /dev/null && mv dist ../dist-antes
+        continue-on-error: true
+      - name: Build depois do envio
+        run: node build.js > /dev/null
+      - name: Espera a Vercel publicar
+        run: sleep 150
+      - name: Envia as URLs alteradas
+        run: node scripts/indexnow.js ../dist-antes dist

@@ -491,7 +491,11 @@ Regras:
   `src/templates/index.html`. **Não remover a metatag.** O `sitemap.xml` está enviado lá. Página nova
   ou muito alterada: enviar a URL em "URL Submission" (equivale ao "Solicitar indexação" do Search
   Console). O relatório "AI Performance" mostra as citações do site no Copilot e em parceiros da
-  Microsoft. **Não ligar o Microsoft Clarity** que o painel oferece: é ferramenta de medição e cai na
+  Microsoft. **Aviso automático (IndexNow), desde 07/12/2026:** a cada envio ao `main`, o GitHub Actions
+  (`.github/workflows/indexnow.yml`) gera o site antes e depois, espera a Vercel publicar e manda ao
+  IndexNow só as URLs cujo HTML mudou (`scripts/indexnow.js`). A chave é o arquivo
+  `public/<32 hex>.txt`: não apagar nem renomear. O aviso vale para Bing, Yandex, Naver e Seznam.
+  **Não ligar o Microsoft Clarity** que o painel oferece: é ferramenta de medição e cai na
   regra acima (consentimento e tabela de cookies).
 
 ### Política de Privacidade
