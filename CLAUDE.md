@@ -418,8 +418,9 @@ Nunca escrever `https://unodiagnostico.com/...` à mão em template ou script: u
 ## Tracking de conversão
 
 Todas as páginas (home, landings, blog e política de privacidade) têm `trackWhatsappClick(location)`.
-**Nada é medido antes de a pessoa aceitar os cookies** (ver "Aviso de cookies e privacidade"): sem o
-aceite, `gtag()` não faz nada. Depois do aceite, cada clique dispara:
+**Modo de consentimento avançado** (ver "Aviso de cookies e privacidade"): sem o aceite, o clique vai
+ao Google só como sinal sem cookie (o Google estima as conversões de forma agregada). Depois do
+aceite, a medição é completa. Cada clique dispara:
 1. o evento `whatsapp_click` no GA4 (`G-4T951CHR0E`), com `landing_page` identificando a página e
    `location` identificando o botão (`header`, `hero`, `flutuante`, `sticky-mobile`, `footer`...);
 2. a conversão "Whatsapp" do Google Ads. O `send_to` fica em `data/site.json` > `tracking` e foi
@@ -449,22 +450,26 @@ verdes, inclusive o do topo das páginas de exame que mostra o número, continua
 ## Aviso de cookies e privacidade
 
 Em vigor desde a publicação da política (decidido pelo Dr. Leonardo em 25/11/2026: modelo de
-consentimento, sem remarketing). **O que o site promete na política e o código precisa cumprir:**
+consentimento, sem remarketing). Em 07/12/2026 ele decidiu passar para o **modo de consentimento
+avançado** do Google. **O que o site promete na política e o código precisa cumprir:**
 
-- **As etiquetas do Google (Analytics e Ads) só carregam depois do "Aceitar".** Antes disso nenhum
-  cookie é gravado e nada vai ao Google; quem recusa ou não responde não é medido (nem o clique de
-  WhatsApp). Por isso os números do Analytics e as conversões do Google Ads são menores que as
-  visitas reais.
+- **As etiquetas do Google (Analytics e Ads) carregam em toda visita, com todo consentimento
+  negado por padrão.** Sem o "Aceitar", nenhum cookie é gravado nem lido; o Google recebe só sinais
+  sem cookie e sem identificador (página aberta, clique), que ele usa de forma agregada para estimar
+  visitas e conversões (modelagem). Depois do "Aceitar", `consent update` passa `ad_storage`,
+  `ad_user_data` e `analytics_storage` a concedido. A política (seção "cookies" e a linha "Navegar
+  no site" da tabela de dados) descreve exatamente isso: mudou o código, muda a política.
 - **"Recusar" e "Aceitar" têm o mesmo destaque** (mesma classe `.cc-btn`). Não transformar um deles
   em link nem mudar cor ou tamanho de um só.
 - **A escolha vale 180 dias** e fica no navegador (`localStorage`, chave `uno_cookie_consent`). O
-  link "Cookies" do rodapé reabre o aviso; recusar depois de ter aceitado apaga os cookies `_ga*` e
-  `_gcl*` e recarrega a página sem as etiquetas.
-- **Sem remarketing:** `ad_personalization` fica sempre negado no consentimento enviado ao Google.
+  link "Cookies" do rodapé reabre o aviso; recusar depois de ter aceitado volta o consentimento a
+  negado e apaga os cookies `_ga*` e `_gcl*`.
+- **Sem remarketing:** `ad_personalization` fica sempre negado no consentimento enviado ao Google, e
+  `ads_data_redaction` fica ligado (sem consentimento, os sinais do Google Ads saem sem identificador de clique).
 
 Onde fica cada parte (fonte única; o build injeta em todos os templates):
-- `src/js/consent.js`: trecho do `<head>` (marcador `{{CONSENT_BOOTSTRAP}}`). Define `gtag()` (que só
-  funciona depois do aceite), `unoConsent.accept()`, `.refuse()` e `.ask()`, e carrega o gtag.js.
+- `src/js/consent.js`: trecho do `<head>` (marcador `{{CONSENT_BOOTSTRAP}}`). Define `gtag()`,
+  `unoConsent.accept()`, `.refuse()` e `.ask()`, e carrega o gtag.js com o consentimento padrão negado.
 - `src/templates/cookie-banner.html`: o aviso (marcador `{{COOKIE_BANNER}}`, logo depois do `<body>`).
   Já vem no HTML e só aparece quando o `<html>` tem a classe `cc-ask`; é fixo na tela, não empurra nada.
 - `src/styles/consent.css`: anexado pelo build ao `{{CSS}}` e ao `{{LANDING_CSS}}`.
@@ -478,7 +483,7 @@ Regras:
   do `<body>` e a linha de links do rodapé (copiar de `blog-index.html`).
 - A página 404 não tem medição nem aviso.
 - **Search Console:** a propriedade `https://unodiagnostico.com/` era verificada pelo código do
-  Analytics fixo no `<head>`. Como o gtag.js agora só carrega depois do aceite, a home leva a metatag
+  Analytics fixo no `<head>`. Desde 25/11/2026 a home leva a metatag
   `google-site-verification` (em `src/templates/index.html`), que é o método "Tag HTML" do Search
   Console. **Não remover a metatag.** Se a verificação cair, é só clicar em "Verificar" nesse método.
 - **Bing Webmaster Tools:** o site `https://unodiagnostico.com/` foi cadastrado em 25/11/2026 (o

@@ -5,7 +5,7 @@
     "title": "Política de Privacidade | Uno Diagnóstico",
     "description": "Como a Uno Diagnóstico trata os dados de quem visita o site, fala com a clínica ou faz exames: quais dados, para quê, por quanto tempo e como pedir os seus."
   },
-  "updated": "2026-11-25",
+  "updated": "2026-12-07",
   "lead": "Como a Uno Diagnóstico trata os dados de quem visita este site, fala com a clínica ou faz exames conosco.",
   "sections": [
     {
@@ -42,7 +42,7 @@
                 "Navegar no site",
                 "Endereço IP, tipo de aparelho e de navegador, páginas visitadas, cliques nos botões de WhatsApp e de telefone, identificadores de cookies",
                 "Manter o site no ar e seguro; saber quais páginas são úteis; medir o resultado de anúncios",
-                "Legítimo interesse para funcionamento e segurança (art. 7º, IX); consentimento para medição e anúncios (art. 7º, I)"
+                "Legítimo interesse para funcionamento, segurança e medição agregada sem cookies (art. 7º, IX); consentimento para medição com cookies e anúncios (art. 7º, I)"
               ],
               [
                 "Falar conosco por WhatsApp, telefone ou e-mail",
@@ -79,7 +79,7 @@
       "id": "cookies",
       "heading": "Cookies e medição de audiência",
       "blocks": [
-        { "p": "O site só carrega as ferramentas de medição do Google, e grava os cookies delas, depois que você aceita no aviso que aparece na primeira visita. Recusar não muda nada no funcionamento do site. Sua escolha fica guardada no seu navegador por 6 meses, e você pode mudá-la quando quiser pelo link \"Cookies\" no rodapé." },
+        { "p": "As ferramentas de medição do Google carregam em todas as páginas, mas só gravam ou leem cookies depois que você aceita no aviso que aparece na primeira visita. Enquanto você não aceita, ou se recusar, o Google recebe apenas sinais sem cookies e sem identificador do visitante, como \"uma página foi aberta\" ou \"um botão de WhatsApp foi clicado\", junto com os dados técnicos que toda conexão com a internet envia, como endereço IP e tipo de navegador. Esses sinais servem só para estimar, de forma agregada, quantas visitas e contatos o site e os anúncios geram. Recusar não muda nada no funcionamento do site. Sua escolha fica guardada no seu navegador por 6 meses, e você pode mudá-la quando quiser pelo link \"Cookies\" no rodapé." },
         {
           "table": {
             "head": ["Cookie", "Quem define", "Para quê", "Duração"],
@@ -90,8 +90,8 @@
             ]
           }
         },
-        { "p": "Com esses cookies medimos páginas visitadas, origem da visita (busca, anúncio ou link), tipo de aparelho, cidade aproximada e cliques nos botões de WhatsApp e de telefone. O Google Analytics não registra nem armazena o endereço IP. Essas ferramentas não nos mostram seu nome, seu telefone nem o conteúdo da sua conversa conosco. Não usamos esses dados para personalizar anúncios nem para montar listas de remarketing." },
-        { "p": "As páginas com mapa carregam conteúdo do Google Maps, e o Google pode gravar cookies próprios, nos domínios dele, ao exibi-lo. O mesmo vale para as ferramentas de medição depois do aceite. Você também pode bloquear ou apagar cookies nas configurações do seu navegador." }
+        { "p": "Depois do aceite, com esses cookies, medimos páginas visitadas, origem da visita (busca, anúncio ou link), tipo de aparelho, cidade aproximada e cliques nos botões de WhatsApp e de telefone. O Google Analytics não registra nem armazena o endereço IP. Essas ferramentas não nos mostram seu nome, seu telefone nem o conteúdo da sua conversa conosco. Não usamos esses dados para personalizar anúncios nem para montar listas de remarketing." },
+        { "p": "As páginas com mapa carregam conteúdo do Google Maps, e o Google pode gravar cookies próprios, nos domínios dele, ao exibi-lo. O mesmo vale para as ferramentas de medição depois do aceite; antes dele, elas não gravam cookies. Você também pode bloquear ou apagar cookies nas configurações do seu navegador." }
       ]
     },
     {
