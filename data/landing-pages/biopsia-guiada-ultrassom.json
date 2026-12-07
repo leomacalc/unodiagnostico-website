@@ -1,0 +1,156 @@
+{
+  "slug": "biopsia-guiada-ultrassom",
+  "parent": "ultrassonografia",
+  "exam_name": "Punção e Biópsia Guiadas por Ultrassom",
+  "exam_short": "Punção ou biópsia",
+  "sticky_cta": "Agendar pelo WhatsApp",
+  "price_items": [
+    "uno-paaf",
+    "uno-core-biopsy",
+    "uno-core-linfonodo",
+    "uno-marcacao-precirurgica"
+  ],
+  "seo": {
+    "title": "Biópsia guiada por ultrassom em Maracanaú | Uno Diagnóstico",
+    "description": "PAAF de tireoide e mama, core biopsy e marcação pré-cirúrgica guiadas por ultrassom em Maracanaú, com anestesia local. Particular {{PRICE_FROM}}.",
+    "keywords": "biópsia guiada por ultrassom Maracanaú, PAAF de tireoide Maracanaú, punção de tireoide, PAAF de mama, core biopsy de mama Maracanaú, biópsia de linfonodo, marcação pré-cirúrgica"
+  },
+  "whatsapp_message": "Olá! Vim pelo site da Uno Diagnóstico e quero agendar uma punção ou biópsia guiada por ultrassom.",
+  "whatsapp_message_price": "Olá! Vim pelo site da Uno Diagnóstico e gostaria de saber o valor particular da punção ou biópsia guiada por ultrassom.",
+  "hero": {
+    "badge": "Biópsia guiada por ultrassom em Maracanaú",
+    "headline": "Punção e biópsia <em>com anestesia local</em>, perto de casa",
+    "subtitle": "PAAF de tireoide e mama, core biopsy e marcação pré-cirúrgica feitas por médico radiologista, com o ultrassom guiando a agulha.",
+    "cta_primary": "Agende pelo WhatsApp",
+    "cta_secondary": "Particular {{PRICE_FROM}}",
+    "trust_badges": [
+      "Anestesia local",
+      "Guiada por ultrassom",
+      "Médico radiologista",
+      "Convênios + particular (PIX e cartão)"
+    ]
+  },
+  "about": {
+    "title": "O que é a punção ou biópsia guiada por ultrassom?",
+    "paragraphs": [
+      "É a coleta de uma pequena amostra de um nódulo ou de um linfonodo com uma agulha, enquanto o ultrassom mostra em tempo real onde a agulha está. A amostra vai para análise em laboratório, que diz o que é a lesão.",
+      "Na PAAF (punção aspirativa por agulha fina) a agulha é fina e colhe células, muito usada em nódulos de tireoide e de mama. Na core biopsy a agulha é mais grossa e retira pequenos fragmentos de tecido, usada principalmente em mama, axila, linfonodos e parótida.",
+      "Também fazemos a marcação pré-cirúrgica: antes da cirurgia, o radiologista marca a lesão com orientação do ultrassom para o cirurgião encontrá-la. Os procedimentos são feitos com anestesia local e a pessoa vai para casa no mesmo dia. A clínica não faz procedimento sob sedação."
+    ]
+  },
+  "indications": {
+    "title": "Procedimentos que realizamos",
+    "subtitle": "Todos são feitos com pedido médico e guiados por ultrassom:",
+    "items": [
+      {
+        "title": "PAAF de tireoide",
+        "text": "Punção de nódulos da tireoide com indicação pela classificação do ultrassom.",
+        "page": "ultrassom-tireoide"
+      },
+      {
+        "title": "PAAF de mama e outros",
+        "text": "Punção de nódulos e cistos da mama e de outras regiões."
+      },
+      {
+        "title": "Core biopsy de mama e axila",
+        "text": "Retira fragmentos de nódulos da mama e da axila para análise.",
+        "page": "ultrassom-mamas"
+      },
+      {
+        "title": "Core biopsy de linfonodo e parótida",
+        "text": "Biópsia de gânglios aumentados e de nódulos da glândula parótida."
+      },
+      {
+        "title": "Marcação pré-cirúrgica",
+        "text": "Marcação de um nódulo antes da cirurgia, para orientar o cirurgião."
+      }
+    ]
+  },
+  "differentials": {
+    "title": "Como é o atendimento na Uno Diagnóstico",
+    "items": [
+      {
+        "title": "Médicos radiologistas",
+        "text": "Os procedimentos são feitos por médicos radiologistas com título de especialista (RQE)."
+      },
+      {
+        "title": "Anestesia local",
+        "text": "A pele é anestesiada antes da agulha. Não há internação e você volta para casa no mesmo dia."
+      },
+      {
+        "title": "Perto de casa",
+        "text": "Procedimento em Maracanaú, sem precisar ir a Fortaleza."
+      },
+      {
+        "title": "Convênios + particular",
+        "text": "Aceitamos LivSaúde, Unimed, CAMED, FUSEx, ISSEC e atendimento particular com PIX, cartão e dinheiro."
+      }
+    ]
+  },
+  "preparation": {
+    "title": "Como se preparar para a punção ou biópsia",
+    "intro": "A equipe envia as orientações completas no agendamento. Em geral:",
+    "items": [
+      "Avise no agendamento se você usa anticoagulante, antiagregante (como AAS) ou outro remédio que afina o sangue: só suspenda com orientação do médico que acompanha você",
+      "Avise se tem alergia a anestésico ou a algum medicamento",
+      "Traga o pedido médico e os exames de imagem anteriores da lesão",
+      "Venha com uma roupa confortável e, se possível, com um acompanhante"
+    ],
+    "note": "Nossa equipe confirma o preparo específico do seu procedimento no momento do agendamento pelo WhatsApp."
+  },
+  "process": {
+    "title": "Como é feito o procedimento",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Agendamento pelo WhatsApp",
+        "text": "Envie o pedido médico e os exames anteriores. A equipe confirma o procedimento, o horário e o preparo."
+      },
+      {
+        "number": "2",
+        "title": "Conversa com o médico",
+        "text": "O radiologista explica o procedimento, tira suas dúvidas e você assina o termo de consentimento."
+      },
+      {
+        "number": "3",
+        "title": "Punção ou biópsia",
+        "text": "Com anestesia local, o médico guia a agulha pelo ultrassom e colhe a amostra. O procedimento costuma levar de 15 a 30 minutos."
+      },
+      {
+        "number": "4",
+        "title": "Envio para análise",
+        "text": "A amostra segue para o laboratório de patologia. A equipe informa no atendimento como e quando o resultado fica disponível."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "A biópsia guiada por ultrassom dói?",
+      "answer": "A pele é anestesiada antes. A maioria das pessoas sente só uma pressão durante a coleta. Pode ficar um pouco dolorido no local por um ou dois dias."
+    },
+    {
+      "question": "Qual a diferença entre PAAF e core biopsy?",
+      "answer": "A PAAF usa agulha fina e colhe células. A core biopsy usa agulha mais grossa e retira fragmentos de tecido. O médico que pediu o exame indica qual é a adequada."
+    },
+    {
+      "question": "Preciso parar o anticoagulante?",
+      "answer": "Avise no agendamento. A suspensão, quando necessária, é orientada pelo médico que acompanha você. Não pare o remédio por conta própria."
+    },
+    {
+      "question": "Precisa de jejum?",
+      "answer": "Em geral, não. A equipe confirma as orientações do seu procedimento no agendamento."
+    },
+    {
+      "question": "Faz com sedação?",
+      "answer": "Não. Os procedimentos são feitos com anestesia local, e a clínica não realiza procedimentos sob sedação."
+    },
+    {
+      "question": "Preciso de pedido médico?",
+      "answer": "Sim. A punção e a biópsia exigem pedido médico."
+    },
+    {
+      "question": "Qual o valor da punção ou biópsia particular?",
+      "answer": "Punção ou biópsia guiada por ultrassom particular na Uno Diagnóstico: {{PRICE_FROM}}. O valor muda conforme o procedimento: confirme pelo WhatsApp. Aceitamos PIX, cartão de crédito (com opção de parcelamento), débito e dinheiro."
+    }
+  ]
+}

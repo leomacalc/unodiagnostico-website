@@ -1,0 +1,165 @@
+{
+  "slug": "ultrassom-tireoide",
+  "parent": "ultrassonografia",
+  "exam_name": "Ultrassom de Tireoide",
+  "exam_short": "Ultrassom de tireoide",
+  "sticky_cta": "Agendar Ultrassom pelo WhatsApp",
+  "price_items": [
+    "uno-us-simples",
+    "uno-us-doppler-orgaos"
+  ],
+  "seo": {
+    "title": "Ultrassom de Tireoide em Maracanaú | Uno Diagnóstico",
+    "description": "Ultrassom de tireoide em Maracanaú para nódulos e bócio, com ou sem Doppler. Sem jejum, laudo em até 40 minutos. Particular {{PRICE_FROM}}.",
+    "keywords": "ultrassom de tireoide Maracanaú, ultrassonografia da tireoide, nódulo na tireoide ultrassom, ultrassom tireoide com Doppler, preparo ultrassom tireoide, ultrassom tireoide particular Maracanaú"
+  },
+  "whatsapp_message": "Olá! Vim pelo site da Uno Diagnóstico e quero agendar um ultrassom de tireoide.",
+  "whatsapp_message_price": "Olá! Vim pelo site da Uno Diagnóstico e gostaria de saber o valor particular do ultrassom de tireoide.",
+  "hero": {
+    "badge": "Ultrassom de Tireoide em Maracanaú",
+    "headline": "Tireoide avaliada <em>sem preparo</em> e com laudo no mesmo dia",
+    "subtitle": "Ultrassom de tireoide realizado por médicos radiologistas, com laudo em até 40 minutos. Não precisa de jejum e não usa radiação.",
+    "cta_primary": "Agende seu Ultrassom pelo WhatsApp",
+    "cta_secondary": "Particular {{PRICE_FROM}}",
+    "trust_badges": [
+      "Sem jejum",
+      "Laudo em até 40 minutos",
+      "7 dias por semana, 7h às 22h",
+      "Convênios + particular (PIX e cartão)"
+    ]
+  },
+  "about": {
+    "title": "O que é o ultrassom de tireoide?",
+    "paragraphs": [
+      "O ultrassom de tireoide usa ondas sonoras para gerar imagens da glândula que fica na parte da frente do pescoço. Ele mostra o tamanho da tireoide, a textura do tecido e a presença de nódulos ou cistos, com medidas e características de cada um.",
+      "Quando o médico pede, o exame é feito com Doppler, que mostra a circulação de sangue na glândula e nos nódulos.",
+      "O exame não usa radiação, não precisa de jejum e pode ser repetido no acompanhamento. Na Uno Diagnóstico, é realizado por médicos radiologistas, e o laudo fica pronto em até 40 minutos."
+    ]
+  },
+  "indications": {
+    "title": "Quando o ultrassom de tireoide é indicado",
+    "subtitle": "O médico costuma pedir o exame nestas situações:",
+    "items": [
+      {
+        "title": "Caroço no pescoço",
+        "text": "Nódulo percebido ao toque, pelo paciente ou pelo médico na consulta."
+      },
+      {
+        "title": "Exames de sangue alterados",
+        "text": "Alterações de TSH, T4 ou anticorpos da tireoide."
+      },
+      {
+        "title": "Acompanhamento de nódulos",
+        "text": "Controle periódico de nódulos já conhecidos, comparando medidas e características."
+      },
+      {
+        "title": "Bócio",
+        "text": "Avaliação do aumento de volume da glândula."
+      },
+      {
+        "title": "Tireoidite",
+        "text": "Ajuda a avaliar inflamações da tireoide, como a tireoidite de Hashimoto."
+      },
+      {
+        "title": "Antes de uma punção",
+        "text": "Localiza o nódulo e orienta a punção aspirativa (PAAF), quando indicada.",
+        "page": "biopsia-guiada-ultrassom"
+      }
+    ]
+  },
+  "differentials": {
+    "title": "Como é o atendimento na Uno Diagnóstico",
+    "items": [
+      {
+        "title": "Laudo em até 40 minutos",
+        "text": "O laudo fica pronto em até 40 minutos após o exame, no mesmo dia. Ajuda quem tem consulta médica marcada."
+      },
+      {
+        "title": "Médicos radiologistas",
+        "text": "O exame é realizado e laudado por médicos radiologistas com título de especialista (RQE)."
+      },
+      {
+        "title": "Resultado online",
+        "text": "Acesse o laudo pelo nosso portal de resultados, a qualquer hora e de qualquer lugar."
+      },
+      {
+        "title": "Atendimento 7 dias por semana",
+        "text": "Funcionamos todos os dias das 7h às 22h, inclusive finais de semana e feriados."
+      },
+      {
+        "title": "Convênios + particular",
+        "text": "Aceitamos LivSaúde, Unimed, CAMED, FUSEx, ISSEC e atendimento particular com PIX, cartão e dinheiro."
+      },
+      {
+        "title": "Sem jejum",
+        "text": "O ultrassom de tireoide não exige preparo: você pode comer e tomar seus remédios normalmente."
+      }
+    ]
+  },
+  "preparation": {
+    "title": "Como se preparar para o ultrassom de tireoide",
+    "intro": "O exame não precisa de preparo especial.",
+    "items": [
+      "Não precisa de jejum",
+      "Mantenha seus medicamentos de uso contínuo, inclusive os da tireoide",
+      "Prefira roupa que deixe o pescoço livre e evite colares",
+      "Traga o pedido médico e exames anteriores, principalmente ultrassons antigos da tireoide"
+    ],
+    "note": "Nossa equipe confirma as orientações do seu exame no momento do agendamento pelo WhatsApp."
+  },
+  "process": {
+    "title": "Como é feito o exame",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Agendamento pelo WhatsApp",
+        "text": "Envie o pedido médico e nossa equipe retorna com horários disponíveis e orientações de preparo."
+      },
+      {
+        "number": "2",
+        "title": "Chegada à clínica",
+        "text": "Recepção ágil e sem burocracia. O médico radiologista te recebe e explica o exame."
+      },
+      {
+        "number": "3",
+        "title": "Realização do ultrassom",
+        "text": "Você se deita com o pescoço levemente estendido, o médico aplica um gel e desliza o transdutor sobre a tireoide. O exame dura em geral de 10 a 20 minutos."
+      },
+      {
+        "number": "4",
+        "title": "Laudo e resultado online",
+        "text": "O laudo assinado pelo radiologista fica pronto em até 40 minutos e também fica disponível no portal de resultados."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Precisa de jejum para o ultrassom de tireoide?",
+      "answer": "Não. Você pode comer e tomar seus remédios normalmente antes do exame."
+    },
+    {
+      "question": "Qual a diferença entre ultrassom de tireoide com e sem Doppler?",
+      "answer": "O Doppler acrescenta a avaliação da circulação de sangue na glândula e nos nódulos. Quem decide se ele é necessário é o médico que pediu o exame."
+    },
+    {
+      "question": "O ultrassom mostra se o nódulo é benigno ou maligno?",
+      "answer": "O ultrassom descreve as características do nódulo e o classifica segundo critérios usados pelos médicos. Quando há indicação, o próximo passo é a punção aspirativa (PAAF), que colhe células para análise."
+    },
+    {
+      "question": "O exame dói?",
+      "answer": "Não. O transdutor desliza sobre a pele com um gel, sem agulha e sem radiação."
+    },
+    {
+      "question": "Preciso de pedido médico?",
+      "answer": "Sim. O ultrassom exige pedido médico com o tipo de exame solicitado."
+    },
+    {
+      "question": "Em quanto tempo recebo o laudo?",
+      "answer": "O laudo fica pronto em até 40 minutos após o exame e também fica disponível no nosso portal de resultados online."
+    },
+    {
+      "question": "Qual o valor do ultrassom de tireoide particular?",
+      "answer": "Ultrassom de tireoide particular na Uno Diagnóstico: {{PRICE_FROM}}. Com Doppler, o valor é outro: confirme pelo WhatsApp. Aceitamos PIX, cartão de crédito (com opção de parcelamento), débito e dinheiro."
+    }
+  ]
+}

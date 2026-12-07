@@ -1,0 +1,165 @@
+{
+  "slug": "ultrassom-transvaginal",
+  "parent": "ultrassonografia",
+  "exam_name": "Ultrassom Transvaginal",
+  "exam_short": "Ultrassom transvaginal",
+  "sticky_cta": "Agendar Ultrassom pelo WhatsApp",
+  "price_items": [
+    "uno-us-simples",
+    "uno-us-endometriose"
+  ],
+  "seo": {
+    "title": "Ultrassom Transvaginal em Maracanaú | Uno Diagnóstico",
+    "description": "Ultrassom transvaginal e pélvico em Maracanaú, inclusive mapeamento de endometriose. Laudo em até 40 minutos. Particular {{PRICE_FROM}}.",
+    "keywords": "ultrassom transvaginal Maracanaú, ultrassom pélvico Maracanaú, ultrassonografia transvaginal, mapeamento de endometriose Maracanaú, preparo ultrassom transvaginal, ultrassom transvaginal particular"
+  },
+  "whatsapp_message": "Olá! Vim pelo site da Uno Diagnóstico e quero agendar um ultrassom transvaginal.",
+  "whatsapp_message_price": "Olá! Vim pelo site da Uno Diagnóstico e gostaria de saber o valor particular do ultrassom transvaginal.",
+  "hero": {
+    "badge": "Ultrassom Transvaginal em Maracanaú",
+    "headline": "Útero e ovários avaliados <em>com laudo no mesmo dia</em>",
+    "subtitle": "Ultrassom transvaginal e pélvico realizado por médicos radiologistas, com laudo em até 40 minutos. Também fazemos o mapeamento para endometriose.",
+    "cta_primary": "Agende seu Ultrassom pelo WhatsApp",
+    "cta_secondary": "Particular {{PRICE_FROM}}",
+    "trust_badges": [
+      "Laudo em até 40 minutos",
+      "Sem radiação",
+      "7 dias por semana, 7h às 22h",
+      "Convênios + particular (PIX e cartão)"
+    ]
+  },
+  "about": {
+    "title": "O que é o ultrassom transvaginal?",
+    "paragraphs": [
+      "O ultrassom transvaginal avalia útero, endométrio, ovários e a região ao redor com um transdutor fino, protegido por preservativo descartável e gel, introduzido na vagina. Como fica mais perto dos órgãos, ele mostra mais detalhes do que o ultrassom pela barriga.",
+      "O ultrassom pélvico pela barriga (via abdominal) é a alternativa para quem nunca teve relação sexual ou quando o médico pede essa via.",
+      "Para quem tem suspeita de endometriose, fazemos o ultrassom transvaginal com mapeamento, que segue um protocolo específico e exige preparo intestinal. Os exames são realizados por médicos radiologistas, e o laudo fica pronto em até 40 minutos."
+    ]
+  },
+  "indications": {
+    "title": "Quando o ultrassom transvaginal é indicado",
+    "subtitle": "Situações em que o exame costuma ser pedido:",
+    "items": [
+      {
+        "title": "Cólica forte ou dor pélvica",
+        "text": "Investiga causas de dor na parte baixa da barriga, inclusive durante a menstruação ou a relação."
+      },
+      {
+        "title": "Sangramento fora do normal",
+        "text": "Menstruação muito intensa, irregular ou sangramento fora do período."
+      },
+      {
+        "title": "Miomas e cistos",
+        "text": "Identifica e acompanha miomas, pólipos e cistos de ovário."
+      },
+      {
+        "title": "Suspeita de endometriose",
+        "text": "O mapeamento com preparo intestinal procura focos de endometriose profunda."
+      },
+      {
+        "title": "Planejamento de gravidez",
+        "text": "Avalia útero e ovários de quem tenta engravidar, a pedido do médico."
+      },
+      {
+        "title": "Check-up ginecológico",
+        "text": "Avaliação de rotina solicitada pelo ginecologista, inclusive para conferir a posição do DIU."
+      }
+    ]
+  },
+  "differentials": {
+    "title": "Como é o atendimento na Uno Diagnóstico",
+    "items": [
+      {
+        "title": "Laudo em até 40 minutos",
+        "text": "O laudo fica pronto em até 40 minutos após o exame, no mesmo dia. Ajuda quem tem consulta médica marcada."
+      },
+      {
+        "title": "Médicos radiologistas",
+        "text": "O exame é realizado e laudado por médicos radiologistas com título de especialista (RQE)."
+      },
+      {
+        "title": "Resultado online",
+        "text": "Acesse o laudo pelo nosso portal de resultados, a qualquer hora e de qualquer lugar."
+      },
+      {
+        "title": "Atendimento 7 dias por semana",
+        "text": "Funcionamos todos os dias das 7h às 22h, inclusive finais de semana e feriados."
+      },
+      {
+        "title": "Convênios + particular",
+        "text": "Aceitamos LivSaúde, Unimed, CAMED, FUSEx, ISSEC e atendimento particular com PIX, cartão e dinheiro."
+      },
+      {
+        "title": "Mapeamento de endometriose",
+        "text": "Fazemos o ultrassom transvaginal com protocolo específico e preparo intestinal para endometriose profunda."
+      }
+    ]
+  },
+  "preparation": {
+    "title": "Como se preparar para o ultrassom transvaginal",
+    "intro": "O preparo muda conforme o tipo de exame. A equipe confirma o seu no agendamento.",
+    "items": [
+      "Transvaginal simples: esvazie a bexiga antes do exame; não precisa de jejum",
+      "Pélvico pela barriga: chegue com a bexiga cheia (beba água e evite urinar por 1 a 2 horas antes)",
+      "Mapeamento de endometriose: exige preparo intestinal, que a equipe envia por escrito no agendamento",
+      "O exame pode ser feito durante a menstruação, salvo outra orientação do seu médico",
+      "Traga o pedido médico e exames anteriores"
+    ],
+    "note": "Nossa equipe confirma o preparo específico do seu exame no momento do agendamento pelo WhatsApp."
+  },
+  "process": {
+    "title": "Como é feito o exame",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Agendamento pelo WhatsApp",
+        "text": "Envie o pedido médico e nossa equipe retorna com horários disponíveis e orientações de preparo."
+      },
+      {
+        "number": "2",
+        "title": "Chegada à clínica",
+        "text": "Recepção ágil e sem burocracia. O médico radiologista te recebe e explica o exame."
+      },
+      {
+        "number": "3",
+        "title": "Realização do ultrassom",
+        "text": "Você se deita na maca em posição ginecológica e o médico introduz o transdutor protegido, com gel. O exame dura em geral de 15 a 20 minutos; o mapeamento de endometriose leva mais tempo."
+      },
+      {
+        "number": "4",
+        "title": "Laudo e resultado online",
+        "text": "O laudo assinado pelo radiologista fica pronto em até 40 minutos e também fica disponível no portal de resultados."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "O ultrassom transvaginal dói?",
+      "answer": "Em geral causa só um leve desconforto. Se sentir dor, avise o médico durante o exame."
+    },
+    {
+      "question": "Posso fazer o exame menstruada?",
+      "answer": "Na maioria dos casos, sim. Se o seu médico pediu uma fase específica do ciclo, siga a orientação dele."
+    },
+    {
+      "question": "Quem nunca teve relação sexual pode fazer?",
+      "answer": "Nesse caso, o útero e os ovários são avaliados pelo ultrassom pélvico pela barriga, com a bexiga cheia. Avise no agendamento."
+    },
+    {
+      "question": "O que é o mapeamento de endometriose?",
+      "answer": "É um ultrassom transvaginal com preparo intestinal e protocolo específico, que procura focos de endometriose profunda no intestino, na bexiga e nos ligamentos. Ele precisa ser pedido pelo médico."
+    },
+    {
+      "question": "Preciso de pedido médico?",
+      "answer": "Sim. O ultrassom exige pedido médico com o tipo de exame solicitado."
+    },
+    {
+      "question": "Em quanto tempo recebo o laudo?",
+      "answer": "O laudo fica pronto em até 40 minutos após o exame e também fica disponível no nosso portal de resultados online."
+    },
+    {
+      "question": "Qual o valor do ultrassom transvaginal particular?",
+      "answer": "Ultrassom transvaginal particular na Uno Diagnóstico: {{PRICE_FROM}}. O mapeamento de endometriose tem outro valor: confirme pelo WhatsApp. Aceitamos PIX, cartão de crédito (com opção de parcelamento), débito e dinheiro."
+    }
+  ]
+}

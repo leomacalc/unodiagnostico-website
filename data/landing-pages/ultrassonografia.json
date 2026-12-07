@@ -41,11 +41,13 @@
       },
       {
         "title": "Ultrassom Pélvico e Transvaginal",
-        "text": "Avaliação do útero, ovários e bexiga. Importante em dores pélvicas, sangramento anormal e investigação ginecológica."
+        "text": "Avaliação do útero, ovários e bexiga. Importante em dores pélvicas, sangramento anormal e investigação ginecológica.",
+        "page": "ultrassom-transvaginal"
       },
       {
         "title": "Ultrassom de Tireoide",
-        "text": "Análise detalhada da glândula tireoide, incluindo nódulos, bócio e alterações morfológicas."
+        "text": "Análise detalhada da glândula tireoide, incluindo nódulos, bócio e alterações morfológicas.",
+        "page": "ultrassom-tireoide"
       },
       {
         "title": "Ultrassom Obstétrico e Morfológico",
@@ -54,7 +56,8 @@
       },
       {
         "title": "Ultrassom de Mamas",
-        "text": "Complementar à mamografia, essencial em mamas densas e no acompanhamento de nódulos."
+        "text": "Complementar à mamografia, essencial em mamas densas e no acompanhamento de nódulos.",
+        "page": "ultrassom-mamas"
       },
       {
         "title": "Ultrassom Doppler Vascular",

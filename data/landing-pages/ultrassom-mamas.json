@@ -1,0 +1,165 @@
+{
+  "slug": "ultrassom-mamas",
+  "parent": "ultrassonografia",
+  "exam_name": "Ultrassom de Mamas",
+  "exam_short": "Ultrassom de mamas",
+  "sticky_cta": "Agendar Ultrassom pelo WhatsApp",
+  "price_items": [
+    "uno-us-simples"
+  ],
+  "seo": {
+    "title": "Ultrassom de Mamas em Maracanaú | Uno Diagnóstico",
+    "description": "Ultrassom de mamas em Maracanaú, complemento da mamografia em mamas densas e nódulos. Sem jejum, laudo em até 40 minutos. Particular {{PRICE_FROM}}.",
+    "keywords": "ultrassom de mamas Maracanaú, ultrassom mamário Maracanaú, ultrassonografia das mamas, nódulo na mama ultrassom, ultrassom de mama e axilas, ultrassom mamas particular"
+  },
+  "whatsapp_message": "Olá! Vim pelo site da Uno Diagnóstico e quero agendar um ultrassom de mamas.",
+  "whatsapp_message_price": "Olá! Vim pelo site da Uno Diagnóstico e gostaria de saber o valor particular do ultrassom de mamas.",
+  "hero": {
+    "badge": "Ultrassom de Mamas em Maracanaú",
+    "headline": "Mamas e axilas avaliadas <em>com laudo no mesmo dia</em>",
+    "subtitle": "Ultrassom de mamas realizado por médicos radiologistas, com laudo em até 40 minutos. Complementa a mamografia e não usa radiação.",
+    "cta_primary": "Agende seu Ultrassom pelo WhatsApp",
+    "cta_secondary": "Particular {{PRICE_FROM}}",
+    "trust_badges": [
+      "Sem jejum",
+      "Laudo em até 40 minutos",
+      "7 dias por semana, 7h às 22h",
+      "Convênios + particular (PIX e cartão)"
+    ]
+  },
+  "about": {
+    "title": "O que é o ultrassom de mamas?",
+    "paragraphs": [
+      "O ultrassom de mamas usa ondas sonoras para avaliar o tecido mamário e as axilas. Ele diferencia nódulos sólidos de cistos com líquido e mostra o tamanho e o contorno de cada alteração.",
+      "Ele não substitui a mamografia no rastreamento do câncer de mama: os dois exames se completam. O ultrassom ajuda principalmente em mamas densas, em mulheres jovens e para esclarecer achados da mamografia.",
+      "Na Uno Diagnóstico, o exame é realizado por médicos radiologistas, e o laudo fica pronto em até 40 minutos. A mamografia é feita na mesma clínica, o que facilita fazer os dois quando o médico pede."
+    ]
+  },
+  "indications": {
+    "title": "Quando o ultrassom de mamas é indicado",
+    "subtitle": "O médico costuma pedir o exame nestas situações:",
+    "items": [
+      {
+        "title": "Nódulo ou caroço",
+        "text": "Alteração percebida no autoexame ou pelo médico na consulta."
+      },
+      {
+        "title": "Mamas densas",
+        "text": "Complementa a mamografia quando o tecido denso dificulta a leitura das imagens.",
+        "page": "mamografia"
+      },
+      {
+        "title": "Dor ou secreção",
+        "text": "Investiga dor localizada, vermelhidão ou saída de líquido pelo mamilo."
+      },
+      {
+        "title": "Acompanhamento",
+        "text": "Controle de cistos e nódulos já conhecidos."
+      },
+      {
+        "title": "Mulheres jovens e gestantes",
+        "text": "É o exame de imagem das mamas mais usado antes dos 40 anos e na gravidez, porque não usa radiação."
+      },
+      {
+        "title": "Guia para punção ou biópsia",
+        "text": "Localiza a lesão e orienta a coleta de material, quando indicada.",
+        "page": "biopsia-guiada-ultrassom"
+      }
+    ]
+  },
+  "differentials": {
+    "title": "Como é o atendimento na Uno Diagnóstico",
+    "items": [
+      {
+        "title": "Laudo em até 40 minutos",
+        "text": "O laudo fica pronto em até 40 minutos após o exame, no mesmo dia. Ajuda quem tem consulta médica marcada."
+      },
+      {
+        "title": "Médicos radiologistas",
+        "text": "O exame é realizado e laudado por médicos radiologistas com título de especialista (RQE)."
+      },
+      {
+        "title": "Resultado online",
+        "text": "Acesse o laudo pelo nosso portal de resultados, a qualquer hora e de qualquer lugar."
+      },
+      {
+        "title": "Atendimento 7 dias por semana",
+        "text": "Funcionamos todos os dias das 7h às 22h, inclusive finais de semana e feriados."
+      },
+      {
+        "title": "Convênios + particular",
+        "text": "Aceitamos LivSaúde, Unimed, CAMED, FUSEx, ISSEC e atendimento particular com PIX, cartão e dinheiro."
+      },
+      {
+        "title": "Mamografia na mesma clínica",
+        "text": "Fazemos mamografia digital de segunda a sexta, das 8h às 18h, e sábado, das 8h às 12h."
+      }
+    ]
+  },
+  "preparation": {
+    "title": "Como se preparar para o ultrassom de mamas",
+    "intro": "O exame não precisa de preparo especial.",
+    "items": [
+      "Não precisa de jejum",
+      "Evite cremes, óleos e desodorante nas mamas e axilas no dia do exame",
+      "Prefira roupa de duas peças, que facilita a troca",
+      "Traga o pedido médico e mamografias e ultrassons anteriores para comparação"
+    ],
+    "note": "Nossa equipe confirma as orientações do seu exame no momento do agendamento pelo WhatsApp."
+  },
+  "process": {
+    "title": "Como é feito o exame",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Agendamento pelo WhatsApp",
+        "text": "Envie o pedido médico e nossa equipe retorna com horários disponíveis e orientações de preparo."
+      },
+      {
+        "number": "2",
+        "title": "Chegada à clínica",
+        "text": "Recepção ágil e sem burocracia. O médico radiologista te recebe e explica o exame."
+      },
+      {
+        "number": "3",
+        "title": "Realização do ultrassom",
+        "text": "Você se deita com o braço elevado, o médico aplica um gel e desliza o transdutor sobre as mamas e as axilas. O exame dura em geral de 15 a 20 minutos."
+      },
+      {
+        "number": "4",
+        "title": "Laudo e resultado online",
+        "text": "O laudo assinado pelo radiologista fica pronto em até 40 minutos e também fica disponível no portal de resultados."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "O ultrassom de mamas substitui a mamografia?",
+      "answer": "Não. A mamografia é o exame de rastreamento do câncer de mama a partir dos 40 anos. O ultrassom complementa, principalmente em mamas densas."
+    },
+    {
+      "question": "Precisa de jejum?",
+      "answer": "Não. Só evite cremes e desodorante nas mamas e axilas no dia do exame."
+    },
+    {
+      "question": "O ultrassom avalia as axilas?",
+      "answer": "Sim. O exame de mamas inclui a avaliação dos linfonodos das axilas."
+    },
+    {
+      "question": "Posso fazer grávida ou amamentando?",
+      "answer": "Sim. O ultrassom não usa radiação e é o exame das mamas mais indicado nessas fases."
+    },
+    {
+      "question": "Preciso de pedido médico?",
+      "answer": "Sim. O ultrassom exige pedido médico com o tipo de exame solicitado."
+    },
+    {
+      "question": "Em quanto tempo recebo o laudo?",
+      "answer": "O laudo fica pronto em até 40 minutos após o exame e também fica disponível no nosso portal de resultados online."
+    },
+    {
+      "question": "Qual o valor do ultrassom de mamas particular?",
+      "answer": "Ultrassom de mamas particular na Uno Diagnóstico: {{PRICE_FROM}}. Confirme o valor do seu exame pelo WhatsApp. Aceitamos PIX, cartão de crédito (com opção de parcelamento), débito e dinheiro."
+    }
+  ]
+}
