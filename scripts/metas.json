@@ -1,0 +1,21 @@
+{
+  "_comentario": "Metas de jun/2027 confirmadas pelo Dr. Leonardo em 07/12/2026, e a linha de base daquele dia (método das APIs). Usadas pelo relatório mensal (scripts/relatorio-mensal.js).",
+  "prazo": "2027-06-30",
+  "base_data": "2026-12-07",
+  "cliques_sem_marca_28d": { "meta": 150, "base": 40 },
+  "eventos_principais_28d": { "meta": 150, "base": 71 },
+  "sitemap_indexado_pct": { "meta": 100, "base": 96 },
+  "posicao_exame_maracanau": { "meta": 3 },
+  "sessoes_ia_mes": { "meta": "crescer todo mês", "base": 18 },
+  "pagespeed_celular": { "meta": 90, "base": 95 },
+  "avisos_build": { "meta": 0 },
+  "exames": {
+    "Tomografia": ["tomografia"],
+    "Ressonância": ["ressonancia"],
+    "Ultrassom": ["ultrassom", "ultrassonografia", "ultra som"],
+    "Mamografia": ["mamografia"],
+    "Densitometria": ["densitometria"],
+    "Raio-X": ["raio x", "raio-x", "radiografia"],
+    "Ecocardiograma": ["ecocardiograma", "ecocardiografia"]
+  }
+}

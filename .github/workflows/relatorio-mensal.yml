@@ -1,0 +1,86 @@
+# Relatório mensal do digital da Uno (scripts/relatorio-mensal.js): site, ficha do Google, Google Ads,
+# indexação, PageSpeed, avisos do build e quedas do site, contra as metas de jun/2027 (scripts/metas.json).
+# Roda do dia 1 ao 7 às 8h de Brasília e só segue no primeiro dia útil do mês (scripts/primeiro-dia-util.js).
+# Grava metricas/mensal/AAAA-MM.md e .json no ramo "metricas" e abre um aviso (issue) com o relatório,
+# atribuído ao Leonardo, para ele receber por e-mail. Fora do main, só mostra o resultado no resumo do job.
+name: Relatório mensal
+on:
+  schedule:
+    - cron: '0 11 1-7 * *'
+  push:
+    branches: [claude/project-thread-1cfs52]  # TESTE, tirar antes do merge
+  workflow_dispatch:
+    inputs:
+      mes:
+        description: 'Mês do relatório (AAAA-MM). Vazio = mês passado.'
+        required: false
+permissions:
+  contents: write
+  issues: write
+concurrency: metricas
+jobs:
+  relatorio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Primeiro dia útil?
+        id: dia
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "segue=$(node scripts/primeiro-dia-util.js)" >> "$GITHUB_OUTPUT"
+          else
+            echo "segue=sim" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Conta os avisos do build
+        if: steps.dia.outputs.segue == 'sim'
+        id: build
+        run: |
+          node build.js > "$RUNNER_TEMP/build.log" 2>&1 || true
+          echo "avisos=$(grep -c '^  ! ' "$RUNNER_TEMP/build.log" || true)" >> "$GITHUB_OUTPUT"
+          grep '^  ! ' "$RUNNER_TEMP/build.log" || true
+      - name: Monta o relatório
+        if: steps.dia.outputs.segue == 'sim'
+        env:
+          GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          BUILD_WARNINGS: ${{ steps.build.outputs.avisos }}
+        run: |
+          node scripts/relatorio-mensal.js "$RUNNER_TEMP/rel" "${{ inputs.mes }}"
+          cat "$RUNNER_TEMP/rel/relatorio.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Grava no ramo metricas e abre o aviso
+        if: steps.dia.outputs.segue == 'sim' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          R="$RUNNER_TEMP/rel"
+          MES=$(jq -r .mes.chave "$R/relatorio.json")
+          NOME=$(jq -r .mes.nome "$R/relatorio.json")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin metricas >/dev/null; then
+            git fetch origin metricas && git checkout -B metricas origin/metricas
+          else
+            git checkout --orphan metricas && git rm -rfq . && git clean -fdq
+            echo '{ "git": { "deploymentEnabled": false } }' > vercel.json
+          fi
+          git clean -fdq
+          mkdir -p metricas/mensal
+          cp "$R/relatorio.md" "metricas/mensal/$MES.md"
+          cp "$R/relatorio.json" "metricas/mensal/$MES.json"
+          git add vercel.json metricas
+          git commit -qm "Atualiza relatório mensal: $MES" && git push origin metricas || true
+          gh label create relatorio-mensal --repo "$REPO" --color 0E8A16 \
+            --description "Relatório mensal automático" 2>/dev/null || true
+          JA=$(gh api "repos/$REPO/issues?labels=relatorio-mensal&state=all&per_page=20" \
+            --jq "[.[] | select(.title | endswith(\"$NOME\"))][0].number // empty")
+          if [ -n "$JA" ]; then
+            gh api -X PATCH "repos/$REPO/issues/$JA" -F body=@"$R/relatorio.md" >/dev/null
+          else
+            gh api "repos/$REPO/issues" -f title="Relatório mensal: $NOME" -F body=@"$R/relatorio.md" \
+              -f "labels[]=relatorio-mensal" -f "assignees[]=leomacalc" >/dev/null
+          fi
