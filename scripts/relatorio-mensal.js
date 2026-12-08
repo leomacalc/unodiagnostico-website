@@ -138,20 +138,19 @@ async function indexacao(tok) {
   return { total: urls.length, indexadas: urls.length - fora.length - erros, sem_resposta: erros, fora: fora };
 }
 
+// PageSpeed: com PSI_KEY, a API do PageSpeed Insights; sem chave (a cota pública costuma estar
+// esgotada para o GitHub), as notas do Lighthouse que o workflow roda antes (LIGHTHOUSE_SCORES="93,95,94").
 async function pagespeed(url) {
-  var u = 'https://www.googleapis.com/pagespeedonline/v5/runPagespeed?category=performance&strategy=mobile&url=' + encodeURIComponent(url) +
-    (process.env.PSI_KEY ? '&key=' + process.env.PSI_KEY : '');
-  for (var tentativa = 0; tentativa < 2; tentativa++) {
-    var r = await fetch(u, { signal: AbortSignal.timeout(90000) });
-    var j = await r.json();
-    if (r.ok) {
-      var a = j.lighthouseResult.audits;
-      return { nota: Math.round(j.lighthouseResult.categories.performance.score * 100),
-        lcp: a['largest-contentful-paint'].displayValue, cls: a['cumulative-layout-shift'].displayValue };
-    }
-    if (tentativa) throw new Error('PageSpeed ' + r.status + ': ' + ((j.error && j.error.message) || '').slice(0, 120));
-    await new Promise(function (ok) { setTimeout(ok, 20000); });
+  if (!process.env.PSI_KEY) {
+    var notas = (process.env.LIGHTHOUSE_SCORES || '').split(',').map(Number).filter(function (n) { return n > 0; }).sort(function (a, b) { return a - b; });
+    if (!notas.length) throw new Error('Lighthouse não rodou');
+    return { nota: notas[Math.floor(notas.length / 2)], fonte: 'Lighthouse, celular simulado, mediana de ' + notas.length };
   }
+  var u = 'https://www.googleapis.com/pagespeedonline/v5/runPagespeed?category=performance&strategy=mobile&url=' + encodeURIComponent(url) + '&key=' + process.env.PSI_KEY;
+  var r = await fetch(u, { signal: AbortSignal.timeout(90000) });
+  var j = await r.json();
+  if (!r.ok) throw new Error('PageSpeed ' + r.status + ': ' + ((j.error && j.error.message) || '').slice(0, 120));
+  return { nota: Math.round(j.lighthouseResult.categories.performance.score * 100), fonte: 'PageSpeed Insights' };
 }
 
 async function quedas(p) {
@@ -170,6 +169,16 @@ async function tenta(nome, fn, erros) {
   try { return await fn(); } catch (e) { erros[nome] = e.message.slice(0, 300); return null; }
 }
 
+var SITUACOES = {
+  'URL is unknown to Google': 'o Google ainda não conhece',
+  'Discovered - currently not indexed': 'descoberta, ainda não indexada',
+  'Crawled - currently not indexed': 'rastreada, não indexada',
+  'Duplicate without user-selected canonical': 'tida como duplicada',
+  'Page with redirect': 'redireciona',
+  'Not found (404)': 'não encontrada (404)'
+};
+function situacao(s) { return SITUACOES[s] || s; }
+
 function status(ok) { return ok === null ? '⚪' : ok ? '🟢' : '🟡'; }
 
 function markdown(d) {
@@ -185,14 +194,14 @@ function markdown(d) {
   var cm = M28.gsc ? M28.gsc.cliques_sem_marca : null;
   L.push('| Cliques do Google sem o nome "Uno" (28 dias) | ' + METAS.cliques_sem_marca_28d.meta + ' | ' + fmt(cm) + ' | ' + METAS.cliques_sem_marca_28d.base + ' | ' + status(cm === null ? null : cm >= METAS.cliques_sem_marca_28d.meta) + ' |');
   var ep = M28.ga4 ? M28.ga4.eventos_principais : null;
-  L.push('| Contatos pelo site: WhatsApp e ligação (28 dias) | ' + METAS.eventos_principais_28d.meta + ' | ' + fmt(ep) + ' | ' + METAS.eventos_principais_28d.base + ' | ' + status(ep === null ? null : ep >= METAS.eventos_principais_28d.meta) + ' |');
+  L.push('| Eventos principais do GA4: contatos pelo site (28 dias) | ' + METAS.eventos_principais_28d.meta + ' | ' + fmt(ep) + ' | ' + METAS.eventos_principais_28d.base + ' | ' + status(ep === null ? null : ep >= METAS.eventos_principais_28d.meta) + ' |');
   var ix = d.indexacao, pct = ix ? Math.round(ix.indexadas / ix.total * 100) : null;
   L.push('| Páginas do sitemap no Google | 100% | ' + (ix ? pct + '% (' + ix.indexadas + ' de ' + ix.total + ')' : 'não medido') + ' | ' + METAS.sitemap_indexado_pct.base + '% | ' + status(ix ? pct >= 100 : null) + ' |');
   var px = d.posicoes || [], noTop = px.filter(function (p) { return p.consulta && p.posicao <= METAS.posicao_exame_maracanau.meta; }).length;
   L.push('| Exames no top 3 na busca "exame + Maracanaú" | ' + px.length + ' de ' + px.length + ' | ' + (d.posicoes ? noTop + ' de ' + px.length : 'não medido') + ' | | ' + status(d.posicoes ? noTop === px.length : null) + ' |');
   L.push('| Visitas vindas de IA (ChatGPT, Gemini...) no mês | crescer todo mês | ' + (A ? fmt(A.ia) + variacao(A.ia, B && B.ia) : 'não medido') + ' | ' + METAS.sessoes_ia_mes.base + ' (28d) | ' + status(A && B ? A.ia > B.ia : null) + ' |');
   var ps = d.pagespeed;
-  L.push('| PageSpeed no celular (home) | acima de ' + METAS.pagespeed_celular.meta + ' | ' + (ps ? ps.nota : 'não medido') + ' | ' + METAS.pagespeed_celular.base + ' | ' + status(ps ? ps.nota > METAS.pagespeed_celular.meta : null) + ' |');
+  L.push('| PageSpeed no celular (home) | acima de ' + METAS.pagespeed_celular.meta + ' | ' + (ps ? ps.nota + ' (' + ps.fonte + ')' : 'não medido') + ' | ' + METAS.pagespeed_celular.base + ' | ' + status(ps ? ps.nota > METAS.pagespeed_celular.meta : null) + ' |');
   var bw = d.avisos_build;
   L.push('| Avisos do build | 0 | ' + (bw === null ? 'não medido' : bw) + ' | 0 | ' + status(bw === null ? null : bw === 0) + ' |');
   L.push('');
@@ -203,7 +212,8 @@ function markdown(d) {
   L.push('');
   if (A) {
     L.push('- Visitas (sessões): **' + fmt(A.sessoes) + '**' + variacao(A.sessoes, B && B.sessoes) + ', de ' + fmt(A.usuarios) + ' pessoas');
-    L.push('- Contatos pelo site: **' + fmt(A.eventos_principais) + '**' + variacao(A.eventos_principais, B && B.eventos_principais) + ': ' + fmt(A.whatsapp) + ' cliques no WhatsApp e ' + fmt(A.telefone) + ' no telefone');
+    L.push('- Cliques no WhatsApp: **' + fmt(A.whatsapp) + '**' + variacao(A.whatsapp, B && B.whatsapp) + ' · no telefone: ' + fmt(A.telefone) + variacao(A.telefone, B && B.telefone));
+    L.push('- Eventos principais do GA4 (a medida da meta): **' + fmt(A.eventos_principais) + '**' + variacao(A.eventos_principais, B && B.eventos_principais));
     L.push('- Vindas da busca do Google: ' + fmt(A.busca_organica.sessoes) + ' visitas, ' + fmt(A.busca_organica.eventos) + ' contatos');
     L.push('- Vindas de IA: ' + fmt(A.ia) + variacao(A.ia, B && B.ia));
     if (A.paginas.length) {
@@ -227,7 +237,7 @@ function markdown(d) {
   }
   if (ix && ix.fora.length) {
     L.push('');
-    L.push('Fora do Google: ' + ix.fora.map(function (f) { return '`' + f.url.replace(SITE, '/') + '` (' + f.situacao + ')'; }).join(', '));
+    L.push('Fora do Google: ' + ix.fora.map(function (f) { return '`' + f.url.replace(SITE, '/') + '` (' + situacao(f.situacao) + ')'; }).join(', '));
   }
   L.push('');
 

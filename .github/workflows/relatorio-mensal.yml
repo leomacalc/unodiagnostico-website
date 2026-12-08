@@ -42,12 +42,27 @@ jobs:
           node build.js > "$RUNNER_TEMP/build.log" 2>&1 || true
           echo "avisos=$(grep -c '^  ! ' "$RUNNER_TEMP/build.log" || true)" >> "$GITHUB_OUTPUT"
           grep '^  ! ' "$RUNNER_TEMP/build.log" || true
+      - name: Mede a home no Lighthouse (celular, 3 vezes)
+        if: steps.dia.outputs.segue == 'sim'
+        id: lh
+        continue-on-error: true
+        run: |
+          NOTAS=""
+          for i in 1 2 3; do
+            npx -y lighthouse@12 https://unodiagnostico.com/ --only-categories=performance --form-factor=mobile \
+              --output=json --output-path="$RUNNER_TEMP/lh$i.json" --quiet \
+              --chrome-flags="--headless=new --no-sandbox" || continue
+            NOTAS="$NOTAS$(jq '.categories.performance.score * 100 | round' "$RUNNER_TEMP/lh$i.json"),"
+          done
+          echo "notas=$NOTAS" >> "$GITHUB_OUTPUT"
+          echo "Notas: $NOTAS"
       - name: Monta o relatório
         if: steps.dia.outputs.segue == 'sim'
         env:
           GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
           BUILD_WARNINGS: ${{ steps.build.outputs.avisos }}
+          LIGHTHOUSE_SCORES: ${{ steps.lh.outputs.notas }}
         run: |
           node scripts/relatorio-mensal.js "$RUNNER_TEMP/rel" "${{ inputs.mes }}"
           cat "$RUNNER_TEMP/rel/relatorio.md" >> "$GITHUB_STEP_SUMMARY"
