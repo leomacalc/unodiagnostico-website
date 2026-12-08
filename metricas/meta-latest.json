@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T01:43:53.483Z",
+  "gerado_em": "2026-12-08T01:53:08.031Z",
   "usuario_do_sistema": "uno-leitura",
   "paginas": [
     {
@@ -51,12 +51,12 @@
       },
       "metricas": {
         "reach": 24042,
-        "views": 72855,
-        "accounts_engaged": 287,
-        "total_interactions": 668,
+        "views": 72857,
+        "accounts_engaged": 288,
+        "total_interactions": 670,
         "likes": 395,
         "comments": 17,
-        "shares": 97,
+        "shares": 98,
         "saves": 35,
         "profile_links_taps": 3
       },
@@ -83,7 +83,7 @@
           "legenda": "O ecocardiograma permite avaliar a estrutura e o funcionamento do coração, ajudando a identificar possíveis alterações \ud83d",
           "curtidas": 6,
           "comentarios": 0,
-          "reach": 230,
+          "reach": 231,
           "views": 367,
           "saved": 0,
           "shares": 0,
