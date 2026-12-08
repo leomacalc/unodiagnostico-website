@@ -12,7 +12,8 @@ function show(t, j) { console.log('\n===== ' + t + ' =====\n' + JSON.stringify(j
 (async function () {
   if (!TOKEN) { console.log('sem META_TOKEN'); return; }
   var ACT = 'act_1052812647719579';
-  show('conta', await get(ACT, { fields: 'name,account_status,disable_reason,currency,timezone_name,amount_spent,balance,spend_cap,is_prepay_account,funding_source,funding_source_details,business,min_daily_budget,has_page_authorized_adaccount,user_tasks,capabilities' }));
+  show('conta', await get(ACT, { fields: 'name,account_status,disable_reason,currency,timezone_name,amount_spent,balance,spend_cap,is_prepay_account,funding_source,funding_source_details,business,min_daily_budget' }));
+  return;
   show('conta (problemas)', await get(ACT, { fields: 'failed_delivery_checks,is_notifications_enabled,offsite_pixels_tos_accepted,tos_accepted,user_tos_accepted,agency_client_declaration,can_create_brand_lift_study' }));
   var camps = await get(ACT + '/campaigns', { fields: 'id,name,status,configured_status,effective_status,objective,daily_budget,lifetime_budget,budget_remaining,bid_strategy,special_ad_categories,special_ad_category_country,issues_info,recommendations,start_time,stop_time,created_time,updated_time,spend_cap,smart_promotion_type,buying_type', limit: 50 });
   show('campanhas', camps);
