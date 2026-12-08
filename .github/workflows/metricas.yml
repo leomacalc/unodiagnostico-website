@@ -2,6 +2,9 @@
 # antes da avaliação semanal, e grava no ramo "metricas" (metricas/AAAA-MM-DD.json e
 # metricas/latest.json). O ramo só guarda os relatórios: a Vercel não publica nada dele.
 # A chave da conta de serviço (só leitura) está no segredo GOOGLE_SA_KEY.
+# A Meta (Meta Ads, Instagram, página do Facebook) vem de scripts/meta.js, com o token de
+# leitura do usuário do sistema no segredo META_TOKEN; grava metricas/meta-AAAA-MM-DD.json e
+# metricas/meta-latest.json. Sem o segredo, esse passo é pulado.
 name: Métricas semanais
 on:
   schedule:
@@ -11,6 +14,7 @@ on:
     branches: [main]
     paths:
       - scripts/metricas.js
+      - scripts/meta.js
       - .github/workflows/metricas.yml
 permissions:
   contents: write
@@ -27,10 +31,15 @@ jobs:
         env:
           GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
         run: node scripts/metricas.js "$RUNNER_TEMP/metricas.json"
+      - name: Lê Meta Ads e Instagram
+        if: always()
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: node scripts/meta.js "$RUNNER_TEMP/meta.json"
       - name: Grava no ramo metricas
         if: always()
         run: |
-          test -f "$RUNNER_TEMP/metricas.json" || exit 0
+          test -f "$RUNNER_TEMP/metricas.json" || test -f "$RUNNER_TEMP/meta.json" || exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if git ls-remote --exit-code --heads origin metricas >/dev/null; then
@@ -40,8 +49,14 @@ jobs:
             echo '{ "git": { "deploymentEnabled": false } }' > vercel.json
           fi
           mkdir -p metricas
-          cp "$RUNNER_TEMP/metricas.json" "metricas/$(date -u +%F).json"
-          cp "$RUNNER_TEMP/metricas.json" metricas/latest.json
+          if [ -f "$RUNNER_TEMP/metricas.json" ]; then
+            cp "$RUNNER_TEMP/metricas.json" "metricas/$(date -u +%F).json"
+            cp "$RUNNER_TEMP/metricas.json" metricas/latest.json
+          fi
+          if [ -f "$RUNNER_TEMP/meta.json" ]; then
+            cp "$RUNNER_TEMP/meta.json" "metricas/meta-$(date -u +%F).json"
+            cp "$RUNNER_TEMP/meta.json" metricas/meta-latest.json
+          fi
           git add vercel.json metricas
           git commit -qm "Atualiza métricas: $(date -u +%F)" || exit 0
           git push origin metricas
