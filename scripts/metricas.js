@@ -132,6 +132,9 @@ async function gsc(tok) {
   };
 }
 
+module.exports = { token: token, post: post, BRAND: BRAND, GA4_PROPERTY: GA4_PROPERTY, GSC_SITE: GSC_SITE };
+if (require.main !== module) return;
+
 (async function () {
   var out = process.argv[2] || 'metricas.json';
   if (!process.env.GOOGLE_SA_KEY) throw new Error('Falta o segredo GOOGLE_SA_KEY');
