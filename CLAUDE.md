@@ -501,6 +501,11 @@ Regras:
   com a conta de serviço `uno-site-leitura@uno-site-517021.iam.gserviceaccount.com` (só leitura; chave
   no segredo `GOOGLE_SA_KEY`) e grava `metricas/latest.json` no ramo `metricas` (a Vercel não publica
   esse ramo). A avaliação semanal lê esse arquivo.
+  **Meta (Meta Ads, Instagram e página do Facebook), desde 08/12/2026:** o mesmo Action roda
+  `scripts/meta.js`, que lê a Graph API com o token de um usuário do sistema do Gerenciador de
+  Negócios (só leitura; segredo `META_TOKEN`) e grava `metricas/meta-latest.json` no ramo `metricas`.
+  As contas de anúncio e os perfis são os atribuídos a esse usuário do sistema. Sem o segredo, o
+  passo é pulado. O script nunca altera campanha nem publica nada.
   **Não ligar o Microsoft Clarity** que o painel oferece: é ferramenta de medição e cai na
   regra acima (consentimento e tabela de cookies).
 
