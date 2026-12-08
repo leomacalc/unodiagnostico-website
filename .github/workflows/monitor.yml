@@ -1,0 +1,71 @@
+# Alerta de site fora do ar ou página quebrada (scripts/monitor-site.js).
+# A cada 15 minutos, e 3 minutos depois de cada envio ao main (tempo da Vercel publicar), confere
+# todas as URLs do sitemap, o conteúdo da home, do blog e das páginas de exame, e as imagens delas.
+# Achou problema (confirmado numa 2ª tentativa): abre um aviso (issue) com o rótulo "site-fora-do-ar",
+# atribuído ao Leonardo, e o GitHub manda e-mail/notificação. Problema diferente no mesmo aviso
+# vira comentário; quando tudo volta, o aviso é comentado e fechado sozinho.
+# O job termina "verde" mesmo com o site com problema, para não mandar e-mail de falha a cada 15 min.
+name: Monitor do site
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Espera a Vercel publicar
+        if: github.event_name == 'push'
+        run: sleep 180
+      - name: Confere o site
+        run: node scripts/monitor-site.js "$RUNNER_TEMP/monitor.json"
+      - name: Abre, atualiza ou fecha o aviso
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          R="$RUNNER_TEMP/monitor.json"
+          LABEL=site-fora-do-ar
+          QUANDO=$(TZ=America/Fortaleza date '+%d/%m/%Y %H:%M')
+          gh label create "$LABEL" --repo "$REPO" --color B60205 \
+            --description "Aviso automático do monitor do site" 2>/dev/null || true
+          ABERTO=$(gh api "repos/$REPO/issues?labels=$LABEL&state=open&per_page=1" --jq '.[0].number // empty')
+          if [ "$(jq -r .ok "$R")" = "true" ]; then
+            echo "Site OK: $(jq -r '.paginas' "$R") páginas, $(jq -r '.imagens' "$R") imagens."
+            if [ -n "$ABERTO" ]; then
+              gh api "repos/$REPO/issues/$ABERTO/comments" -f body="✅ Tudo voltou ao normal em $QUANDO (horário de Brasília). [Verificação]($RUN_URL)" >/dev/null
+              gh api -X PATCH "repos/$REPO/issues/$ABERTO" -f state=closed -f state_reason=completed >/dev/null
+            fi
+            exit 0
+          fi
+          LISTA=$(jq -r '.problemas[] | "- \(.url) — \(.problemas | join("; "))"' "$R")
+          ASSINATURA=$(jq -r '[.problemas[].url] | sort | join(" ")' "$R" | md5sum | cut -c1-12)
+          echo "$LISTA"
+          CORPO=$(printf '%s\n\n%s\n\n%s\n\n<!-- assinatura:%s -->' \
+            "⚠️ O monitor achou problema no site em $QUANDO (horário de Brasília), confirmado numa segunda tentativa 1 minuto depois:" \
+            "$LISTA" \
+            "Este aviso fecha sozinho quando tudo voltar. [Verificação]($RUN_URL)" "$ASSINATURA")
+          if [ -z "$ABERTO" ]; then
+            gh api "repos/$REPO/issues" -f title="Site com problema: $(jq -r '.problemas | length' "$R") página(s) ou arquivo(s)" \
+              -f body="$CORPO" -f "labels[]=$LABEL" -f "assignees[]=leomacalc" >/dev/null
+          else
+            JA=$(gh api "repos/$REPO/issues/$ABERTO/comments?per_page=100" --jq '.[].body' | grep -c "assinatura:$ASSINATURA" || true)
+            ORIG=$(gh api "repos/$REPO/issues/$ABERTO" --jq '.body' | grep -c "assinatura:$ASSINATURA" || true)
+            if [ "$JA" = "0" ] && [ "$ORIG" = "0" ]; then
+              gh api "repos/$REPO/issues/$ABERTO/comments" -f body="$CORPO" >/dev/null
+            fi
+          fi
