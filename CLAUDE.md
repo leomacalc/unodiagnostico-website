@@ -501,6 +501,19 @@ Regras:
   com a conta de serviço `uno-site-leitura@uno-site-517021.iam.gserviceaccount.com` (só leitura; chave
   no segredo `GOOGLE_SA_KEY`) e grava `metricas/latest.json` no ramo `metricas` (a Vercel não publica
   esse ramo). A avaliação semanal lê esse arquivo.
+  **Relatório mensal, desde 08/12/2026:** no primeiro dia útil do mês, às 8h de Brasília,
+  `.github/workflows/relatorio-mensal.yml` roda `scripts/relatorio-mensal.js`: mês passado contra o
+  anterior (GA4, Search Console, visitas pelo link da ficha com `utm_campaign=gbp`, custo e cliques do
+  Google Ads pelo vínculo com o GA4), indexação do sitemap (API de inspeção de URL), Lighthouse no
+  celular, avisos do build e quedas do site, tudo contra as metas de jun/2027 de `scripts/metas.json`.
+  Grava `metricas/mensal/AAAA-MM.md` e `.json` no ramo `metricas` e abre um aviso (issue, rótulo
+  `relatorio-mensal`) atribuído ao Leonardo. Para gerar de novo: rodar o workflow à mão, com o mês.
+  **Alerta de site fora do ar, desde 08/12/2026:** `.github/workflows/monitor.yml` roda
+  `scripts/monitor-site.js` a cada 15 minutos e 3 minutos depois de cada envio ao `main`. Confere todas
+  as URLs do sitemap, as imagens da home, do blog e das páginas de exame, e se essas páginas estão
+  inteiras (`<h1>`, botão de WhatsApp, nome do exame, CRM no rodapé, nenhum `{{MARCADOR}}`). Problema
+  confirmado numa 2ª tentativa abre um aviso (rótulo `site-fora-do-ar`) para o Leonardo; o aviso fecha
+  sozinho quando tudo volta. Página de exame nova entra sozinha (lê `data/landing-pages/`).
   **Não ligar o Microsoft Clarity** que o painel oferece: é ferramenta de medição e cai na
   regra acima (consentimento e tabela de cookies).
 

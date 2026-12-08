@@ -10,7 +10,7 @@ on:
   schedule:
     - cron: '*/15 * * * *'
   push:
-    branches: [main, claude/project-thread-1cfs52]  # TESTE: tirar o ramo claude antes do merge
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read

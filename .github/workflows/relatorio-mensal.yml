@@ -7,8 +7,6 @@ name: Relatório mensal
 on:
   schedule:
     - cron: '0 11 1-7 * *'
-  push:
-    branches: [claude/project-thread-1cfs52]  # TESTE, tirar antes do merge
   workflow_dispatch:
     inputs:
       mes:
