@@ -1,60 +1,60 @@
 {
-  "gerado_em": "2026-12-08T01:53:05.446Z",
+  "gerado_em": "2026-12-14T11:18:13.199Z",
   "ga4": {
     "periodo": {
-      "inicio": "2026-11-10",
-      "fim": "2026-12-07"
+      "inicio": "2026-11-16",
+      "fim": "2026-12-13"
     },
-    "sessoes": 901,
-    "usuarios": 631,
-    "eventos_principais": 71,
-    "sessoes_ia": 18,
+    "sessoes": 737,
+    "usuarios": 523,
+    "eventos_principais": 119,
+    "sessoes_ia": 24,
     "canais": [
       {
         "nome": "Organic Search",
-        "sessoes": 603,
-        "eventos_principais": 51
+        "sessoes": 512,
+        "eventos_principais": 81
       },
       {
         "nome": "Direct",
-        "sessoes": 178,
-        "eventos_principais": 2
-      },
-      {
-        "nome": "Referral",
-        "sessoes": 57,
-        "eventos_principais": 9
-      },
-      {
-        "nome": "Cross-network",
-        "sessoes": 30,
-        "eventos_principais": 1
-      },
-      {
-        "nome": "AI Assistant",
-        "sessoes": 18,
-        "eventos_principais": 3
-      },
-      {
-        "nome": "Paid Search",
-        "sessoes": 10,
+        "sessoes": 112,
         "eventos_principais": 5
       },
       {
-        "nome": "Organic Social",
-        "sessoes": 3,
-        "eventos_principais": 0
+        "nome": "Referral",
+        "sessoes": 56,
+        "eventos_principais": 13
+      },
+      {
+        "nome": "AI Assistant",
+        "sessoes": 24,
+        "eventos_principais": 8
+      },
+      {
+        "nome": "Paid Search",
+        "sessoes": 21,
+        "eventos_principais": 10
+      },
+      {
+        "nome": "Cross-network",
+        "sessoes": 9,
+        "eventos_principais": 2
       },
       {
         "nome": "Unassigned",
         "sessoes": 2,
+        "eventos_principais": 0
+      },
+      {
+        "nome": "Organic Social",
+        "sessoes": 1,
         "eventos_principais": 0
       }
     ],
     "eventos": [
       {
         "nome": "whatsapp_click",
-        "quantidade": 224
+        "quantidade": 191
       },
       {
         "nome": "phone_click",
@@ -64,51 +64,56 @@
     "paginas_de_entrada": [
       {
         "nome": "/",
-        "sessoes": 738,
-        "eventos_principais": 55
+        "sessoes": 590,
+        "eventos_principais": 91
       },
       {
         "nome": "/ressonancia-magnetica",
-        "sessoes": 42,
-        "eventos_principais": 8
-      },
-      {
-        "nome": "/tomografia",
-        "sessoes": 39,
-        "eventos_principais": 1
+        "sessoes": 37,
+        "eventos_principais": 13
       },
       {
         "nome": "(not set)",
-        "sessoes": 38,
+        "sessoes": 33,
         "eventos_principais": 0
       },
       {
+        "nome": "/tomografia",
+        "sessoes": 23,
+        "eventos_principais": 1
+      },
+      {
         "nome": "/ultrassonografia",
-        "sessoes": 8,
+        "sessoes": 11,
+        "eventos_principais": 5
+      },
+      {
+        "nome": "/ultrassom-obstetrico",
+        "sessoes": 9,
+        "eventos_principais": 5
+      },
+      {
+        "nome": "/radiografia-digital",
+        "sessoes": 4,
+        "eventos_principais": 0
+      },
+      {
+        "nome": "/biopsia-guiada-ultrassom",
+        "sessoes": 3,
         "eventos_principais": 1
       },
       {
         "nome": "/blog/mitos-e-verdades-sobre-radiacao-em-exames-de-imagem",
-        "sessoes": 5,
-        "eventos_principais": 0
-      },
-      {
-        "nome": "/ultrassom-obstetrico",
-        "sessoes": 5,
-        "eventos_principais": 4
-      },
-      {
-        "nome": "/blog/raio-x-tomografia-ou-ressonancia-qual-exame-fazer",
-        "sessoes": 4,
+        "sessoes": 3,
         "eventos_principais": 0
       },
       {
         "nome": "/ecocardiografia",
-        "sessoes": 4,
+        "sessoes": 3,
         "eventos_principais": 1
       },
       {
-        "nome": "/radiografia-digital",
+        "nome": "/ultrassom-abdome-total",
         "sessoes": 3,
         "eventos_principais": 0
       },
@@ -123,13 +128,18 @@
         "eventos_principais": 0
       },
       {
-        "nome": "/blog/ressonancia-magnetica-em-operacao-maracanau",
+        "nome": "/densitometria-ossea",
+        "sessoes": 2,
+        "eventos_principais": 1
+      },
+      {
+        "nome": "/politica-de-privacidade",
         "sessoes": 2,
         "eventos_principais": 0
       },
       {
-        "nome": "/blog/agosto-laranja-esclerose-multipla-ressonancia-maracanau",
-        "sessoes": 1,
+        "nome": "/ultrassom-transvaginal",
+        "sessoes": 2,
         "eventos_principais": 0
       },
       {
@@ -138,12 +148,17 @@
         "eventos_principais": 0
       },
       {
-        "nome": "/blog/densitometria-ossea-osteoporose-maracanau",
+        "nome": "/blog/entorse-tornozelo-raio-x-maracanau",
         "sessoes": 1,
         "eventos_principais": 0
       },
       {
-        "nome": "/blog/mamografia-rastreamento-cancer-de-mama",
+        "nome": "/blog/raio-x-tomografia-ou-ressonancia-qual-exame-fazer",
+        "sessoes": 1,
+        "eventos_principais": 0
+      },
+      {
+        "nome": "/blog/ressonancia-magnetica-em-operacao-maracanau",
         "sessoes": 1,
         "eventos_principais": 0
       },
@@ -153,17 +168,7 @@
         "eventos_principais": 0
       },
       {
-        "nome": "/blog/tomografia-seios-da-face-sinusite-maracanau",
-        "sessoes": 1,
-        "eventos_principais": 0
-      },
-      {
         "nome": "/mamografia",
-        "sessoes": 1,
-        "eventos_principais": 0
-      },
-      {
-        "nome": "/ultrassom-abdome-total",
         "sessoes": 1,
         "eventos_principais": 0
       },
@@ -171,487 +176,506 @@
         "nome": "/ultrassom-doppler",
         "sessoes": 1,
         "eventos_principais": 1
+      },
+      {
+        "nome": "/ultrassom-tireoide",
+        "sessoes": 1,
+        "eventos_principais": 0
       }
     ]
   },
   "search_console": {
     "periodo": {
-      "inicio": "2026-11-08",
-      "fim": "2026-12-05"
+      "inicio": "2026-11-14",
+      "fim": "2026-12-11"
     },
-    "cliques": 567,
-    "impressoes": 15982,
-    "posicao": 4.2,
+    "cliques": 553,
+    "impressoes": 15187,
+    "posicao": 4.3,
     "top1000": {
-      "cliques": 344,
-      "cliques_sem_marca": 39,
-      "impressoes_sem_marca": 4782,
-      "impressoes": 6320
+      "cliques": 313,
+      "cliques_sem_marca": 34,
+      "impressoes_sem_marca": 4281,
+      "impressoes": 5689
     },
     "consultas_sem_marca": [
       {
         "chave": "tomografia",
         "cliques": 1,
-        "impressoes": 209,
+        "impressoes": 192,
         "ctr": 0.5,
-        "posicao": 3.3
+        "posicao": 3.2
       },
       {
         "chave": "ressonância magnética",
         "cliques": 0,
-        "impressoes": 190,
+        "impressoes": 184,
         "ctr": 0,
         "posicao": 2.2
       },
       {
         "chave": "ecocardiograma",
         "cliques": 0,
-        "impressoes": 182,
+        "impressoes": 166,
         "ctr": 0,
-        "posicao": 2.7
+        "posicao": 2.9
       },
       {
         "chave": "endoscopia",
         "cliques": 0,
-        "impressoes": 147,
+        "impressoes": 135,
         "ctr": 0,
-        "posicao": 3
+        "posicao": 3.1
       },
       {
         "chave": "ultrassom abdominal total",
         "cliques": 0,
-        "impressoes": 130,
+        "impressoes": 126,
         "ctr": 0,
         "posicao": 2.3
       },
       {
-        "chave": "diagnóstico",
-        "cliques": 0,
-        "impressoes": 113,
-        "ctr": 0,
-        "posicao": 4.3
-      },
-      {
         "chave": "eletroneuromiografia",
         "cliques": 0,
-        "impressoes": 110,
+        "impressoes": 94,
         "ctr": 0,
-        "posicao": 3.3
+        "posicao": 3.4
       },
       {
-        "chave": "unimagem",
-        "cliques": 1,
-        "impressoes": 108,
-        "ctr": 0.9,
-        "posicao": 7.9
+        "chave": "ultrassom virilha",
+        "cliques": 0,
+        "impressoes": 80,
+        "ctr": 0,
+        "posicao": 2
       },
       {
         "chave": "ultrassom",
         "cliques": 1,
-        "impressoes": 91,
-        "ctr": 1.1,
+        "impressoes": 79,
+        "ctr": 1.3,
         "posicao": 1.3
       },
       {
         "chave": "ultrassom obstétrica",
         "cliques": 0,
-        "impressoes": 82,
+        "impressoes": 70,
         "ctr": 0,
-        "posicao": 2.5
+        "posicao": 2.8
       },
       {
-        "chave": "doctor near me",
-        "cliques": 0,
-        "impressoes": 72,
-        "ctr": 0,
-        "posicao": 1
-      },
-      {
-        "chave": "ressonância",
-        "cliques": 0,
-        "impressoes": 66,
-        "ctr": 0,
-        "posicao": 2.4
+        "chave": "unimagem",
+        "cliques": 1,
+        "impressoes": 69,
+        "ctr": 1.4,
+        "posicao": 8.2
       },
       {
         "chave": "clínica em maracanaú que faz ultrassom",
         "cliques": 2,
         "impressoes": 63,
         "ctr": 3.2,
-        "posicao": 2
+        "posicao": 3.2
+      },
+      {
+        "chave": "ressonância",
+        "cliques": 0,
+        "impressoes": 61,
+        "ctr": 0,
+        "posicao": 2.4
       },
       {
         "chave": "diagnostico",
         "cliques": 0,
-        "impressoes": 62,
+        "impressoes": 60,
         "ctr": 0,
-        "posicao": 11.2
+        "posicao": 11
       },
       {
-        "chave": "ultrassonografia",
+        "chave": "diagnóstico",
         "cliques": 0,
-        "impressoes": 61,
+        "impressoes": 60,
         "ctr": 0,
-        "posicao": 2
+        "posicao": 2.4
       },
       {
         "chave": "ultrassom maracanau",
         "cliques": 0,
-        "impressoes": 59,
+        "impressoes": 56,
         "ctr": 0,
-        "posicao": 2.2
+        "posicao": 2.5
       },
       {
-        "chave": "radiologia",
+        "chave": "ultrassonografia",
         "cliques": 0,
-        "impressoes": 58,
-        "ctr": 0,
-        "posicao": 2.8
-      },
-      {
-        "chave": "urgent care near me",
-        "cliques": 0,
-        "impressoes": 57,
-        "ctr": 0,
-        "posicao": 1.5
-      },
-      {
-        "chave": "clínica em maracanaú",
-        "cliques": 1,
-        "impressoes": 55,
-        "ctr": 1.8,
-        "posicao": 5.7
-      },
-      {
-        "chave": "raio x",
-        "cliques": 0,
-        "impressoes": 55,
-        "ctr": 0,
-        "posicao": 1.9
-      },
-      {
-        "chave": "ultrassom virilha",
-        "cliques": 0,
-        "impressoes": 50,
+        "impressoes": 56,
         "ctr": 0,
         "posicao": 2
-      },
-      {
-        "chave": "ultrassom com doppler",
-        "cliques": 0,
-        "impressoes": 47,
-        "ctr": 0,
-        "posicao": 3.2
-      },
-      {
-        "chave": "mamografia",
-        "cliques": 0,
-        "impressoes": 44,
-        "ctr": 0,
-        "posicao": 2.8
-      },
-      {
-        "chave": "clínica de ultrassom em maracanaú",
-        "cliques": 0,
-        "impressoes": 43,
-        "ctr": 0,
-        "posicao": 2.3
-      },
-      {
-        "chave": "clinica de imagem maracanau",
-        "cliques": 3,
-        "impressoes": 42,
-        "ctr": 7.1,
-        "posicao": 1.1
       },
       {
         "chave": "endoscopia maracanau",
         "cliques": 1,
-        "impressoes": 42,
-        "ctr": 2.4,
+        "impressoes": 55,
+        "ctr": 1.8,
         "posicao": 1.4
       },
       {
-        "chave": "unimagem maracanaú",
-        "cliques": 1,
-        "impressoes": 42,
-        "ctr": 2.4,
-        "posicao": 4.5
-      },
-      {
-        "chave": "laboratório maracanau",
+        "chave": "raio x",
         "cliques": 0,
-        "impressoes": 42,
+        "impressoes": 52,
         "ctr": 0,
-        "posicao": 6.5
+        "posicao": 1.9
       },
       {
-        "chave": "uni",
+        "chave": "radiologia",
         "cliques": 0,
-        "impressoes": 42,
-        "ctr": 0,
-        "posicao": 4.9
-      },
-      {
-        "chave": "clinica maracanau",
-        "cliques": 0,
-        "impressoes": 38,
-        "ctr": 0,
-        "posicao": 4.9
-      },
-      {
-        "chave": "exame",
-        "cliques": 0,
-        "impressoes": 36,
+        "impressoes": 51,
         "ctr": 0,
         "posicao": 2.8
       },
       {
-        "chave": "clinica de ultrassom maracanau",
-        "cliques": 2,
-        "impressoes": 32,
-        "ctr": 6.3,
-        "posicao": 2.7
-      },
-      {
-        "chave": "ressonância magnética maracanau",
-        "cliques": 3,
-        "impressoes": 31,
-        "ctr": 9.7,
-        "posicao": 1.3
-      },
-      {
-        "chave": "doppler",
+        "chave": "ultrassom com doppler",
         "cliques": 0,
-        "impressoes": 31,
+        "impressoes": 44,
         "ctr": 0,
-        "posicao": 3.8
+        "posicao": 3.3
       },
       {
-        "chave": "ultrassom 3d",
+        "chave": "doctor near me",
         "cliques": 0,
-        "impressoes": 31,
+        "impressoes": 43,
         "ctr": 0,
-        "posicao": 3.1
+        "posicao": 1
       },
       {
         "chave": "ultrassom em maracanaú",
-        "cliques": 0,
-        "impressoes": 31,
-        "ctr": 0,
-        "posicao": 2.7
+        "cliques": 1,
+        "impressoes": 41,
+        "ctr": 2.4,
+        "posicao": 2.3
       },
       {
-        "chave": "laboratorio maracanau",
+        "chave": "clínica de ultrassom em maracanaú",
         "cliques": 0,
-        "impressoes": 30,
+        "impressoes": 41,
         "ctr": 0,
-        "posicao": 8.7
+        "posicao": 2.2
+      },
+      {
+        "chave": "uni",
+        "cliques": 0,
+        "impressoes": 41,
+        "ctr": 0,
+        "posicao": 4.8
+      },
+      {
+        "chave": "mamografia",
+        "cliques": 0,
+        "impressoes": 40,
+        "ctr": 0,
+        "posicao": 2.9
+      },
+      {
+        "chave": "laboratório maracanau",
+        "cliques": 0,
+        "impressoes": 39,
+        "ctr": 0,
+        "posicao": 7.9
+      },
+      {
+        "chave": "unimagem maracanaú",
+        "cliques": 1,
+        "impressoes": 37,
+        "ctr": 2.7,
+        "posicao": 4.4
       },
       {
         "chave": "ultrassonografia obstétrica",
         "cliques": 0,
-        "impressoes": 30,
+        "impressoes": 36,
         "ctr": 0,
         "posicao": 2
       },
       {
-        "chave": "clinica sim",
+        "chave": "laboratorio maracanau",
         "cliques": 0,
-        "impressoes": 29,
+        "impressoes": 35,
         "ctr": 0,
-        "posicao": 3.1
+        "posicao": 8.6
       },
       {
-        "chave": "clinicas em maracanaú",
-        "cliques": 0,
-        "impressoes": 29,
-        "ctr": 0,
-        "posicao": 6.2
+        "chave": "ressonância magnética maracanau",
+        "cliques": 2,
+        "impressoes": 34,
+        "ctr": 5.9,
+        "posicao": 1.6
       },
       {
-        "chave": "clinicas maracanau",
-        "cliques": 1,
+        "chave": "clinica de imagem maracanau",
+        "cliques": 2,
+        "impressoes": 32,
+        "ctr": 6.3,
+        "posicao": 1.1
+      },
+      {
+        "chave": "exame",
+        "cliques": 0,
+        "impressoes": 31,
+        "ctr": 0,
+        "posicao": 2.7
+      },
+      {
+        "chave": "clinica maracanau",
+        "cliques": 0,
         "impressoes": 28,
-        "ctr": 3.6,
-        "posicao": 6
-      },
-      {
-        "chave": "laboratório em maracanaú",
-        "cliques": 0,
-        "impressoes": 28,
-        "ctr": 0,
-        "posicao": 5.9
-      },
-      {
-        "chave": "ecocardiograma com doppler",
-        "cliques": 0,
-        "impressoes": 26,
-        "ctr": 0,
-        "posicao": 2.9
-      },
-      {
-        "chave": "unimed maracanau",
-        "cliques": 0,
-        "impressoes": 26,
-        "ctr": 0,
-        "posicao": 4.3
-      },
-      {
-        "chave": "exames unimed",
-        "cliques": 0,
-        "impressoes": 21,
         "ctr": 0,
         "posicao": 4
       },
       {
-        "chave": "clinica ultrassom",
+        "chave": "ecocardiograma com doppler",
+        "cliques": 0,
+        "impressoes": 28,
+        "ctr": 0,
+        "posicao": 2.8
+      },
+      {
+        "chave": "ultrassom 3d",
+        "cliques": 0,
+        "impressoes": 28,
+        "ctr": 0,
+        "posicao": 3
+      },
+      {
+        "chave": "clínica em maracanaú",
+        "cliques": 0,
+        "impressoes": 24,
+        "ctr": 0,
+        "posicao": 5
+      },
+      {
+        "chave": "doppler",
+        "cliques": 0,
+        "impressoes": 24,
+        "ctr": 0,
+        "posicao": 3.9
+      },
+      {
+        "chave": "exames unimed",
+        "cliques": 0,
+        "impressoes": 23,
+        "ctr": 0,
+        "posicao": 3.9
+      },
+      {
+        "chave": "clinica de ultrassom maracanau",
+        "cliques": 1,
+        "impressoes": 21,
+        "ctr": 4.8,
+        "posicao": 3
+      },
+      {
+        "chave": "clinica sim",
+        "cliques": 0,
+        "impressoes": 21,
+        "ctr": 0,
+        "posicao": 3.5
+      },
+      {
+        "chave": "una laboratorio",
+        "cliques": 0,
+        "impressoes": 20,
+        "ctr": 0,
+        "posicao": 8.5
+      },
+      {
+        "chave": "clinicas maracanau",
         "cliques": 0,
         "impressoes": 19,
         "ctr": 0,
-        "posicao": 2.9
+        "posicao": 4.8
+      },
+      {
+        "chave": "clinica que faz ultrassom",
+        "cliques": 1,
+        "impressoes": 17,
+        "ctr": 5.9,
+        "posicao": 1.9
+      },
+      {
+        "chave": "unidiagnostico",
+        "cliques": 1,
+        "impressoes": 17,
+        "ctr": 5.9,
+        "posicao": 6.6
       },
       {
         "chave": "exames",
         "cliques": 0,
-        "impressoes": 19,
+        "impressoes": 17,
         "ctr": 0,
-        "posicao": 2.1
+        "posicao": 2
       },
       {
-        "chave": "exame na",
+        "chave": "unimed maracanau",
         "cliques": 0,
-        "impressoes": 18,
+        "impressoes": 17,
         "ctr": 0,
-        "posicao": 6.5
+        "posicao": 4.1
+      },
+      {
+        "chave": "radiografia",
+        "cliques": 0,
+        "impressoes": 15,
+        "ctr": 0,
+        "posicao": 1
+      },
+      {
+        "chave": "laboratório em maracanaú",
+        "cliques": 0,
+        "impressoes": 14,
+        "ctr": 0,
+        "posicao": 4.2
       },
       {
         "chave": "morfológica",
         "cliques": 0,
-        "impressoes": 18,
+        "impressoes": 14,
         "ctr": 0,
-        "posicao": 2.3
+        "posicao": 2.4
       },
       {
         "chave": "ressonancia",
         "cliques": 0,
-        "impressoes": 18,
+        "impressoes": 14,
         "ctr": 0,
-        "posicao": 1.9
+        "posicao": 2
       }
     ],
     "paginas": [
       {
         "chave": "https://unodiagnostico.com/",
-        "cliques": 526,
-        "impressoes": 14059,
-        "ctr": 3.7,
-        "posicao": 3.7
-      },
-      {
-        "chave": "https://unodiagnostico.com/ressonancia-magnetica/",
-        "cliques": 15,
-        "impressoes": 1906,
-        "ctr": 0.8,
-        "posicao": 5
-      },
-      {
-        "chave": "https://unodiagnostico.com/tomografia/",
-        "cliques": 9,
-        "impressoes": 763,
-        "ctr": 1.2,
-        "posicao": 3.9
-      },
-      {
-        "chave": "https://unodiagnostico.com/ecocardiografia/",
-        "cliques": 5,
-        "impressoes": 266,
-        "ctr": 1.9,
+        "cliques": 486,
+        "impressoes": 11796,
+        "ctr": 4.1,
         "posicao": 4
       },
       {
-        "chave": "https://unodiagnostico.com/blog/mitos-e-verdades-sobre-radiacao-em-exames-de-imagem/",
-        "cliques": 3,
-        "impressoes": 72,
-        "ctr": 4.2,
-        "posicao": 7.3
+        "chave": "https://unodiagnostico.com/ressonancia-magnetica/",
+        "cliques": 16,
+        "impressoes": 1793,
+        "ctr": 0.9,
+        "posicao": 4.9
       },
       {
-        "chave": "https://unodiagnostico.com/blog/ressonancia-magnetica-em-operacao-maracanau/",
-        "cliques": 3,
-        "impressoes": 573,
-        "ctr": 0.5,
-        "posicao": 5.5
+        "chave": "https://unodiagnostico.com/tomografia/",
+        "cliques": 16,
+        "impressoes": 1157,
+        "ctr": 1.4,
+        "posicao": 3.9
       },
       {
         "chave": "https://unodiagnostico.com/ultrassom-obstetrico/",
-        "cliques": 3,
-        "impressoes": 141,
-        "ctr": 2.1,
-        "posicao": 6.3
+        "cliques": 10,
+        "impressoes": 261,
+        "ctr": 3.8,
+        "posicao": 6.1
+      },
+      {
+        "chave": "https://unodiagnostico.com/ecocardiografia/",
+        "cliques": 8,
+        "impressoes": 364,
+        "ctr": 2.2,
+        "posicao": 4.3
+      },
+      {
+        "chave": "https://unodiagnostico.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+        "cliques": 7,
+        "impressoes": 1494,
+        "ctr": 0.5,
+        "posicao": 2.5
       },
       {
         "chave": "https://unodiagnostico.com/ultrassonografia/",
+        "cliques": 7,
+        "impressoes": 563,
+        "ctr": 1.2,
+        "posicao": 4.5
+      },
+      {
+        "chave": "https://unodiagnostico.com/radiografia-digital/",
+        "cliques": 4,
+        "impressoes": 672,
+        "ctr": 0.6,
+        "posicao": 4
+      },
+      {
+        "chave": "https://unodiagnostico.com/densitometria-ossea/",
         "cliques": 3,
-        "impressoes": 366,
-        "ctr": 0.8,
+        "impressoes": 173,
+        "ctr": 1.7,
+        "posicao": 2.8
+      },
+      {
+        "chave": "https://unodiagnostico.com/blog/mitos-e-verdades-sobre-radiacao-em-exames-de-imagem/",
+        "cliques": 2,
+        "impressoes": 52,
+        "ctr": 3.8,
+        "posicao": 7.4
+      },
+      {
+        "chave": "https://unodiagnostico.com/blog/ressonancia-magnetica-em-operacao-maracanau/",
+        "cliques": 2,
+        "impressoes": 540,
+        "ctr": 0.4,
         "posicao": 4.7
+      },
+      {
+        "chave": "https://unodiagnostico.com/ultrassom-abdome-total/",
+        "cliques": 2,
+        "impressoes": 85,
+        "ctr": 2.4,
+        "posicao": 7.2
       },
       {
         "chave": "https://unodiagnostico.com/blog/",
         "cliques": 1,
-        "impressoes": 701,
-        "ctr": 0.1,
+        "impressoes": 639,
+        "ctr": 0.2,
         "posicao": 3.2
       },
       {
         "chave": "https://unodiagnostico.com/blog/biopsia-puncao-guiada-imagem-maracanau/",
         "cliques": 1,
-        "impressoes": 16,
-        "ctr": 6.3,
-        "posicao": 4.4
-      },
-      {
-        "chave": "https://unodiagnostico.com/blog/densitometria-ossea-osteoporose-maracanau/",
-        "cliques": 1,
-        "impressoes": 72,
-        "ctr": 1.4,
-        "posicao": 6.5
-      },
-      {
-        "chave": "https://unodiagnostico.com/densitometria-ossea/",
-        "cliques": 1,
-        "impressoes": 132,
-        "ctr": 0.8,
-        "posicao": 2.5
+        "impressoes": 11,
+        "ctr": 9.1,
+        "posicao": 4.3
       },
       {
         "chave": "https://unodiagnostico.com/mamografia/",
         "cliques": 1,
-        "impressoes": 97,
-        "ctr": 1,
-        "posicao": 3.6
-      },
-      {
-        "chave": "https://unodiagnostico.com/radiografia-digital/",
-        "cliques": 1,
-        "impressoes": 466,
-        "ctr": 0.2,
+        "impressoes": 139,
+        "ctr": 0.7,
         "posicao": 3.9
-      },
-      {
-        "chave": "https://unodiagnostico.com/ultrassom-abdome-total/",
-        "cliques": 1,
-        "impressoes": 47,
-        "ctr": 2.1,
-        "posicao": 7.9
       },
       {
         "chave": "https://unodiagnostico.com/ultrassom-doppler/",
         "cliques": 1,
-        "impressoes": 61,
-        "ctr": 1.6,
-        "posicao": 7.5
+        "impressoes": 96,
+        "ctr": 1,
+        "posicao": 7.1
+      },
+      {
+        "chave": "https://unodiagnostico.com/ultrassom-transvaginal/",
+        "cliques": 1,
+        "impressoes": 16,
+        "ctr": 6.3,
+        "posicao": 4.3
+      },
+      {
+        "chave": "https://unodiagnostico.com/biopsia-guiada-ultrassom/",
+        "cliques": 0,
+        "impressoes": 19,
+        "ctr": 0,
+        "posicao": 4.7
       },
       {
         "chave": "https://unodiagnostico.com/blog/agosto-laranja-esclerose-multipla-ressonancia-maracanau/",
@@ -663,23 +687,30 @@
       {
         "chave": "https://unodiagnostico.com/blog/calculos-renais-diagnostico-imagem-maracanau/",
         "cliques": 0,
-        "impressoes": 36,
+        "impressoes": 23,
         "ctr": 0,
-        "posicao": 7.9
+        "posicao": 8.1
       },
       {
         "chave": "https://unodiagnostico.com/blog/chikungunya-dor-articulacoes-ultrassom-maracanau/",
         "cliques": 0,
-        "impressoes": 9,
+        "impressoes": 8,
         "ctr": 0,
-        "posicao": 6.6
+        "posicao": 5.9
       },
       {
         "chave": "https://unodiagnostico.com/blog/dengue-sinais-alarme-ultrassom-abdome-maracanau/",
         "cliques": 0,
-        "impressoes": 42,
+        "impressoes": 43,
         "ctr": 0,
         "posicao": 6.9
+      },
+      {
+        "chave": "https://unodiagnostico.com/blog/densitometria-ossea-osteoporose-maracanau/",
+        "cliques": 0,
+        "impressoes": 69,
+        "ctr": 0,
+        "posicao": 6.3
       },
       {
         "chave": "https://unodiagnostico.com/blog/dia-mundial-coracao-ecocardiograma-maracanau/",
@@ -691,16 +722,30 @@
       {
         "chave": "https://unodiagnostico.com/blog/dia-mundial-diabetes-doppler-arterial-pernas-maracanau/",
         "cliques": 0,
-        "impressoes": 37,
+        "impressoes": 66,
         "ctr": 0,
-        "posicao": 5.2
+        "posicao": 5.4
       },
       {
         "chave": "https://unodiagnostico.com/blog/dia-mundial-hipertensao-exames-imagem-orgaos-alvo-maracanau/",
         "cliques": 0,
-        "impressoes": 5,
+        "impressoes": 6,
         "ctr": 0,
-        "posicao": 6.4
+        "posicao": 6.8
+      },
+      {
+        "chave": "https://unodiagnostico.com/blog/entorse-tornozelo-raio-x-maracanau/",
+        "cliques": 0,
+        "impressoes": 123,
+        "ctr": 0,
+        "posicao": 4.4
+      },
+      {
+        "chave": "https://unodiagnostico.com/blog/esteatose-hepatica-ultrassom-abdominal-maracanau/",
+        "cliques": 0,
+        "impressoes": 29,
+        "ctr": 0,
+        "posicao": 6.8
       },
       {
         "chave": "https://unodiagnostico.com/blog/formigamento-maos-tunel-carpo-ultrassom-maracanau/",
@@ -712,9 +757,9 @@
       {
         "chave": "https://unodiagnostico.com/blog/hernia-virilha-umbigo-ultrassom-maracanau/",
         "cliques": 0,
-        "impressoes": 176,
+        "impressoes": 421,
         "ctr": 0,
-        "posicao": 5.1
+        "posicao": 5.6
       },
       {
         "chave": "https://unodiagnostico.com/blog/julho-verde-cancer-cabeca-pescoco-exames-imagem-maracanau/",
@@ -724,18 +769,11 @@
         "posicao": 12
       },
       {
-        "chave": "https://unodiagnostico.com/blog/maio-amarelo-tomografia-apos-acidente-transito-maracanau/",
+        "chave": "https://unodiagnostico.com/blog/mamografia-rastreamento-cancer-de-mama/",
         "cliques": 0,
         "impressoes": 1,
         "ctr": 0,
-        "posicao": 10
-      },
-      {
-        "chave": "https://unodiagnostico.com/blog/mamografia-rastreamento-cancer-de-mama/",
-        "cliques": 0,
-        "impressoes": 3,
-        "ctr": 0,
-        "posicao": 7.7
+        "posicao": 8
       },
       {
         "chave": "https://unodiagnostico.com/blog/novembro-azul-ultrassom-prostata-maracanau/",
@@ -747,77 +785,77 @@
       {
         "chave": "https://unodiagnostico.com/blog/ombro-manguito-rotador-ultrassom-ressonancia-maracanau/",
         "cliques": 0,
-        "impressoes": 56,
+        "impressoes": 44,
         "ctr": 0,
-        "posicao": 8.2
+        "posicao": 8
       },
       {
         "chave": "https://unodiagnostico.com/blog/outubro-rosa-mamografia-aos-40-anos-maracanau/",
         "cliques": 0,
-        "impressoes": 22,
+        "impressoes": 24,
         "ctr": 0,
-        "posicao": 11.5
+        "posicao": 11.2
       },
       {
         "chave": "https://unodiagnostico.com/blog/pedra-na-vesicula-ultrassom-maracanau/",
         "cliques": 0,
-        "impressoes": 90,
+        "impressoes": 210,
         "ctr": 0,
         "posicao": 7.3
       },
       {
         "chave": "https://unodiagnostico.com/blog/perda-memoria-alzheimer-exames-imagem-maracanau/",
         "cliques": 0,
-        "impressoes": 13,
+        "impressoes": 14,
         "ctr": 0,
-        "posicao": 7.4
+        "posicao": 6.9
       },
       {
         "chave": "https://unodiagnostico.com/blog/pneumonia-raio-x-tomografia-torax-maracanau/",
         "cliques": 0,
-        "impressoes": 5,
+        "impressoes": 8,
         "ctr": 0,
-        "posicao": 7.4
+        "posicao": 8
       },
       {
         "chave": "https://unodiagnostico.com/blog/raio-x-tomografia-ou-ressonancia-qual-exame-fazer/",
         "cliques": 0,
-        "impressoes": 532,
+        "impressoes": 265,
         "ctr": 0,
         "posicao": 8.1
       },
       {
         "chave": "https://unodiagnostico.com/blog/raio-x-torax-indicacoes-maracanau/",
         "cliques": 0,
-        "impressoes": 6,
+        "impressoes": 7,
         "ctr": 0,
-        "posicao": 4.7
+        "posicao": 5
       },
       {
         "chave": "https://unodiagnostico.com/blog/rastreamento-cancer-pulmao-tomografia-baixa-dose-maracanau/",
         "cliques": 0,
-        "impressoes": 8,
+        "impressoes": 6,
         "ctr": 0,
-        "posicao": 8.5
+        "posicao": 8
       },
       {
         "chave": "https://unodiagnostico.com/blog/ressonancia-magnetica-coluna-lombar-hernia-disco-maracanau/",
         "cliques": 0,
-        "impressoes": 7,
+        "impressoes": 5,
         "ctr": 0,
-        "posicao": 6.6
+        "posicao": 8.2
       },
       {
         "chave": "https://unodiagnostico.com/blog/ressonancia-magnetica-como-funciona/",
         "cliques": 0,
         "impressoes": 6,
         "ctr": 0,
-        "posicao": 6.7
+        "posicao": 6.8
       },
       {
         "chave": "https://unodiagnostico.com/blog/ressonancia-magnetica-cranio-encefalo-maracanau/",
         "cliques": 0,
-        "impressoes": 6,
+        "impressoes": 5,
         "ctr": 0,
         "posicao": 5.2
       },
@@ -831,51 +869,58 @@
       {
         "chave": "https://unodiagnostico.com/blog/setembro-verde-cancer-intestino-exames-imagem-maracanau/",
         "cliques": 0,
-        "impressoes": 4,
+        "impressoes": 7,
         "ctr": 0,
-        "posicao": 3.8
+        "posicao": 5.1
       },
       {
         "chave": "https://unodiagnostico.com/blog/tomografia-seios-da-face-sinusite-maracanau/",
         "cliques": 0,
-        "impressoes": 38,
+        "impressoes": 37,
         "ctr": 0,
-        "posicao": 8.4
+        "posicao": 8.1
+      },
+      {
+        "chave": "https://unodiagnostico.com/blog/ultrassom-abdome-total-maracanau/",
+        "cliques": 0,
+        "impressoes": 94,
+        "ctr": 0,
+        "posicao": 14.8
       },
       {
         "chave": "https://unodiagnostico.com/blog/ultrassom-doppler-vascular-trombose-varizes-maracanau/",
         "cliques": 0,
-        "impressoes": 3,
+        "impressoes": 1,
         "ctr": 0,
-        "posicao": 8.7
+        "posicao": 8
       },
       {
         "chave": "https://unodiagnostico.com/blog/ultrassom-gestacional-pre-natal-maracanau/",
         "cliques": 0,
-        "impressoes": 3,
+        "impressoes": 2,
         "ctr": 0,
-        "posicao": 8.3
+        "posicao": 7
       },
       {
         "chave": "https://unodiagnostico.com/blog/ultrassom-mama-maracanau/",
         "cliques": 0,
-        "impressoes": 13,
+        "impressoes": 10,
         "ctr": 0,
-        "posicao": 8.5
+        "posicao": 8.1
       },
       {
         "chave": "https://unodiagnostico.com/blog/ultrassom-pelvico-transvaginal-miomas-cistos-maracanau/",
         "cliques": 0,
-        "impressoes": 20,
+        "impressoes": 15,
         "ctr": 0,
         "posicao": 6.7
       },
       {
         "chave": "https://unodiagnostico.com/blog/ultrassom-quadril-bebe-displasia-maracanau/",
         "cliques": 0,
-        "impressoes": 9,
+        "impressoes": 7,
         "ctr": 0,
-        "posicao": 7.2
+        "posicao": 7.3
       },
       {
         "chave": "https://unodiagnostico.com/blog/ultrassom-tireoide-nodulos-maracanau/",
@@ -887,16 +932,16 @@
       {
         "chave": "https://unodiagnostico.com/blog/ultrassonografia-em-maracanau-preparo-e-tipos/",
         "cliques": 0,
-        "impressoes": 24,
+        "impressoes": 10,
         "ctr": 0,
-        "posicao": 8
+        "posicao": 7.9
       },
       {
         "chave": "https://unodiagnostico.com/politica-de-privacidade/",
         "cliques": 0,
-        "impressoes": 6,
+        "impressoes": 26,
         "ctr": 0,
-        "posicao": 5.8
+        "posicao": 5.3
       }
     ]
   }
