@@ -1,0 +1,162 @@
+{
+  "slug": "ultrassom-parede-abdominal",
+  "parent": "ultrassonografia",
+  "exam_name": "Ultrassom de Parede Abdominal e Virilha",
+  "exam_short": "Ultrassom de parede abdominal",
+  "sticky_cta": "Agendar Ultrassom pelo WhatsApp",
+  "price_items": [
+    "uno-us-simples"
+  ],
+  "seo": {
+    "title": "Ultrassom de Virilha e Parede Abdominal | Uno Diagnóstico",
+    "description": "Ultrassom de virilha e parede abdominal em Maracanaú para hérnia inguinal, umbilical e na cicatriz. Laudo em até 40 minutos. Particular {{PRICE_FROM}}.",
+    "keywords": "ultrassom de virilha Maracanaú, ultrassom de parede abdominal, ultrassom região inguinal, ultrassom hérnia inguinal, ultrassom hérnia umbilical, ultrassom de parede abdominal particular Maracanaú"
+  },
+  "whatsapp_message": "Olá! Vim pelo site da Uno Diagnóstico e quero agendar um ultrassom de parede abdominal/virilha.",
+  "whatsapp_message_price": "Olá! Vim pelo site da Uno Diagnóstico e gostaria de saber o valor particular do ultrassom de parede abdominal/virilha.",
+  "hero": {
+    "badge": "Ultrassom de Virilha e Parede Abdominal em Maracanaú",
+    "headline": "Hérnia na virilha ou no umbigo avaliada <em>com laudo no mesmo dia</em>",
+    "subtitle": "Ultrassom de região inguinal e de parede abdominal realizado por médicos radiologistas, com laudo em até 40 minutos. Não usa radiação.",
+    "cta_primary": "Agende seu Ultrassom pelo WhatsApp",
+    "cta_secondary": "Particular {{PRICE_FROM}}",
+    "trust_badges": [
+      "Exame dinâmico, com manobras",
+      "Laudo em até 40 minutos",
+      "7 dias por semana, 7h às 22h",
+      "Convênios + particular (PIX e cartão)"
+    ]
+  },
+  "about": {
+    "title": "O que é o ultrassom de parede abdominal e de virilha?",
+    "paragraphs": [
+      "É o ultrassom das camadas de músculo e tecido que formam a parede da barriga e da região da virilha (região inguinal). O exame mostra se existe um ponto de fraqueza ou abertura nessa parede e o que passa por ela, se gordura ou alça do intestino, o que caracteriza uma hérnia.",
+      "A parte mais importante do exame é dinâmica: durante o ultrassom, o médico pede para você tossir ou fazer força. Isso aumenta a pressão dentro da barriga e mostra a hérnia no momento em que ela aparece, o que muitas vezes não se vê com o corpo em repouso.",
+      "O exame não usa radiação e não tem agulha. Na Uno Diagnóstico, é realizado por médicos radiologistas, e o laudo fica pronto em até 40 minutos."
+    ]
+  },
+  "indications": {
+    "title": "Quando o ultrassom de parede abdominal é indicado",
+    "subtitle": "O médico costuma pedir o exame nestas situações:",
+    "items": [
+      {
+        "title": "Caroço na virilha",
+        "text": "Volume que aparece em pé ou ao fazer força e some ao deitar, sugestivo de hérnia inguinal ou femoral."
+      },
+      {
+        "title": "Volume no umbigo",
+        "text": "Avaliação de hérnia umbilical ou epigástrica, na linha do meio da barriga."
+      },
+      {
+        "title": "Perto de uma cicatriz",
+        "text": "Volume ou incômodo na cicatriz de uma cirurgia anterior (hérnia incisional)."
+      },
+      {
+        "title": "Dor sem volume aparente",
+        "text": "Dor ou incômodo na virilha quando o volume não é percebido com clareza na consulta."
+      },
+      {
+        "title": "Diferenciar outros caroços",
+        "text": "Separar a hérnia de gânglios (ínguas), lipomas e cistos."
+      },
+      {
+        "title": "Antes da cirurgia",
+        "text": "Medida da abertura na parede e do conteúdo da hérnia, quando o cirurgião solicita."
+      }
+    ]
+  },
+  "differentials": {
+    "title": "Como é o atendimento na Uno Diagnóstico",
+    "items": [
+      {
+        "title": "Laudo em até 40 minutos",
+        "text": "O laudo fica pronto em até 40 minutos após o exame, no mesmo dia. Ajuda quem tem consulta com o cirurgião marcada."
+      },
+      {
+        "title": "Médicos radiologistas",
+        "text": "O exame é realizado e laudado por médicos radiologistas com título de especialista (RQE)."
+      },
+      {
+        "title": "Resultado online",
+        "text": "Acesse o laudo pelo nosso portal de resultados, a qualquer hora e de qualquer lugar."
+      },
+      {
+        "title": "Atendimento 7 dias por semana",
+        "text": "Funcionamos todos os dias das 7h às 22h, inclusive finais de semana e feriados."
+      },
+      {
+        "title": "Convênios + particular",
+        "text": "Aceitamos LivSaúde, Unimed, CAMED, FUSEx, ISSEC e atendimento particular com PIX, cartão e dinheiro."
+      },
+      {
+        "title": "Sem radiação",
+        "text": "O ultrassom usa ondas sonoras e pode ser repetido no acompanhamento."
+      }
+    ]
+  },
+  "preparation": {
+    "title": "Como se preparar para o ultrassom de parede abdominal",
+    "intro": "O ultrassom de região inguinal e o de parede abdominal, em geral, não exigem jejum.",
+    "items": [
+      "Use roupas fáceis de tirar",
+      "Traga o pedido médico e exames anteriores, se tiver",
+      "Se o pedido incluir também abdome total ou abdome superior, o preparo muda e pode ser preciso jejum"
+    ],
+    "note": "Nossa equipe confirma as orientações do seu exame no momento do agendamento pelo WhatsApp."
+  },
+  "process": {
+    "title": "Como é feito o exame",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Agendamento pelo WhatsApp",
+        "text": "Envie o pedido médico e nossa equipe retorna com horários disponíveis e orientações de preparo."
+      },
+      {
+        "number": "2",
+        "title": "Chegada à clínica",
+        "text": "Recepção ágil e sem burocracia. O médico radiologista te recebe e explica o exame."
+      },
+      {
+        "number": "3",
+        "title": "Realização do ultrassom",
+        "text": "Você se deita na maca, o médico aplica um gel e desliza o transdutor sobre a região. Ele pede para você tossir ou fazer força e, às vezes, ficar em pé."
+      },
+      {
+        "number": "4",
+        "title": "Laudo e resultado online",
+        "text": "O laudo assinado pelo radiologista fica pronto em até 40 minutos e também fica disponível no portal de resultados."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Precisa de jejum para o ultrassom de parede abdominal ou de virilha?",
+      "answer": "Em geral, não. Se o pedido incluir também abdome total ou abdome superior, pode ser preciso jejum. Nossa equipe confirma o preparo no agendamento pelo WhatsApp."
+    },
+    {
+      "question": "Por que o médico pede para tossir ou fazer força durante o exame?",
+      "answer": "A manobra aumenta a pressão dentro da barriga e faz a hérnia aparecer no momento do exame. Com o corpo em repouso, muitas vezes ela não é vista."
+    },
+    {
+      "question": "Quando procurar uma emergência em vez de agendar o exame?",
+      "answer": "Se o volume ficar duro, dolorido e não voltar para dentro ao deitar, ou vier com dor forte, náuseas, vômitos ou pele avermelhada, procure uma emergência. Esses sinais pedem avaliação imediata."
+    },
+    {
+      "question": "O exame dói?",
+      "answer": "Não. O transdutor desliza sobre a pele com um gel, sem agulha e sem radiação. Pode haver uma leve pressão se a região estiver sensível."
+    },
+    {
+      "question": "Preciso de pedido médico?",
+      "answer": "Sim. O ultrassom exige pedido médico com o tipo de exame solicitado."
+    },
+    {
+      "question": "Em quanto tempo recebo o laudo?",
+      "answer": "O laudo fica pronto em até 40 minutos após o exame e também fica disponível no nosso portal de resultados online."
+    },
+    {
+      "question": "Qual o valor do ultrassom de parede abdominal particular?",
+      "answer": "Ultrassom de parede abdominal ou de região inguinal particular na Uno Diagnóstico: {{PRICE_FROM}}. Aceitamos PIX, cartão de crédito (com opção de parcelamento), débito e dinheiro."
+    }
+  ]
+}

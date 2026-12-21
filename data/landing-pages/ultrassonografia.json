@@ -63,6 +63,11 @@
         "title": "Ultrassom Doppler Vascular",
         "text": "Avalia artérias e veias de membros, carótidas e vasos viscerais. Indicado em suspeita de trombose, varizes e insuficiência vascular.",
         "page": "ultrassom-doppler"
+      },
+      {
+        "title": "Ultrassom de Parede Abdominal e Virilha",
+        "text": "Avalia hérnias da virilha, do umbigo e de cicatrizes cirúrgicas, com manobras durante o exame.",
+        "page": "ultrassom-parede-abdominal"
       }
     ]
   },

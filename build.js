@@ -942,6 +942,7 @@ var EXAM_KEYWORDS = {
   'ultrassom-tireoide': /tire[oó]ide/gi,
   'ultrassom-transvaginal': /transvaginal|p[eé]lvic|endometriose|ov[aá]rio|mioma/gi,
   'ultrassom-mamas': /ultrass(?:om|onografia) (?:de |das )?mamas?|mamas densas|n[oó]dulos? (?:na|de|da) mama/gi,
+  'ultrassom-parede-abdominal': /h[eé]rnia (?:inguinal|umbilical|incisional|epig[aá]strica|femoral|na virilha|no umbigo|da parede)|parede abdominal|regi[aã]o inguinal|virilha/gi,
   'biopsia-guiada-ultrassom': /bi[oó]psia|pun[cç][aã]o|PAAF|core biopsy/gi,
   'mamografia': /mamografia/gi,
   'densitometria-ossea': /densitometria|osteoporose/gi,
