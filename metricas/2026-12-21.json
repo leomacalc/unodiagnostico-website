@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-21T11:18:03.284Z",
+  "gerado_em": "2026-12-21T19:57:12.651Z",
   "ga4": {
     "periodo": {
       "inicio": "2026-11-23",
       "fim": "2026-12-20"
     },
-    "sessoes": 619,
+    "sessoes": 620,
     "usuarios": 449,
     "eventos_principais": 163,
     "sessoes_ia": 18,

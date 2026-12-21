@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-21T11:18:06.376Z",
+  "gerado_em": "2026-12-21T19:57:15.957Z",
   "usuario_do_sistema": "uno-leitura",
   "paginas": [
     {
@@ -17,14 +17,14 @@
       "nome": "UNO Diagnóstico",
       "status": 1,
       "moeda": "BRL",
-      "gasto_total_historico": 213.67,
+      "gasto_total_historico": 222.25,
       "periodo": {
         "inicio": "2026-11-23",
         "fim": "2026-12-20"
       },
       "total": {
-        "gasto": 125.73,
-        "impressoes": 19186,
+        "gasto": 125.74,
+        "impressoes": 19188,
         "alcance": 11007,
         "frequencia": 1.74,
         "cliques": 308,
@@ -41,8 +41,8 @@
           "id": "120249376491650570",
           "nome": "WhatsApp - Maracanaú e região (dez/2026)",
           "objetivo": "OUTCOME_ENGAGEMENT",
-          "gasto": 125.73,
-          "impressoes": 19186,
+          "gasto": 125.74,
+          "impressoes": 19188,
           "alcance": 11007,
           "frequencia": 1.74,
           "cliques": 308,
@@ -60,8 +60,8 @@
           "id": "120249376711070570",
           "nome": "2 - Tomografia",
           "campanha": "WhatsApp - Maracanaú e região (dez/2026)",
-          "gasto": 67.35,
-          "impressoes": 8986,
+          "gasto": 67.36,
+          "impressoes": 8988,
           "alcance": 6223,
           "frequencia": 1.44,
           "cliques": 177,
@@ -134,16 +134,16 @@
     {
       "usuario": "unodiagnostico",
       "nome": "Uno Diagnóstico",
-      "seguidores": 8487,
-      "seguindo": 1645,
-      "publicacoes": 1116,
+      "seguidores": 8491,
+      "seguindo": 1644,
+      "publicacoes": 1117,
       "periodo": {
         "inicio": "2026-11-23",
         "fim": "2026-12-20"
       },
       "metricas": {
         "reach": 29395,
-        "views": 90469,
+        "views": 90471,
         "accounts_engaged": 280,
         "total_interactions": 483,
         "likes": 360,
@@ -154,6 +154,20 @@
       },
       "posts_recentes": [
         {
+          "id": "18123710555045488",
+          "data": "2026-12-21T11:24:53+0000",
+          "tipo": "REELS",
+          "link": "https://www.instagram.com/reel/DhNXQrsSv4x/",
+          "legenda": "O ano está acabando, mas o cuidado com a sua saúde não pode ficar para depois! 💚\n\nAinda dá tempo de colocar seus exames",
+          "curtidas": 9,
+          "comentarios": 0,
+          "reach": 170,
+          "views": 281,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 9
+        },
+        {
           "id": "17921901579264127",
           "data": "2026-12-18T11:41:00+0000",
           "tipo": "FEED",
@@ -161,8 +175,8 @@
           "legenda": "Nosso atendimento começa com acolhimento, atenção e cuidado em cada detalhe!💚\n\nFale com a gente e agende seu exame:\n📞(",
           "curtidas": 5,
           "comentarios": 0,
-          "reach": 105,
-          "views": 167,
+          "reach": 111,
+          "views": 175,
           "saved": 0,
           "shares": 0,
           "total_interactions": 5
@@ -174,12 +188,12 @@
           "link": "https://www.instagram.com/reel/DhAcoxFBF_p/",
           "legenda": "Precisa realizar uma tomografia? Conte com a gente! 💚\n\nTenha acesso a exames de qualidade, com praticidade e atendiment",
           "curtidas": 38,
-          "comentarios": 1,
-          "reach": 591,
-          "views": 925,
+          "comentarios": 2,
+          "reach": 595,
+          "views": 928,
           "saved": 0,
           "shares": 3,
-          "total_interactions": 44
+          "total_interactions": 45
         },
         {
           "id": "18194932657416615",
@@ -189,8 +203,8 @@
           "legenda": "Tecnologia e precisão que contribuem para uma avaliação médica mais completa! 💚\nFale com a gente e agende seu exame: 📞",
           "curtidas": 4,
           "comentarios": 0,
-          "reach": 115,
-          "views": 284,
+          "reach": 117,
+          "views": 287,
           "saved": 0,
           "shares": 0,
           "total_interactions": 4
@@ -203,8 +217,8 @@
           "legenda": "O carinho de quem confia no nosso trabalho é muito importante para nós! \n\nSeguimos comprometidos em oferecer um atendime",
           "curtidas": 6,
           "comentarios": 0,
-          "reach": 138,
-          "views": 238,
+          "reach": 139,
+          "views": 240,
           "saved": 0,
           "shares": 0,
           "total_interactions": 6
@@ -215,13 +229,13 @@
           "tipo": "REELS",
           "link": "https://www.instagram.com/reel/Dgu-or9yzoC/",
           "legenda": "Neste final de ano, não deixe a sua saúde para depois! 💚\n\nFale com a gente e agende seu exame:\n📞(85) 2181-6818\n📍Aveni",
-          "curtidas": 24,
+          "curtidas": 25,
           "comentarios": 0,
-          "reach": 285,
-          "views": 454,
+          "reach": 286,
+          "views": 459,
           "saved": 0,
           "shares": 1,
-          "total_interactions": 26
+          "total_interactions": 27
         },
         {
           "id": "18415451794089424",
@@ -231,8 +245,8 @@
           "legenda": "Até quando a sua saúde vai ficar por último no seu checklist?!\n\nEntre tantos compromissos, metas e planos, inclua o cuid",
           "curtidas": 4,
           "comentarios": 0,
-          "reach": 95,
-          "views": 162,
+          "reach": 96,
+          "views": 164,
           "saved": 0,
           "shares": 0,
           "total_interactions": 4
@@ -245,8 +259,8 @@
           "legenda": "O ecocardiograma permite avaliar a estrutura e o funcionamento do coração, ajudando a identificar possíveis alterações \ud83d",
           "curtidas": 6,
           "comentarios": 0,
-          "reach": 336,
-          "views": 512,
+          "reach": 338,
+          "views": 514,
           "saved": 0,
           "shares": 0,
           "total_interactions": 6
@@ -260,7 +274,7 @@
           "curtidas": 42,
           "comentarios": 0,
           "reach": 2294,
-          "views": 4357,
+          "views": 4359,
           "saved": 10,
           "shares": 48,
           "total_interactions": 101
@@ -273,8 +287,8 @@
           "legenda": "Aqui na Uno, acreditamos que um bom atendimento começa com acolhimento e atenção às necessidades de cada paciente 💚🤝🏼",
           "curtidas": 17,
           "comentarios": 1,
-          "reach": 252,
-          "views": 458,
+          "reach": 254,
+          "views": 460,
           "saved": 0,
           "shares": 0,
           "total_interactions": 19
@@ -287,8 +301,8 @@
           "legenda": "A saúde do coração merece atenção em todas as fases da vida. E aqui na Uno, contamos com esse exame e uma equipe prepara",
           "curtidas": 6,
           "comentarios": 1,
-          "reach": 208,
-          "views": 368,
+          "reach": 209,
+          "views": 369,
           "saved": 0,
           "shares": 1,
           "total_interactions": 8
@@ -301,8 +315,8 @@
           "legenda": "É assim que a Uno trabalha, uma rotina pensada em trazer o melhor para você!💚\n\n#UnoDiagnóstico #Maracanaú #Exames",
           "curtidas": 17,
           "comentarios": 0,
-          "reach": 330,
-          "views": 484,
+          "reach": 333,
+          "views": 486,
           "saved": 0,
           "shares": 1,
           "total_interactions": 20
@@ -315,8 +329,8 @@
           "legenda": "A confiança de cada paciente é o que nos motiva a oferecer um atendimento cada vez melhor!  Agradecemos pelo carinho e p",
           "curtidas": 5,
           "comentarios": 0,
-          "reach": 142,
-          "views": 225,
+          "reach": 143,
+          "views": 226,
           "saved": 0,
           "shares": 0,
           "total_interactions": 5
@@ -329,8 +343,8 @@
           "legenda": "O cuidado com a sua saúde não tira folga! Durante o feriado, a Uno continua de portas abertas, realizando exames de Raio",
           "curtidas": 8,
           "comentarios": 0,
-          "reach": 246,
-          "views": 389,
+          "reach": 247,
+          "views": 392,
           "saved": 0,
           "shares": 0,
           "total_interactions": 9
@@ -341,13 +355,13 @@
           "tipo": "REELS",
           "link": "https://www.instagram.com/reel/Df4WXbikTQR/",
           "legenda": "Agende seu exame na Uno Diagnóstico e cuide da sua saúde com a qualidade e a confiança que você merece! 💚\n\n#UnoDiagnóst",
-          "curtidas": 44,
+          "curtidas": 45,
           "comentarios": 14,
-          "reach": 696,
-          "views": 1130,
+          "reach": 697,
+          "views": 1132,
           "saved": 3,
           "shares": 4,
-          "total_interactions": 69
+          "total_interactions": 70
         },
         {
           "id": "18003170574011630",
@@ -357,8 +371,8 @@
           "legenda": "A UNO oferece uma variedade de exames e serviços voltados à prevenção, investigação e acompanhamento da saúde. Contamos ",
           "curtidas": 14,
           "comentarios": 0,
-          "reach": 372,
-          "views": 558,
+          "reach": 373,
+          "views": 559,
           "saved": 0,
           "shares": 2,
           "total_interactions": 17
@@ -372,7 +386,7 @@
           "curtidas": 12,
           "comentarios": 0,
           "reach": 317,
-          "views": 518,
+          "views": 521,
           "saved": 1,
           "shares": 1,
           "total_interactions": 16
@@ -385,8 +399,8 @@
           "legenda": "Aqui na UNO, você encontra diferentes opções de exames para cuidar da sua saúde em um só lugar.\nConfira alguns dos servi",
           "curtidas": 35,
           "comentarios": 2,
-          "reach": 682,
-          "views": 1111,
+          "reach": 683,
+          "views": 1113,
           "saved": 0,
           "shares": 4,
           "total_interactions": 42
@@ -400,7 +414,7 @@
           "curtidas": 44,
           "comentarios": 0,
           "reach": 2504,
-          "views": 4022,
+          "views": 4026,
           "saved": 8,
           "shares": 17,
           "total_interactions": 73
@@ -414,7 +428,7 @@
           "curtidas": 19,
           "comentarios": 4,
           "reach": 456,
-          "views": 834,
+          "views": 836,
           "saved": 1,
           "shares": 12,
           "total_interactions": 39
@@ -427,8 +441,8 @@
           "legenda": "A ressonância magnética contribui para diagnósticos mais precisos e auxilia na investigação de diversas condições de saú",
           "curtidas": 8,
           "comentarios": 0,
-          "reach": 180,
-          "views": 369,
+          "reach": 181,
+          "views": 370,
           "saved": 0,
           "shares": 0,
           "total_interactions": 8
@@ -558,20 +572,6 @@
           "saved": 0,
           "shares": 0,
           "total_interactions": 4
-        },
-        {
-          "id": "18104076770636218",
-          "data": "2026-10-14T11:00:49+0000",
-          "tipo": "FEED",
-          "link": "https://www.instagram.com/p/DeeOi0cgcR-/",
-          "legenda": "Faça o acompanhamento recomendado e mantenha a sua mamografia em dia!",
-          "curtidas": 5,
-          "comentarios": 0,
-          "reach": 187,
-          "views": 320,
-          "saved": 0,
-          "shares": 1,
-          "total_interactions": 6
         }
       ]
     }
