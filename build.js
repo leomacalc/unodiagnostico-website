@@ -38,6 +38,7 @@ const landingCss = fs.readFileSync(path.join(__dirname, 'src', 'styles', 'landin
 const js = fs.readFileSync(path.join(__dirname, 'src', 'js', 'main.js'), 'utf-8');
 // Aviso de cookies e paginas institucionais (ver "Aviso de cookies e privacidade" no CLAUDE.md)
 const consentJs = fs.readFileSync(path.join(__dirname, 'src', 'js', 'consent.js'), 'utf-8');
+const adsWhatsappJs = fs.readFileSync(path.join(__dirname, 'src', 'js', 'ads-whatsapp.js'), 'utf-8');
 const consentCss = fs.readFileSync(path.join(__dirname, 'src', 'styles', 'consent.css'), 'utf-8');
 const cookieBannerTemplate = fs.readFileSync(path.join(__dirname, 'src', 'templates', 'cookie-banner.html'), 'utf-8');
 const legalTemplate = fs.readFileSync(path.join(__dirname, 'src', 'templates', 'legal.html'), 'utf-8');
@@ -240,6 +241,15 @@ var GA4_ID = tracking.ga4_id || 'G-4T951CHR0E';
 var PRIVACY_PATH = 'politica-de-privacidade';
 var PRIVACY_URL = '/' + PRIVACY_PATH + '/';
 var CONSENT_BOOTSTRAP = consentJs.split('{{ADS_TAG_ID}}').join(ADS_TAG_ID).split('{{GA4_ID}}').join(GA4_ID).replace(/\s+$/, '');
+// WhatsApp dos anuncios do Google: so' entra se data/site.json tiver "whatsapp_ads" (src/js/ads-whatsapp.js).
+if (site.whatsapp_ads) {
+  CONSENT_BOOTSTRAP += '\n' + adsWhatsappJs
+    .split('{{WHATSAPP_MAIN}}').join(site.whatsapp)
+    .split('{{WHATSAPP_ADS}}').join(site.whatsapp_ads)
+    .split('{{PHONE_LABEL}}').join(site.phone)
+    .split('{{WHATSAPP_ADS_LABEL}}').join(site.whatsapp_ads_label || site.phone)
+    .replace(/\s+$/, '');
+}
 var COOKIE_BANNER_HTML = cookieBannerTemplate.split('{{PRIVACY_URL}}').join(PRIVACY_URL).replace(/\s+$/, '');
 
 // --- Links de WhatsApp com mensagem pre-preenchida ---

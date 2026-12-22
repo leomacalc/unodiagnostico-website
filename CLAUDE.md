@@ -70,6 +70,10 @@ Editar `data/site.json`. Campos que o build usa além dos óbvios:
   (`tel:+55...`, marcador `{{PHONE_TEL}}`) e o telefone do schema.org, em formato internacional.
   `phone_e164` (opcional) troca o número do link, se um dia o telefone de ligação for outro.
 - `whatsapp_message`: mensagem que já vem escrita quando a pessoa clica num botão de WhatsApp da home.
+- `whatsapp_ads` e `whatsapp_ads_label` (opcionais): número de WhatsApp, e como ele aparece, só para quem
+  chega de anúncio do Google (`gclid`, `gbraid` ou `wbraid` no endereço). A troca é feita no navegador
+  por `src/js/ads-whatsapp.js`, sem gravar nada: a marca `origem=anuncio` segue nos links internos.
+  Tirar os dois campos devolve todo mundo ao número principal. Links de ligação (`tel:`) não mudam.
 - `whatsapp_messages`: `price` (botões de valor), `blog` (botões do blog) e `exam_prefix`
   (o botão "Agendar este Exame" do modal vira `exam_prefix` + nome do exame).
 - `geo`: latitude/longitude do schema.org — é a coordenada da ficha da clínica no Google Maps.
