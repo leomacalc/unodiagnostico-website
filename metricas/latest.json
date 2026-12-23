@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-23T16:30:28.951Z",
+  "gerado_em": "2026-12-23T16:48:21.148Z",
   "ga4": {
     "periodo": {
       "inicio": "2026-11-25",
@@ -947,15 +947,15 @@
     {
       "url": "https://unodiagnostico.com/",
       "medicoes": 3,
-      "nota": 94,
-      "lcp_ms": 2969,
+      "nota": 98,
+      "lcp_ms": 1670,
       "cls": 0.0006975950613236139
     },
     {
       "url": "https://unodiagnostico.com/ecocardiografia/",
       "medicoes": 3,
-      "nota": 98,
-      "lcp_ms": 1863,
+      "nota": 97,
+      "lcp_ms": 1813,
       "cls": 0.001453628254819649
     }
   ]
