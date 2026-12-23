@@ -21,7 +21,7 @@
       "name": "Mamógrafo Digital",
       "photo": "images/equipment/mamografo.jpg",
       "badge": "Digital",
-      "description": "Mamografia digital de campo completo, com imagens nítidas e maior conforto no exame para rastreamento e diagnóstico."
+      "description": "Mamografia digital de campo completo, para rastreamento e diagnóstico."
     },
     {
       "id": "raiox",
@@ -42,7 +42,7 @@
       "name": "Densitômetro Ósseo",
       "photo": "images/equipment/densitometria.jpg",
       "badge": "DXA",
-      "description": "Densitometria óssea (DXA) para diagnóstico de osteoporose e avaliação da saúde óssea com precisão."
+      "description": "Densitometria óssea (DXA) para diagnóstico de osteoporose e avaliação da saúde óssea."
     }
   ]
 }

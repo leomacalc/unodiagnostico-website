@@ -12,7 +12,7 @@
   "hero": {
     "badge": "Radiografia Digital em Maracanaú",
     "headline": "Raio-X digital com <em>alta resolução</em> e laudo rápido",
-    "subtitle": "Radiografia digital com equipamento moderno, imagens de alta definição e menor dose de radiação. Atendemos todos os dias das 7h às 22h, sem necessidade de agendamento prévio na maioria dos casos.",
+    "subtitle": "Radiografia digital com imagens de alta definição e baixa dose de radiação. Atendemos todos os dias das 7h às 22h, sem necessidade de agendamento prévio na maioria dos casos.",
     "cta_primary": "Fale com a gente pelo WhatsApp",
     "cta_secondary": "Particular {{PRICE_FROM}}",
     "trust_badges": [
@@ -61,10 +61,10 @@
     ]
   },
   "differentials": {
-    "title": "Por que fazer seu raio-X na Uno Diagnóstico?",
+    "title": "Como é o atendimento na Uno Diagnóstico",
     "items": [
       {
-        "title": "Equipamento digital moderno",
+        "title": "Radiografia digital",
         "text": "Imagens de alta resolução com menor exposição à radiação em comparação ao raio-X convencional em filme."
       },
       {
@@ -134,7 +134,7 @@
     },
     {
       "question": "O raio-X faz mal à saúde?",
-      "answer": "A radiação usada na radiografia é baixa e considerada segura para diagnóstico. A radiografia digital moderna reduz ainda mais essa dose. Os benefícios diagnósticos superam amplamente os riscos mínimos. Gestantes devem sempre informar o técnico antes do exame."
+      "answer": "A radiação usada na radiografia é baixa e considerada segura para diagnóstico. A radiografia digital reduz ainda mais essa dose. Os benefícios diagnósticos superam amplamente os riscos mínimos. Gestantes devem sempre informar o técnico antes do exame."
     },
     {
       "question": "Quanto tempo demora o exame?",

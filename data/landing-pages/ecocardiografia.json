@@ -12,7 +12,7 @@
   "whatsapp_message_price": "Olá! Vim pelo site da Uno Diagnóstico e gostaria de saber o valor particular do ecocardiograma.",
   "hero": {
     "badge": "Ecocardiograma em Maracanaú",
-    "headline": "Avalie o seu <em>coração</em> com precisão e rapidez",
+    "headline": "Avalie o seu <em>coração</em> com laudo em até 40 minutos",
     "subtitle": "O ecocardiograma é um dos principais exames não invasivos para avaliar o coração. Indolor e sem radiação. Na Uno Diagnóstico, você faz seu eco com equipe especializada e recebe o laudo em até 40 minutos.",
     "cta_primary": "Agende seu Ecocardiograma pelo WhatsApp",
     "cta_secondary": "Particular {{PRICE_FROM}}",
@@ -28,7 +28,7 @@
     "paragraphs": [
       "O ecocardiograma — também conhecido como eco, eco-doppler cardíaco ou ultrassom do coração — é um exame de imagem que utiliza ondas sonoras de alta frequência para gerar imagens em tempo real do coração em funcionamento. É um dos principais exames não invasivos para avaliar a estrutura e a função cardíaca.",
       "Com o ecocardiograma é possível avaliar o tamanho das câmaras cardíacas, a espessura e contratilidade do músculo, o funcionamento das válvulas, a presença de líquido ao redor do coração e a direção do fluxo sanguíneo — tudo isso de forma indolor, rápida e sem radiação.",
-      "Na Uno Diagnóstico, o ecocardiograma é realizado com equipamento moderno e laudo assinado por médico especializado. É um exame seguro, rápido e com alto valor diagnóstico, fundamental tanto em check-up cardiológico quanto na investigação de sintomas."
+      "Na Uno Diagnóstico, o ecocardiograma é realizado com Doppler colorido e laudo assinado por médico especializado. É um exame rápido e sem radiação, importante tanto em check-up cardiológico quanto na investigação de sintomas."
     ]
   },
   "indications": {
@@ -62,11 +62,11 @@
     ]
   },
   "differentials": {
-    "title": "Por que fazer seu ecocardiograma na Uno Diagnóstico?",
+    "title": "Como é o atendimento na Uno Diagnóstico",
     "items": [
       {
-        "title": "Equipamento moderno",
-        "text": "Aparelho atualizado, com doppler colorido e recursos para uma avaliação cardíaca completa."
+        "title": "Doppler colorido",
+        "text": "O aparelho tem Doppler colorido, que mostra a direção e a velocidade do sangue dentro do coração."
       },
       {
         "title": "Laudo em até 40 minutos",

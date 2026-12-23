@@ -11,8 +11,8 @@
   "whatsapp_message_price": "Olá! Vim pelo site da Uno Diagnóstico e gostaria de saber o valor particular da mamografia.",
   "hero": {
     "badge": "Mamografia em Maracanaú",
-    "headline": "<em>Detecção precoce</em> salva vidas. Sua mamografia com conforto e agilidade.",
-    "subtitle": "Mamografia digital com equipamento moderno e equipe feminina acolhedora. Laudo entregue em 1 dia útil, pronto para sua consulta com o mastologista.",
+    "headline": "<em>Detecção precoce</em> salva vidas. Faça sua mamografia em Maracanaú.",
+    "subtitle": "Mamografia digital com equipe feminina acolhedora. Laudo entregue em 1 dia útil, pronto para sua consulta com o mastologista.",
     "cta_primary": "Agende sua Mamografia pelo WhatsApp",
     "cta_secondary": "Particular {{PRICE_FROM}}",
     "trust_badges": [
@@ -27,7 +27,7 @@
     "paragraphs": [
       "A mamografia é o principal exame para rastreamento e diagnóstico precoce do câncer de mama. Utiliza raios-X de baixa dose para gerar imagens detalhadas do tecido mamário, capazes de identificar alterações que ainda não podem ser sentidas ao toque.",
       "A detecção precoce é o fator mais importante no tratamento do câncer de mama. Quando o tumor é identificado em estágio inicial, as chances de cura ultrapassam 95%. Por isso, o Ministério da Saúde recomenda a realização anual a partir dos 40 anos.",
-      "Na Uno Diagnóstico, a mamografia é realizada em ambiente reservado, com equipe treinada para proporcionar o máximo conforto e respeito durante todo o exame. O laudo é assinado por médicos radiologistas com experiência em imaginologia mamária."
+      "Na Uno Diagnóstico, a mamografia é realizada em ambiente reservado, com equipe treinada para proporcionar conforto e respeito durante todo o exame. O laudo é assinado por médicos radiologistas com experiência em imaginologia mamária."
     ]
   },
   "indications": {
@@ -61,11 +61,11 @@
     ]
   },
   "differentials": {
-    "title": "Por que fazer sua mamografia na Uno Diagnóstico?",
+    "title": "Como é o atendimento na Uno Diagnóstico",
     "items": [
       {
-        "title": "Equipamento digital moderno",
-        "text": "Mamógrafo digital com imagens de alta resolução e menor dose de radiação em comparação a equipamentos antigos."
+        "title": "Mamógrafo digital",
+        "text": "Imagens digitais de alta resolução, com baixa dose de radiação."
       },
       {
         "title": "Laudo em 1 dia útil",
