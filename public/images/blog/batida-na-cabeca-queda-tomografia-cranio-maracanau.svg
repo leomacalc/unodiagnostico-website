@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#003f6b;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#005a87;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#007ab5;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e6f4ff;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#9fd0ee;stop-opacity:0.75" />
+    </linearGradient>
+    <radialGradient id="pain" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#e4f3b8;stop-opacity:0.95" />
+      <stop offset="70%" style="stop-color:#abce5f;stop-opacity:0.55" />
+      <stop offset="100%" style="stop-color:#7ba640;stop-opacity:0" />
+    </radialGradient>
+    <linearGradient id="screen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.18" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.05" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg)" />
+  <circle cx="700" cy="60" r="120" fill="#007ab5" opacity="0.25"/>
+  <circle cx="740" cy="320" r="80" fill="#abce5f" opacity="0.12"/>
+  <circle cx="80" cy="350" r="100" fill="#005a87" opacity="0.3"/>
+  <circle cx="50" cy="80" r="60" fill="#abce5f" opacity="0.1"/>
+  <circle cx="600" cy="40" r="4" fill="#abce5f" opacity="0.5"/>
+  <circle cx="625" cy="55" r="3" fill="#abce5f" opacity="0.4"/>
+
+  <!-- Cabeça de perfil -->
+  <g transform="translate(250 200)">
+    <path d="M -20 150 L -20 95 Q -95 80 -100 0 Q -102 -105 0 -120 Q 95 -125 105 -30 Q 108 0 120 25 Q 126 38 112 42 L 108 62 Q 110 80 88 84 L 60 88 L 58 150 Z"
+          fill="url(#skin)" stroke="#ffffff" stroke-width="2.5" opacity="0.9"/>
+    <!-- cérebro estilizado -->
+    <path d="M -70 -10 Q -75 -85 0 -92 Q 70 -95 78 -30 Q 80 10 40 18 Q 0 24 -40 18 Q -68 12 -70 -10 Z"
+          fill="none" stroke="#005a87" stroke-width="3" opacity="0.35"/>
+    <path d="M -40 -60 Q -10 -40 -30 -10 M 10 -80 Q 30 -50 10 -20 M 45 -60 Q 60 -35 45 -5" fill="none" stroke="#005a87" stroke-width="2.5" opacity="0.3" stroke-linecap="round"/>
+    <!-- ponto da batida -->
+    <circle cx="-62" cy="-82" r="44" fill="url(#pain)"/>
+    <circle cx="-62" cy="-82" r="36" fill="none" stroke="#c8e47a" stroke-width="2" stroke-dasharray="6 6" opacity="0.85"/>
+    <path d="M -118 -128 L -100 -112 M -132 -96 L -110 -94 M -96 -146 L -88 -124" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  </g>
+
+  <!-- Imagem de tomografia do crânio -->
+  <g transform="translate(470 80)">
+    <rect width="260" height="230" rx="16" fill="url(#screen)" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/>
+    <rect x="20" y="20" width="220" height="190" rx="8" fill="#0b2233" opacity="0.8"/>
+    <ellipse cx="130" cy="115" rx="72" ry="84" fill="none" stroke="#e6f4ff" stroke-width="10" opacity="0.85"/>
+    <ellipse cx="130" cy="115" rx="60" ry="72" fill="#9fd0ee" opacity="0.35"/>
+    <path d="M 130 48 L 130 182" stroke="#0b2233" stroke-width="3" opacity="0.6"/>
+    <ellipse cx="112" cy="118" rx="10" ry="18" fill="#0b2233" opacity="0.5"/>
+    <ellipse cx="148" cy="118" rx="10" ry="18" fill="#0b2233" opacity="0.5"/>
+    <circle cx="88" cy="70" r="20" fill="none" stroke="#c8e47a" stroke-width="2.5" stroke-dasharray="5 5"/>
+  </g>
+</svg>
