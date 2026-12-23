@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Lê os números do site no GA4 e no Search Console (APIs oficiais do Google) e grava um JSON.
+// Lê os números do site no GA4 e no Search Console (APIs oficiais do Google), a indexação de cada URL
+// do sitemap e as notas do Lighthouse (LIGHTHOUSE_TSV, opcional), e grava um JSON.
 // Roda no GitHub Actions (.github/workflows/metricas.yml), com a chave da conta de serviço
 // uno-site-leitura no segredo GOOGLE_SA_KEY (só leitura: Leitor no GA4, Restrita no Search Console).
 // Uso: GOOGLE_SA_KEY='<json>' node scripts/metricas.js <arquivo-de-saida.json>
@@ -132,7 +133,54 @@ async function gsc(tok) {
   };
 }
 
-module.exports = { token: token, post: post, BRAND: BRAND, GA4_PROPERTY: GA4_PROPERTY, GSC_SITE: GSC_SITE };
+// Situação de cada URL do sitemap no Google (API de inspeção de URL, só leitura).
+async function indexacao(tok) {
+  var res = await fetch(GSC_SITE + 'sitemap.xml');
+  var xml = await res.text();
+  var urls = (xml.match(/<loc>([^<]+)<\/loc>/g) || []).map(function (l) { return l.replace(/<\/?loc>/g, ''); });
+  var fora = [], erros = 0;
+  for (var i = 0; i < urls.length; i++) {
+    try {
+      var r = await post('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', tok, { inspectionUrl: urls[i], siteUrl: GSC_SITE });
+      var st = r.inspectionResult && r.inspectionResult.indexStatusResult;
+      if (!st || st.verdict !== 'PASS') fora.push({ url: urls[i], situacao: st ? st.coverageState : '?' });
+    } catch (e) {
+      erros++;
+      if (erros > 3 && erros > i / 2) throw e; // a API não responde para esta conta: desiste
+    }
+  }
+  return { total: urls.length, indexadas: urls.length - fora.length - erros, sem_resposta: erros, fora: fora };
+}
+
+// O que o Search Console registra do sitemap: última leitura, erros e avisos.
+async function sitemaps(tok) {
+  var res = await fetch('https://searchconsole.googleapis.com/webmasters/v3/sites/' + encodeURIComponent(GSC_SITE) + '/sitemaps',
+    { headers: { Authorization: 'Bearer ' + tok } });
+  var j = await res.json();
+  if (!res.ok) throw new Error('sitemaps -> ' + res.status + ': ' + JSON.stringify(j.error || j).slice(0, 300));
+  return (j.sitemap || []).map(function (s) {
+    return { url: s.path, enviado: s.lastSubmitted, lido: s.lastDownloaded, pendente: !!s.isPending, erros: num(s.errors), avisos: num(s.warnings),
+      paginas: (s.contents || []).reduce(function (n, c) { return n + num(c.submitted); }, 0) };
+  });
+}
+
+// Notas do Lighthouse que o workflow roda antes: uma linha por medição, "url<TAB>nota<TAB>LCP ms<TAB>CLS".
+// Fica a medição de nota mediana de cada página.
+function pagespeed(arquivo) {
+  var porUrl = {};
+  fs.readFileSync(arquivo, 'utf8').split('\n').filter(Boolean).forEach(function (l) {
+    var c = l.split('\t');
+    (porUrl[c[0]] = porUrl[c[0]] || []).push({ nota: num(c[1]), lcp_ms: num(c[2]), cls: num(c[3]) });
+  });
+  var urls = Object.keys(porUrl);
+  if (!urls.length) throw new Error('Lighthouse não rodou');
+  return urls.map(function (u) {
+    var l = porUrl[u].sort(function (a, b) { return a.nota - b.nota; });
+    return Object.assign({ url: u, medicoes: l.length }, l[Math.floor(l.length / 2)]);
+  });
+}
+
+module.exports = { token: token, post: post, indexacao: indexacao, BRAND: BRAND, GA4_PROPERTY: GA4_PROPERTY, GSC_SITE: GSC_SITE };
 if (require.main !== module) return;
 
 (async function () {
@@ -143,9 +191,19 @@ if (require.main !== module) return;
   var result = { gerado_em: new Date().toISOString() };
   try { result.ga4 = await ga4(tok); } catch (e) { result.ga4_erro = e.message; }
   try { result.search_console = await gsc(tok); } catch (e) { result.search_console_erro = e.message; }
+  // Extras da avaliação semanal: falha em um deles fica registrada e não derruba o resto.
+  try { result.indexacao = await indexacao(tok); } catch (e) { result.indexacao_erro = e.message; }
+  try { result.sitemaps = await sitemaps(tok); } catch (e) { result.sitemaps_erro = e.message; }
+  if (process.env.LIGHTHOUSE_TSV) {
+    try { result.pagespeed_celular = pagespeed(process.env.LIGHTHOUSE_TSV); } catch (e) { result.pagespeed_erro = e.message; }
+  }
   fs.writeFileSync(out, JSON.stringify(result, null, 2) + '\n');
   console.log('GA4: ' + (result.ga4 ? result.ga4.sessoes + ' sessões, ' + result.ga4.eventos_principais + ' eventos principais, ' + result.ga4.sessoes_ia + ' sessões de IA' : 'ERRO ' + result.ga4_erro));
   var s = result.search_console;
   console.log('Search Console: ' + (s ? s.cliques + ' cliques, ' + s.impressoes + ' impressões, pos. ' + s.posicao + ', ' + s.top1000.cliques_sem_marca + ' cliques sem marca' : 'ERRO ' + result.search_console_erro));
+  var ix = result.indexacao;
+  console.log('Indexação: ' + (ix ? ix.indexadas + ' de ' + ix.total : 'ERRO ' + result.indexacao_erro));
+  console.log('Sitemap: ' + JSON.stringify(result.sitemaps || result.sitemaps_erro));
+  console.log('PageSpeed: ' + JSON.stringify(result.pagespeed_celular || result.pagespeed_erro || 'não pedido'));
   if (result.ga4_erro || result.search_console_erro) process.exit(1);
 })().catch(function (e) { console.error(e.message); process.exit(1); });

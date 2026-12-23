@@ -120,24 +120,6 @@ function posicaoExames(consultas) {
   return out;
 }
 
-async function indexacao(tok) {
-  var res = await fetch(SITE + 'sitemap.xml');
-  var xml = await res.text();
-  var urls = (xml.match(/<loc>([^<]+)<\/loc>/g) || []).map(function (l) { return l.replace(/<\/?loc>/g, ''); });
-  var fora = [], erros = 0;
-  for (var i = 0; i < urls.length; i++) {
-    try {
-      var r = await m.post('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', tok, { inspectionUrl: urls[i], siteUrl: SITE });
-      var st = r.inspectionResult && r.inspectionResult.indexStatusResult;
-      if (!st || st.verdict !== 'PASS') fora.push({ url: urls[i], situacao: st ? st.coverageState : '?' });
-    } catch (e) {
-      erros++;
-      if (erros > 3 && erros > i / 2) throw e; // a API não responde para esta conta: desiste
-    }
-  }
-  return { total: urls.length, indexadas: urls.length - fora.length - erros, sem_resposta: erros, fora: fora };
-}
-
 // PageSpeed: com PSI_KEY, a API do PageSpeed Insights; sem chave (a cota pública costuma estar
 // esgotada para o GitHub), as notas do Lighthouse que o workflow roda antes (LIGHTHOUSE_SCORES="93,95,94").
 async function pagespeed(url) {
@@ -315,7 +297,7 @@ function markdown(d) {
   d.posicoes = g28 ? posicaoExames(g28.consultas) : null;
   if (d.gsc) delete d.gsc.consultas;
   if (d.gsc_antes) delete d.gsc_antes.consultas;
-  d.indexacao = await tenta('indexacao', function () { return indexacao(tok); }, erros);
+  d.indexacao = await tenta('indexacao', function () { return m.indexacao(tok); }, erros);
   d.pagespeed = await tenta('pagespeed', function () { return pagespeed(SITE); }, erros);
   d.avisos_build = process.env.BUILD_WARNINGS === undefined || process.env.BUILD_WARNINGS === '' ? null : num(process.env.BUILD_WARNINGS);
   d.quedas = await tenta('quedas', function () { return quedas(p.atual); }, erros);

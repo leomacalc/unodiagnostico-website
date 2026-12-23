@@ -1,5 +1,6 @@
-# Lê os números do site no GA4 e no Search Console (scripts/metricas.js) toda segunda,
-# antes da avaliação semanal, e grava no ramo "metricas" (metricas/AAAA-MM-DD.json e
+# Lê os números do site no GA4 e no Search Console, a indexação de cada URL do sitemap e a nota do
+# Lighthouse no celular (home e uma página de exame por semana) (scripts/metricas.js) toda segunda, antes
+# da avaliação semanal, e grava no ramo "metricas" (metricas/AAAA-MM-DD.json e
 # metricas/latest.json). O ramo só guarda os relatórios: a Vercel não publica nada dele.
 # A chave da conta de serviço (só leitura) está no segredo GOOGLE_SA_KEY.
 # A Meta (Meta Ads, Instagram, página do Facebook) vem de scripts/meta.js, com o token de
@@ -8,7 +9,7 @@
 name: Métricas semanais
 on:
   schedule:
-    - cron: '40 10 * * 1'   # segunda, 7h40 em Brasília
+    - cron: '23 4 * * 1'   # segunda, 1h23 em Brasília: o GitHub chega a atrasar horas, e a avaliação lê às 8h
   workflow_dispatch:
   push:
     branches: [main]
@@ -22,13 +23,31 @@ concurrency: metricas
 jobs:
   metricas:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Lê GA4 e Search Console
+      - name: Mede o celular no Lighthouse (home e a página de exame da semana, 3 vezes)
+        continue-on-error: true
+        run: |
+          PAGINAS=($(ls data/landing-pages/*.json | xargs -n1 basename -s .json))
+          EXAME=${PAGINAS[$(( $(date -u +%s) / 604800 % ${#PAGINAS[@]} ))]}
+          for URL in https://unodiagnostico.com/ "https://unodiagnostico.com/$EXAME/"; do
+            for i in 1 2 3; do
+              npx -y lighthouse@12 "$URL" --only-categories=performance --form-factor=mobile \
+                --output=json --output-path="$RUNNER_TEMP/lh.json" --quiet \
+                --chrome-flags="--headless=new --no-sandbox" || continue
+              jq -r --arg u "$URL" '[$u, (.categories.performance.score * 100 | round),
+                (.audits["largest-contentful-paint"].numericValue | round),
+                .audits["cumulative-layout-shift"].numericValue] | @tsv' "$RUNNER_TEMP/lh.json" >> "$RUNNER_TEMP/lh.tsv"
+            done
+          done
+          cat "$RUNNER_TEMP/lh.tsv"
+      - name: Lê GA4, Search Console e indexação
         env:
+          LIGHTHOUSE_TSV: ${{ runner.temp }}/lh.tsv
           GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
         run: node scripts/metricas.js "$RUNNER_TEMP/metricas.json"
       - name: Lê Meta Ads e Instagram
