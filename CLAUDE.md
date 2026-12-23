@@ -390,7 +390,7 @@ Abre em http://localhost:3000
       de rede social leva a mesma identificação.
     - **Não escrever:** garantia ou promessa de resultado ("garante", "garantindo", "o melhor
       caminho para a cura"); aparelho ou método com qualidade privilegiada ("última geração",
-      "tecnologia de ponta", "altíssima definição", "o exame mais completo", "o melhor exame");
+      "tecnologia de ponta", "equipamento moderno", "diagnóstico preciso", "altíssima definição", "o exame mais completo", "o melhor exame");
       absolutos ("totalmente seguro", "totalmente indolor", "sem risco"); comparação com outros
       serviços ("mesma qualidade dos grandes centros", "por que escolher a Uno"); medo como gancho
       ("antes do primeiro susto", "antes que seja tarde").

@@ -11,8 +11,8 @@
   "whatsapp_message_price": "Olá! Vim pelo site da Uno Diagnóstico e gostaria de saber o valor particular da densitometria óssea.",
   "hero": {
     "badge": "Densitometria Óssea em Maracanaú",
-    "headline": "Diagnóstico de <em>osteoporose</em> com precisão. Previna fraturas antes que aconteçam.",
-    "subtitle": "Densitometria óssea é o exame padrão-ouro para medir a densidade dos ossos, diagnosticar osteoporose e osteopenia, e orientar o tratamento. Rápido, indolor e sem preparo complicado.",
+    "headline": "Densitometria óssea para investigar <em>osteoporose</em> e osteopenia",
+    "subtitle": "Densitometria óssea é o exame de referência para medir a densidade dos ossos, diagnosticar osteoporose e osteopenia, e orientar o tratamento. Rápido, indolor e sem preparo complicado.",
     "cta_primary": "Agende sua Densitometria pelo WhatsApp",
     "cta_secondary": "Particular {{PRICE_FROM}}",
     "trust_badges": [
@@ -25,9 +25,9 @@
   "about": {
     "title": "O que é a Densitometria Óssea?",
     "paragraphs": [
-      "A densitometria óssea é o exame padrão-ouro para medir a densidade mineral dos ossos. Ela utiliza baixíssima dose de radiação para avaliar com precisão quanto cálcio e outros minerais existem em áreas específicas do esqueleto — geralmente coluna lombar e fêmur.",
+      "A densitometria óssea é o exame de referência para medir a densidade mineral dos ossos. Ela utiliza baixa dose de radiação para medir quanto cálcio e outros minerais existem em áreas específicas do esqueleto — geralmente coluna lombar e fêmur.",
       "É o principal exame para diagnóstico e acompanhamento da osteoporose e osteopenia, condições que tornam os ossos frágeis e aumentam o risco de fraturas, especialmente em mulheres após a menopausa e em idosos.",
-      "Na Uno Diagnóstico, realizamos densitometria com equipamento moderno e laudo assinado por médicos radiologistas especialistas. O exame é rápido, indolor e não exige preparo complexo."
+      "Na Uno Diagnóstico, realizamos densitometria com laudo assinado por médicos radiologistas especialistas. O exame é rápido, indolor e não exige preparo complexo."
     ]
   },
   "indications": {
@@ -61,11 +61,11 @@
     ]
   },
   "differentials": {
-    "title": "Por que fazer sua densitometria na Uno Diagnóstico?",
+    "title": "Como é o atendimento na Uno Diagnóstico",
     "items": [
       {
-        "title": "Equipamento moderno",
-        "text": "Densitômetro com baixa dose de radiação para medir a densidade dos ossos."
+        "title": "Baixa dose de radiação",
+        "text": "O densitômetro (DXA) usa baixa dose de radiação para medir a densidade dos ossos."
       },
       {
         "title": "Laudo em 1 dia útil",

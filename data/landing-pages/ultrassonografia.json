@@ -11,7 +11,7 @@
   "whatsapp_message_price": "Olá! Vim pelo site da Uno Diagnóstico e gostaria de saber o valor particular do ultrassom.",
   "hero": {
     "badge": "Ultrassonografia e Doppler em Maracanaú",
-    "headline": "Ultrassom com <em>agilidade</em> e <em>precisão</em> em Maracanaú",
+    "headline": "Ultrassom em Maracanaú com <em>laudo em até 40 minutos</em>",
     "subtitle": "Ultrassonografia e Doppler realizados por médicos radiologistas especialistas, com laudo em até 40 minutos. Abdominal, pélvico, tireoide, obstétrico, morfológico, doppler e muito mais.",
     "cta_primary": "Agende seu Ultrassom pelo WhatsApp",
     "cta_secondary": "Particular {{PRICE_FROM}}",
@@ -72,7 +72,7 @@
     ]
   },
   "differentials": {
-    "title": "Por que fazer seu ultrassom na Uno Diagnóstico?",
+    "title": "Como é o atendimento na Uno Diagnóstico",
     "items": [
       {
         "title": "Laudo em até 40 minutos",

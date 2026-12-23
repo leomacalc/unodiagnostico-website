@@ -1543,10 +1543,10 @@ function buildBlogIndex() {
 // reescreve a frase. Depoimentos e a politica de privacidade ficam de fora.
 var AD_RULES = [
   [/\bgarant(?:e|em|a|am|imos|indo|ir|iu|ido|ida)\b|garantia de (?:resultado|cura|sucesso|precis[ãa]o)|cura garantida|melhor caminho para a cura/i, 'garantia ou promessa de resultado'],
-  [/[úu]ltima gera[çc][ãa]o|(?:tecnologia|equipamentos?|aparelhos?) de ponta|tecnologia avan[çc]ada|alt[íi]ssim[oa]s?|precis[ãa]o milim[ée]trica/i, 'aparelho com qualidade privilegiada'],
+  [/[úu]ltima gera[çc][ãa]o|(?:tecnologia|equipamentos?|aparelhos?) de ponta|tecnologia avan[çc]ada|(?:equipamentos?|aparelhos?|tom[óo]grafos?|mam[óo]grafos?) (?:[a-zà-ú]+ )?modernos?|diagn[óo]sticos? (?:[a-zà-ú]+ e )?precisos?|localiza[çc][ãa]o privilegiada|alt[íi]ssim[oa]s?|precis[ãa]o milim[ée]trica/i, 'aparelho com qualidade privilegiada'],
   [/[ée] o melhor exame|melhor(?:es)? (?:cl[íi]nica|equipe|m[ée]dicos?|equipamentos?|aparelhos?)|exame (?:n[ãa]o[- ]invasivo )?mais (?:completo|preciso|moderno|avan[çc]ado)|mais (?:complet[oa]|precis[oa]|modern[oa])s? d[aeo] (?:regi[ãa]o|cidade|Maracana[úu]|Cear[áa]|mercado|medicina)/i, 'superlativo de exame, aparelho ou equipe'],
   [/totalmente (?:segur[oa]|indolor)|100 ?% (?:segur[oa]|eficaz|garantid[oa])|sem (?:nenhum |qualquer )?riscos?\b/i, 'absoluto'],
-  [/mesma qualidade d|grandes centros|por que escolher|incompar[áa]vel|imbat[íi]vel|n[úu]mero 1\b|\bl[íi]der (?:em|d[aeo])\b/i, 'comparacao ou autopromocao']
+  [/mesma qualidade d|grandes centros|por que escolher|por que fazer (?:sua?|seu) [^?]{1,40} na uno|incompar[áa]vel|imbat[íi]vel|n[úu]mero 1\b|\bl[íi]der (?:em|d[aeo])\b/i, 'comparacao ou autopromocao']
 ];
 (function () {
   function check(where, value) {

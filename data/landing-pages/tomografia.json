@@ -11,8 +11,8 @@
   "whatsapp_message_price": "Olá! Vim pelo site da Uno Diagnóstico e gostaria de saber o valor particular da tomografia.",
   "hero": {
     "badge": "Tomografia Computadorizada em Maracanaú",
-    "headline": "Diagnóstico rápido e preciso com <em>tomografia de alta resolução</em>",
-    "subtitle": "Equipamento moderno, equipe médica especializada e laudo em 1 dia útil nos exames eletivos e em até 2 horas nas urgências. Atendemos todos os dias das 7h às 22h, com convênios e atendimento particular.",
+    "headline": "Diagnóstico por imagem com <em>tomografia de alta resolução</em>",
+    "subtitle": "Equipe médica especializada e laudo em 1 dia útil nos exames eletivos e em até 2 horas nas urgências. Atendemos todos os dias das 7h às 22h, com convênios e atendimento particular.",
     "cta_primary": "Agende sua Tomografia pelo WhatsApp",
     "cta_secondary": "Particular {{PRICE_FROM}}",
     "trust_badges": [
@@ -25,9 +25,9 @@
   "about": {
     "title": "O que é a Tomografia Computadorizada?",
     "paragraphs": [
-      "A Tomografia Computadorizada (TC) é um exame de imagem que combina raios-X com processamento computacional avançado para produzir imagens detalhadas do interior do corpo em cortes finos e tridimensionais.",
-      "Diferente da radiografia convencional, a tomografia permite visualizar com precisão ossos, órgãos internos, vasos sanguíneos e tecidos moles, sendo fundamental no diagnóstico de diversas condições — de traumas e tumores a doenças vasculares e inflamatórias.",
-      "Na Uno Diagnóstico, realizamos tomografia em Maracanaú com equipamentos modernos, protocolos otimizados para reduzir a dose de radiação e laudo assinado por médicos radiologistas especialistas."
+      "A Tomografia Computadorizada (TC) é um exame de imagem que combina raios-X com processamento computacional para produzir imagens detalhadas do interior do corpo em cortes finos e tridimensionais.",
+      "Diferente da radiografia convencional, a tomografia permite visualizar em detalhe ossos, órgãos internos, vasos sanguíneos e tecidos moles, sendo fundamental no diagnóstico de diversas condições — de traumas e tumores a doenças vasculares e inflamatórias.",
+      "Na Uno Diagnóstico, realizamos tomografia em Maracanaú com protocolos otimizados para reduzir a dose de radiação e laudo assinado por médicos radiologistas especialistas."
     ]
   },
   "indications": {
@@ -61,11 +61,11 @@
     ]
   },
   "differentials": {
-    "title": "Por que fazer sua tomografia na Uno Diagnóstico?",
+    "title": "Como é o atendimento na Uno Diagnóstico",
     "items": [
       {
-        "title": "Equipamento moderno",
-        "text": "Tomógrafo atual com protocolos otimizados para imagens de alta resolução com menor dose de radiação."
+        "title": "Protocolos por região do corpo",
+        "text": "Tomógrafo multislice, com imagens de alta resolução e protocolos otimizados para reduzir a dose de radiação."
       },
       {
         "title": "Laudo especializado",
@@ -84,7 +84,7 @@
         "text": "Aceitamos LivSaúde, Unimed, CAMED, FUSEx, ISSEC e particular com pagamento via PIX, cartão ou dinheiro."
       },
       {
-        "title": "Localização privilegiada",
+        "title": "Localização",
         "text": "Ao lado da UNIMED, no Business Place Torre 2, em Jereissati — Maracanaú. Fácil acesso e estacionamento na região."
       }
     ]

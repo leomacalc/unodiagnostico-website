@@ -29,7 +29,7 @@
     "paragraphs": [
       "A ressonância magnética é um exame de imagem que usa um campo magnético e ondas de rádio — e nenhuma radiação ionizante — para gerar imagens muito detalhadas do interior do corpo. É um dos exames mais detalhados para avaliar cérebro, medula, coluna, músculos, ligamentos, tendões e cartilagens, além de trazer informações complementares às da tomografia e do ultrassom na pelve.",
       "Durante anos, pacientes de Maracanaú e região precisaram se deslocar até Fortaleza para fazer ressonância: tempo em trânsito, custo com transporte, dificuldade para idosos e pessoas com mobilidade reduzida e demora na marcação. Esse cenário mudou — a ressonância da Uno Diagnóstico já está em operação aqui, no Feira Center (open mall), no Jereissati.",
-      "O exame é conduzido por equipe técnica treinada e laudado por médicos radiologistas com título de especialista, seguindo os mesmos padrões de qualidade, rapidez e acolhimento que a Uno já pratica há mais de 7 anos nos demais exames."
+      "O exame é conduzido por equipe técnica treinada e laudado por médicos radiologistas com título de especialista, com o mesmo atendimento que a Uno já oferece há mais de 7 anos nos demais exames."
     ]
   },
   "indications": {
@@ -63,7 +63,7 @@
     ]
   },
   "differentials": {
-    "title": "Por que fazer sua ressonância na Uno Diagnóstico?",
+    "title": "Como é o atendimento na Uno Diagnóstico",
     "items": [
       {
         "title": "Aqui em Maracanaú",
@@ -71,7 +71,7 @@
       },
       {
         "title": "Alta definição",
-        "text": "Equipamento moderno e protocolos otimizados para cada região, buscando o melhor detalhamento em cada indicação clínica."
+        "text": "Imagens de alta definição, com protocolos ajustados para cada região do corpo e cada indicação clínica."
       },
       {
         "title": "Radiologistas especialistas",
@@ -169,11 +169,11 @@
     },
     {
       "question": "Quem tem marca-passo, prótese ou pino pode fazer ressonância?",
-      "answer": "Depende do dispositivo. Muitas próteses ortopédicas e stents modernos são compatíveis com a ressonância, mas marca-passos, implantes cocleares, clipes de aneurisma e neuroestimuladores exigem avaliação prévia. Traga o cartão ou documento do implante e nossa equipe faz a checagem de segurança antes de agendar."
+      "answer": "Depende do dispositivo. Muitas próteses ortopédicas e stents são compatíveis com a ressonância, mas marca-passos, implantes cocleares, clipes de aneurisma e neuroestimuladores exigem avaliação prévia. Traga o cartão ou documento do implante e nossa equipe faz a checagem de segurança antes de agendar."
     },
     {
       "question": "A ressonância magnética é o mesmo que tomografia?",
-      "answer": "Não. São exames diferentes e complementares. A ressonância usa campos magnéticos e ondas de rádio (sem radiação) e é superior para avaliar partes moles, cérebro, medula e articulações. A tomografia usa raios-X e é melhor para ossos, pulmões e situações de urgência. Seu médico indica qual é o mais adequado para o seu caso."
+      "answer": "Não. São exames diferentes e complementares. A ressonância usa campos magnéticos e ondas de rádio (sem radiação) e é mais usada para avaliar partes moles, cérebro, medula e articulações. A tomografia usa raios-X e é mais usada para ossos, pulmões e situações de urgência. Seu médico indica qual é o mais adequado para o seu caso."
     },
     {
       "question": "Vocês aceitam convênio para ressonância?",
