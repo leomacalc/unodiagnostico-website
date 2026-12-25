@@ -70,10 +70,15 @@ Editar `data/site.json`. Campos que o build usa além dos óbvios:
   (`tel:+55...`, marcador `{{PHONE_TEL}}`) e o telefone do schema.org, em formato internacional.
   `phone_e164` (opcional) troca o número do link, se um dia o telefone de ligação for outro.
 - `whatsapp_message`: mensagem que já vem escrita quando a pessoa clica num botão de WhatsApp da home.
-- `whatsapp_ads` e `whatsapp_ads_label` (opcionais): número de WhatsApp, e como ele aparece, só para quem
-  chega de anúncio do Google (`gclid`, `gbraid` ou `wbraid` no endereço). A troca é feita no navegador
-  por `src/js/ads-whatsapp.js`, sem gravar nada: a marca `origem=anuncio` segue nos links internos.
-  Tirar os dois campos devolve todo mundo ao número principal. Links de ligação (`tel:`) não mudam.
+- `whatsapp` e `whatsapp_label`: número de WhatsApp (só dígitos, com 55) e como ele aparece na página.
+  **Desde 25/12/2026, por decisão do Dr. Leonardo, o site inteiro usa o 9778-7202**, atendido pela
+  assistente virtual e pela equipe no Chatwoot. As ligações (`phone`) seguem no 2181-6818. Para voltar
+  ao número principal: `whatsapp` = "558521816818", tirar `whatsapp_label` e trocar o número citado
+  depois da palavra "WhatsApp" nas FAQs e nos posts.
+- `whatsapp_ads` e `whatsapp_ads_label` (opcionais, sem uso hoje): outro número de WhatsApp só para
+  quem chega de anúncio do Google (`gclid`, `gbraid` ou `wbraid` no endereço), trocado no navegador por
+  `src/js/ads-whatsapp.js`, sem gravar nada. O número mostrado que ele troca é o de `phone`; antes de
+  religar com `whatsapp_label` em uso, ajustar isso no `build.js`.
 - `whatsapp_messages`: `price` (botões de valor), `blog` (botões do blog) e `exam_prefix`
   (o botão "Agendar este Exame" do modal vira `exam_prefix` + nome do exame).
 - `geo`: latitude/longitude do schema.org — é a coordenada da ficha da clínica no Google Maps.
@@ -354,7 +359,8 @@ Abre em http://localhost:3000
     - **Preço no site (autorizado em 24/11/2026):** só o valor particular "a partir de" por
       exame, tirado do feed. A tabela completa de valores foi proposta e recusada em
       25/11/2026; preço no schema.org (`offers`) não foi autorizado.
-    - **O (85) 2181-6818 atende ligação** (confirmado em 25/11/2026), além de ser o WhatsApp.
+    - **O (85) 2181-6818 atende ligação** (confirmado em 25/11/2026) e também
+      tem WhatsApp, atendido fora do Chatwoot. Os botões de WhatsApp do site usam o 9778-7202.
     - **Cadastro da empresa (25/11/2026: vale o que está no CNPJ):** razão social
       "Uno - Clínica de Diagnósticos por Imagem LTDA" (com hífen e "Diagnósticos" no plural),
       CNPJ 33.446.906/0001-93. Unidade principal: Avenida I, 57, Business Place Torre 2,
@@ -449,7 +455,7 @@ Os IDs ficam em `data/site.json` > `tracking` e entram nos templates por `{{ADS_
 GA4, com os mesmos `landing_page` e `location`; **não** dispara a conversão "Whatsapp" do Google
 Ads. Hoje o número é link de ligação no bloco de endereço (home e páginas de exame) e no rodapé
 de todas as páginas. Nas respostas da FAQ o build faz sozinho (`linkPhone()`): o número citado
-vira link de ligação, ou de WhatsApp quando a frase diz "WhatsApp" logo antes dele. Os botões
+do telefone vira link de ligação, e o de `whatsapp_label` abre o WhatsApp. Os botões
 verdes, inclusive o do topo das páginas de exame que mostra o número, continuam sendo WhatsApp.
 
 ## Aviso de cookies e privacidade
@@ -572,6 +578,6 @@ são carregadas do próprio site — não usar Google Fonts (uma conexão a meno
 ## Links Externos Importantes
 
 - **Sistema de Resultados:** https://uno.otimusclinic.com/uno/servlet/app.resultadodeexame?sdTjZIxAkYVpFL5AwTTQ8QwYtMA7qRj3B6bU5uP3P0Y=
-- **WhatsApp:** https://api.whatsapp.com/send?phone=558521816818
+- **WhatsApp:** https://api.whatsapp.com/send?phone=558597787202
 - **Instagram:** https://instagram.com/unodiagnostico
 - **Facebook:** https://m.facebook.com/unodiagnostico/

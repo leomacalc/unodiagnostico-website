@@ -267,10 +267,17 @@ function waLink(message) {
 var PHONE_E164 = site.phone_e164 || ('+55' + String(site.phone || '').replace(/\D/g, ''));
 var PHONE_TEL_HREF = 'tel:' + PHONE_E164;
 
-// Torna clicavel o telefone citado em um texto ja' escapado (respostas da FAQ): vira ligacao,
-// ou conversa no WhatsApp quando a frase diz "WhatsApp" logo antes do numero.
+// Numero de WhatsApp como aparece na pagina ("whatsapp_label"); sem ele, vale o telefone.
+var WHATSAPP_LABEL = site.whatsapp_label || site.phone;
+
+// Torna clicavel o numero citado em um texto ja' escapado (respostas da FAQ): o numero de WhatsApp
+// abre a conversa; o telefone vira ligacao, ou conversa quando a frase diz "WhatsApp" logo antes dele.
 function linkPhone(html, waHref, place) {
   var phone = escapeHTML(site.phone || '');
+  var waLabel = escapeHTML(WHATSAPP_LABEL || '');
+  if (waLabel && waLabel !== phone) {
+    html = html.split(waLabel).join('<a href="' + waHref + '" target="_blank" rel="noopener" onclick="return trackWhatsappClick(\'' + place + '\')">' + waLabel + '</a>');
+  }
   if (!phone || html.indexOf(phone) < 0) return html;
   var parts = html.split(phone);
   return parts.map(function (part, i) {
@@ -1268,6 +1275,7 @@ function buildLandingPage(lp) {
     // Shared site values
     '{{SITE_NAME}}': site.name,
     '{{PHONE}}': site.phone,
+    '{{WHATSAPP_LABEL}}': WHATSAPP_LABEL,
     '{{PHONE_TEL}}': PHONE_TEL_HREF,
     '{{WHATSAPP}}': site.whatsapp,
     '{{WHATSAPP_LINK}}': lpWaLink,

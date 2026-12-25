@@ -3,9 +3,8 @@
   "tagline": "Diagnóstico por imagem em Maracanaú",
   "description": "Clínica de diagnóstico por imagem em Maracanaú/CE, com exames realizados por equipe médica especializada.",
   "phone": "(85) 2181-6818",
-  "whatsapp": "558521816818",
-  "whatsapp_ads": "558597787202",
-  "whatsapp_ads_label": "(85) 9778-7202",
+  "whatsapp": "558597787202",
+  "whatsapp_label": "(85) 9778-7202",
   "whatsapp_message": "Olá! Vim pelo site da Uno Diagnóstico e gostaria de mais informações.",
   "whatsapp_messages": {
     "price": "Olá! Vim pelo site da Uno Diagnóstico e gostaria de consultar valores de exames.",
@@ -40,7 +39,7 @@
   "social": {
     "instagram": "https://instagram.com/unodiagnostico",
     "facebook": "https://m.facebook.com/unodiagnostico/",
-    "whatsapp_link": "https://api.whatsapp.com/send?phone=558521816818&text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Uno%20Diagn%C3%B3stico%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
+    "whatsapp_link": "https://api.whatsapp.com/send?phone=558597787202&text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Uno%20Diagn%C3%B3stico%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
   },
   "tracking": {
     "google_ads_tag_id": "AW-715533760",
@@ -63,7 +62,7 @@
     },
     {
       "question": "A Uno Diagnóstico já faz ressonância magnética?",
-      "answer": "Sim. A ressonância magnética já está em operação em Maracanaú, no espaço da Uno Diagnóstico no Feira Center (open mall), na Av. Yolanda Pontes Vidal Queiroz, 17, lojas 102 e 103. Você não precisa mais se deslocar até Fortaleza: realizamos ressonância de crânio, coluna, articulações (joelho, ombro, quadril, tornozelo, punho) e pelve, além de angiorressonância, com laudo assinado por médico radiologista. No momento, os exames são feitos sem contraste, e a ressonância de abdome ainda não é realizada. Agende pelo WhatsApp (85) 2181-6818."
+      "answer": "Sim. A ressonância magnética já está em operação em Maracanaú, no espaço da Uno Diagnóstico no Feira Center (open mall), na Av. Yolanda Pontes Vidal Queiroz, 17, lojas 102 e 103. Você não precisa mais se deslocar até Fortaleza: realizamos ressonância de crânio, coluna, articulações (joelho, ombro, quadril, tornozelo, punho) e pelve, além de angiorressonância, com laudo assinado por médico radiologista. No momento, os exames são feitos sem contraste, e a ressonância de abdome ainda não é realizada. Agende pelo WhatsApp (85) 9778-7202."
     },
     {
       "question": "Preciso de pedido médico para realizar um exame?",
@@ -79,7 +78,7 @@
     },
     {
       "question": "Quanto custa um exame particular na Uno Diagnóstico?",
-      "answer": "Valores particulares a partir de: {{PRICE_LIST}}. O valor final depende do exame do seu pedido médico: envie o pedido pelo WhatsApp (85) 2181-6818 e informamos o valor exato. Aceitamos PIX, cartão de crédito com parcelamento, débito e dinheiro."
+      "answer": "Valores particulares a partir de: {{PRICE_LIST}}. O valor final depende do exame do seu pedido médico: envie o pedido pelo WhatsApp (85) 9778-7202 e informamos o valor exato. Aceitamos PIX, cartão de crédito com parcelamento, débito e dinheiro."
     },
     {
       "question": "Quais formas de pagamento são aceitas para atendimento particular?",
