@@ -79,6 +79,11 @@ Editar `data/site.json`. Campos que o build usa além dos óbvios:
   quem chega de anúncio do Google (`gclid`, `gbraid` ou `wbraid` no endereço), trocado no navegador por
   `src/js/ads-whatsapp.js`, sem gravar nada. O número mostrado que ele troca é o de `phone`; antes de
   religar com `whatsapp_label` em uso, ajustar isso no `build.js`.
+- **Origem do contato (desde 25/12/2026):** a frase inicial da mensagem pronta diz à Luna de onde a pessoa
+  veio, e ela etiqueta a conversa no Chatwoot. "Vim pelo site" ou "Vim pelo blog" = `site`; "Vi seu anúncio
+  no Google" = `ads_google`. Quem chega ao site por anúncio do Google recebe essa segunda frase, trocada no
+  navegador por `src/js/ads-whatsapp.js`, sem gravar nada. **Mensagem nova começa com "Olá! Vim pelo site da
+  Uno Diagnóstico"**; mudar a frase exige mudar também a Luna.
 - `whatsapp_messages`: `price` (botões de valor), `blog` (botões do blog) e `exam_prefix`
   (o botão "Agendar este Exame" do modal vira `exam_prefix` + nome do exame).
 - `geo`: latitude/longitude do schema.org — é a coordenada da ficha da clínica no Google Maps.

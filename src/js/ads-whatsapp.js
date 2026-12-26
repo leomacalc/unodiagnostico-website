@@ -1,8 +1,9 @@
     // --- WhatsApp de quem veio de anúncio do Google ---------------------------------------------
-    // Fonte única: src/js/ads-whatsapp.js. O build injeta este trecho no <head> de todas as páginas
-    // quando data/site.json tem "whatsapp_ads"; sem esse campo, nada disto entra no site.
-    // Visita com gclid, gbraid ou wbraid no endereço (marca automática do Google Ads): os botões de
-    // WhatsApp abrem o número dos anúncios. As demais visitas continuam no número principal.
+    // Fonte única: src/js/ads-whatsapp.js. O build injeta este trecho no <head> de todas as páginas.
+    // Visita com gclid, gbraid ou wbraid no endereço (marca automática do Google Ads): a mensagem pronta
+    // dos botões de WhatsApp passa de "Vim pelo site..." para "Vi seu anúncio no Google e vim pelo site...".
+    // É por essa frase que a Luna põe a etiqueta de origem no Chatwoot: não mudar sem mudar lá também.
+    // Se data/site.json tiver "whatsapp_ads", esses botões também abrem o número dos anúncios.
     // Nada é gravado no navegador: a marca "origem=anuncio" segue nos links entre páginas do site.
     (function () {
       var MAIN = '{{WHATSAPP_MAIN}}';
@@ -14,7 +15,8 @@
       function fix(a) {
         var href = a.getAttribute('href') || '';
         if (href.indexOf('phone=' + MAIN) >= 0) {
-          a.setAttribute('href', href.replace('phone=' + MAIN, 'phone=' + ADS));
+          a.setAttribute('href', href.replace('phone=' + MAIN, 'phone=' + ADS)
+            .replace(/Vim%20pelo%20(site|blog)/, 'Vi%20seu%20an%C3%BAncio%20no%20Google%20e%20vim%20pelo%20$1'));
         } else if (a.host === location.host && /^https?:$/.test(a.protocol) && a.pathname !== location.pathname && !/[?&]origem=/.test(a.search)) {
           a.search += (a.search ? '&' : '?') + 'origem=anuncio';
         }

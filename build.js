@@ -241,15 +241,14 @@ var GA4_ID = tracking.ga4_id || 'G-4T951CHR0E';
 var PRIVACY_PATH = 'politica-de-privacidade';
 var PRIVACY_URL = '/' + PRIVACY_PATH + '/';
 var CONSENT_BOOTSTRAP = consentJs.split('{{ADS_TAG_ID}}').join(ADS_TAG_ID).split('{{GA4_ID}}').join(GA4_ID).replace(/\s+$/, '');
-// WhatsApp dos anuncios do Google: so' entra se data/site.json tiver "whatsapp_ads" (src/js/ads-whatsapp.js).
-if (site.whatsapp_ads) {
-  CONSENT_BOOTSTRAP += '\n' + adsWhatsappJs
-    .split('{{WHATSAPP_MAIN}}').join(site.whatsapp)
-    .split('{{WHATSAPP_ADS}}').join(site.whatsapp_ads)
-    .split('{{PHONE_LABEL}}').join(site.phone)
-    .split('{{WHATSAPP_ADS_LABEL}}').join(site.whatsapp_ads_label || site.phone)
-    .replace(/\s+$/, '');
-}
+// WhatsApp de quem vem de anuncio do Google: mensagem pronta propria e, se data/site.json tiver
+// "whatsapp_ads", outro numero (src/js/ads-whatsapp.js).
+CONSENT_BOOTSTRAP += '\n' + adsWhatsappJs
+  .split('{{WHATSAPP_MAIN}}').join(site.whatsapp)
+  .split('{{WHATSAPP_ADS}}').join(site.whatsapp_ads || site.whatsapp)
+  .split('{{PHONE_LABEL}}').join(site.phone)
+  .split('{{WHATSAPP_ADS_LABEL}}').join(site.whatsapp_ads_label || site.phone)
+  .replace(/\s+$/, '');
 var COOKIE_BANNER_HTML = cookieBannerTemplate.split('{{PRIVACY_URL}}').join(PRIVACY_URL).replace(/\s+$/, '');
 
 // --- Links de WhatsApp com mensagem pre-preenchida ---
