@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-28T09:17:53.222Z",
+  "gerado_em": "2026-12-28T13:34:59.504Z",
   "usuario_do_sistema": "uno-leitura",
   "paginas": [
     {
@@ -17,15 +17,15 @@
       "nome": "UNO Diagnóstico",
       "status": 1,
       "moeda": "BRL",
-      "gasto_total_historico": 291.42,
+      "gasto_total_historico": 293.15,
       "periodo": {
         "inicio": "2026-11-30",
         "fim": "2026-12-27"
       },
       "total": {
-        "gasto": 203.57,
-        "impressoes": 32706,
-        "alcance": 16818,
+        "gasto": 203.61,
+        "impressoes": 32717,
+        "alcance": 16824,
         "frequencia": 1.94,
         "cliques": 474,
         "ctr": 1.45,
@@ -41,9 +41,9 @@
           "id": "120249376491650570",
           "nome": "WhatsApp - Maracanaú e região (dez/2026)",
           "objetivo": "OUTCOME_ENGAGEMENT",
-          "gasto": 203.57,
-          "impressoes": 32706,
-          "alcance": 16818,
+          "gasto": 203.61,
+          "impressoes": 32717,
+          "alcance": 16824,
           "frequencia": 1.94,
           "cliques": 474,
           "ctr": 1.45,
@@ -60,9 +60,9 @@
           "id": "120249376711070570",
           "nome": "2 - Tomografia",
           "campanha": "WhatsApp - Maracanaú e região (dez/2026)",
-          "gasto": 132.41,
-          "impressoes": 19810,
-          "alcance": 12018,
+          "gasto": 132.45,
+          "impressoes": 19821,
+          "alcance": 12021,
           "frequencia": 1.65,
           "cliques": 325,
           "ctr": 1.64,
@@ -134,16 +134,16 @@
     {
       "usuario": "unodiagnostico",
       "nome": "Uno Diagnóstico",
-      "seguidores": 8512,
-      "seguindo": 627,
-      "publicacoes": 1119,
+      "seguidores": 8515,
+      "seguindo": 620,
+      "publicacoes": 1120,
       "periodo": {
         "inicio": "2026-11-30",
         "fim": "2026-12-27"
       },
       "metricas": {
         "reach": 31016,
-        "views": 98797,
+        "views": 98798,
         "accounts_engaged": 265,
         "total_interactions": 476,
         "likes": 364,
@@ -154,6 +154,20 @@
       },
       "posts_recentes": [
         {
+          "id": "18124621271059059",
+          "data": "2026-12-28T11:00:55+0000",
+          "tipo": "REELS",
+          "link": "https://www.instagram.com/reel/DhfWIOCAeAL/",
+          "legenda": "Aqui na Uno, tecnologia e cuidado andam juntos! Sempre com o compromisso de oferecer qualidade e atenção à cada paciente",
+          "curtidas": 8,
+          "comentarios": 0,
+          "reach": 61,
+          "views": 108,
+          "saved": 0,
+          "shares": 0,
+          "total_interactions": 8
+        },
+        {
           "id": "18143211529783122",
           "data": "2026-12-24T11:00:43+0000",
           "tipo": "FEED",
@@ -161,8 +175,8 @@
           "legenda": "Que neste Natal a gente consiga enxergar o valor dos pequenos momentos, cuidar de quem amamos e agradecer por cada oport",
           "curtidas": 8,
           "comentarios": 0,
-          "reach": 65,
-          "views": 141,
+          "reach": 66,
+          "views": 147,
           "saved": 0,
           "shares": 0,
           "total_interactions": 8
@@ -175,8 +189,8 @@
           "legenda": "Cada fase da vida traz novas necessidades, e conhecer melhor a própria saúde ajuda a entender como cuidar dela.\n\nConte c",
           "curtidas": 5,
           "comentarios": 0,
-          "reach": 50,
-          "views": 130,
+          "reach": 51,
+          "views": 133,
           "saved": 0,
           "shares": 0,
           "total_interactions": 5
@@ -189,8 +203,8 @@
           "legenda": "O ano está acabando, mas o cuidado com a sua saúde não pode ficar para depois! 💚\n\nAinda dá tempo de colocar seus exames",
           "curtidas": 13,
           "comentarios": 0,
-          "reach": 253,
-          "views": 397,
+          "reach": 254,
+          "views": 399,
           "saved": 0,
           "shares": 0,
           "total_interactions": 13
@@ -203,8 +217,8 @@
           "legenda": "Nosso atendimento começa com acolhimento, atenção e cuidado em cada detalhe!💚\n\nFale com a gente e agende seu exame:\n📞(",
           "curtidas": 5,
           "comentarios": 0,
-          "reach": 156,
-          "views": 243,
+          "reach": 158,
+          "views": 246,
           "saved": 0,
           "shares": 0,
           "total_interactions": 5
@@ -217,8 +231,8 @@
           "legenda": "Precisa realizar uma tomografia? Conte com a gente! 💚\n\nTenha acesso a exames de qualidade, com praticidade e atendiment",
           "curtidas": 38,
           "comentarios": 2,
-          "reach": 615,
-          "views": 961,
+          "reach": 616,
+          "views": 964,
           "saved": 0,
           "shares": 3,
           "total_interactions": 45
@@ -231,8 +245,8 @@
           "legenda": "Tecnologia e precisão que contribuem para uma avaliação médica mais completa! 💚\nFale com a gente e agende seu exame: 📞",
           "curtidas": 4,
           "comentarios": 0,
-          "reach": 127,
-          "views": 306,
+          "reach": 128,
+          "views": 308,
           "saved": 0,
           "shares": 0,
           "total_interactions": 4
@@ -385,7 +399,7 @@
           "legenda": "Agende seu exame na Uno Diagnóstico e cuide da sua saúde com a qualidade e a confiança que você merece! 💚\n\n#UnoDiagnóst",
           "curtidas": 45,
           "comentarios": 14,
-          "reach": 704,
+          "reach": 706,
           "views": 1144,
           "saved": 3,
           "shares": 4,
@@ -441,8 +455,8 @@
           "legenda": "Estamos com oportunidade aberta! 💚\n\nEstamos contratando para a função de Serviços Gerais e queremos você fazendo parte ",
           "curtidas": 44,
           "comentarios": 0,
-          "reach": 2514,
-          "views": 4039,
+          "reach": 2518,
+          "views": 4042,
           "saved": 8,
           "shares": 17,
           "total_interactions": 73
@@ -558,20 +572,6 @@
           "saved": 0,
           "shares": 3,
           "total_interactions": 14
-        },
-        {
-          "id": "17953804530315949",
-          "data": "2026-10-21T12:51:10+0000",
-          "tipo": "FEED",
-          "link": "https://www.instagram.com/p/DewcvI2nA8C/",
-          "legenda": "Conhecer os exames também é uma forma de prevenção! 🩷",
-          "curtidas": 5,
-          "comentarios": 0,
-          "reach": 209,
-          "views": 402,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 5
         }
       ]
     }

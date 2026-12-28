@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-28T09:10:56.834Z",
+  "gerado_em": "2026-12-28T13:28:21.426Z",
   "ga4": {
     "periodo": {
       "inicio": "2026-11-30",
@@ -940,8 +940,8 @@
   },
   "indexacao": {
     "total": 62,
-    "indexadas": 62,
-    "sem_resposta": 0,
+    "indexadas": 61,
+    "sem_resposta": 1,
     "fora": []
   },
   "sitemaps": [
@@ -959,15 +959,15 @@
     {
       "url": "https://unodiagnostico.com/",
       "medicoes": 3,
-      "nota": 92,
-      "lcp_ms": 3032,
+      "nota": 90,
+      "lcp_ms": 3034,
       "cls": 0.0006975950613236139
     },
     {
       "url": "https://unodiagnostico.com/mamografia/",
       "medicoes": 3,
-      "nota": 92,
-      "lcp_ms": 2958,
+      "nota": 88,
+      "lcp_ms": 3216,
       "cls": 0.0006975950613236139
     }
   ]
