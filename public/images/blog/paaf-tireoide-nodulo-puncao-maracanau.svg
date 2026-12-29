@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#003f6b"/>
+      <stop offset="60%" stop-color="#005a87"/>
+      <stop offset="100%" stop-color="#007ab5"/>
+    </linearGradient>
+    <clipPath id="tela"><rect x="462" y="92" width="256" height="176" rx="8"/></clipPath>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg)"/>
+  <circle cx="720" cy="50" r="120" fill="#007ab5" opacity="0.3"/>
+  <circle cx="60" cy="360" r="110" fill="#abce5f" opacity="0.1"/>
+
+  <!-- Pescoco e ombros -->
+  <path d="M155 0 L155 185 Q155 235 95 255 Q45 272 35 330 L35 400 L405 400 L405 330 Q395 272 345 255 Q285 235 285 185 L285 0 Z" fill="#e6f4ff" opacity="0.2"/>
+  <!-- Traqueia -->
+  <rect x="204" y="95" width="32" height="215" rx="14" fill="#e6f4ff" opacity="0.4"/>
+  <g stroke="#005a87" stroke-width="4" opacity="0.45">
+    <path d="M206 115H234M206 133H234M206 151H234M206 260H234M206 278H234M206 296H234"/>
+  </g>
+  <!-- Tireoide -->
+  <path d="M220 192 C208 192 204 178 198 158 C190 134 166 136 158 164 C150 194 158 238 178 246 C196 252 204 226 220 224 C236 226 244 252 262 246 C282 238 290 194 282 164 C274 136 250 134 242 158 C236 178 232 192 220 192 Z" fill="#abce5f" stroke="#ffffff" stroke-width="3"/>
+  <!-- Nodulo -->
+  <circle cx="262" cy="196" r="15" fill="#ffd166" stroke="#ffffff" stroke-width="2.5"/>
+  <!-- Seringa com agulha fina apontada para o nodulo -->
+  <g transform="translate(262 196) rotate(-32)">
+    <rect x="0" y="-1.5" width="72" height="3" fill="#ffffff"/>
+    <path d="M72 -5 L84 -9 V9 L72 5 Z" fill="#abce5f"/>
+    <rect x="84" y="-12" width="72" height="24" rx="4" fill="#ffffff"/>
+    <rect x="89" y="-7" width="26" height="14" rx="2" fill="#ffd166"/>
+    <rect x="115" y="-8" width="5" height="16" fill="#005a87"/>
+    <rect x="120" y="-2.5" width="54" height="5" fill="#c9dfec"/>
+    <rect x="153" y="-19" width="5" height="38" rx="2" fill="#ffffff"/>
+    <rect x="172" y="-14" width="6" height="28" rx="3" fill="#ffffff"/>
+  </g>
+
+  <!-- Monitor de ultrassom -->
+  <rect x="450" y="80" width="280" height="200" rx="14" fill="#ffffff"/>
+  <rect x="462" y="92" width="256" height="176" rx="8" fill="#0a1d2e"/>
+  <g clip-path="url(#tela)">
+    <path d="M540 92 H640 L712 268 H468 Z" fill="#4d7690" opacity="0.55"/>
+    <path d="M530 118 Q590 128 650 118 M518 146 Q590 158 662 146 M494 236 Q590 252 686 236" fill="none" stroke="#c9dfec" stroke-width="3" opacity="0.45"/>
+    <ellipse cx="586" cy="196" rx="38" ry="28" fill="#0a1d2e" stroke="#ffd166" stroke-width="3"/>
+    <path d="M706 116 L592 192" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <rect x="575" y="280" width="30" height="26" fill="#c9dfec"/>
+  <rect x="535" y="304" width="110" height="10" rx="5" fill="#ffffff"/>
+
+  <!-- Lamina com celulas -->
+  <g transform="translate(665 326)">
+    <rect x="0" y="0" width="104" height="36" rx="5" fill="#e6f4ff"/>
+    <rect x="0" y="0" width="24" height="36" rx="5" fill="#abce5f"/>
+    <g fill="#ffd166" stroke="#e09a2f" stroke-width="1.5">
+      <circle cx="46" cy="14" r="6"/><circle cx="59" cy="23" r="6"/><circle cx="73" cy="13" r="6"/><circle cx="87" cy="23" r="6"/>
+    </g>
+  </g>
+</svg>
