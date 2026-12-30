@@ -238,6 +238,8 @@ As landing pages ficam em URLs tipo `unodiagnostico.com/<slug>` e são 100% gera
      `price_items` (opcional) lista os produtos do feed que valem para a página.
    - `sticky_cta` (opcional): texto do botão fixo do celular. O padrão é "Agendar <exam_short>
      pelo WhatsApp"; acima de 38 caracteres ele não cabe em tela de 360 px (o build avisa).
+   - `accepts_insurance: false` (opcional): exame só particular. Tira os logos de convênio e troca
+     título e texto da seção de pagamento. Hoje só a ressonância usa (regra 14).
    - `doctors_subtitle` (opcional): frase abaixo de "Corpo clínico especializado". O padrão diz
      que os exames são laudados por médicos radiologistas; página de exame feito por outro
      médico troca a frase. Hoje só o ecocardiograma usa.
@@ -357,6 +359,8 @@ Abre em http://localhost:3000
       2 horas. (Biópsias: prazo não confirmado; o site não cita.)
     - **Mamografia:** segunda a sexta, 8h às 18h, e sábado, 8h às 12h. A clínica abre todos os
       dias, das 7h às 22h.
+    - **Ressonância não tem convênio** (30/12/2026): só particular. Não citar convênio em texto de
+      ressonância.
     - **Convênios:** LivSaúde, Unimed, CAMED, FUSEx e ISSEC. **Parcerias:** Cartão de Todos e AmorSaúde.
     - **Não faz endoscopia nem eletroneuromiografia.** Não citar esses exames em texto novo, para
       o site não aparecer nessas buscas.

@@ -1090,8 +1090,10 @@ function buildLandingPage(lp) {
   }).join('\n        ');
 
   // Insurance (reuse)
+  // "accepts_insurance": false no JSON da landing = exame so particular (sem logos de convenio)
+  var lpHasInsurance = lp.accepts_insurance !== false;
   var lpInsuranceHTML = '';
-  insurance.partners.forEach(function (p) {
+  (lpHasInsurance ? insurance.partners : []).forEach(function (p) {
     lpInsuranceHTML += '<div class="lp-insurance-logo">' +
       pictureTag('/' + p.logo, 'Convênio ' + escapeHTML(p.name), 'loading="lazy"') +
       '</div>';
@@ -1264,6 +1266,9 @@ function buildLandingPage(lp) {
     '{{PREPARATION_NOTE}}': lp.preparation.note || '',
     '{{FAQ_HTML}}': faqHTML,
     '{{REVIEWS_HTML}}': lpReviewsHTML,
+    '{{INSURANCE_TITLE}}': lpHasInsurance ? 'Convênios e formas de pagamento' : 'Formas de pagamento',
+    '{{INSURANCE_SUBTITLE}}': (lpHasInsurance ? 'Aceitamos os principais convênios e atendimento particular via' : 'Atendimento particular via') +
+      ' PIX, cartão de crédito (parcelado), débito e dinheiro.',
     '{{INSURANCE_HTML}}': lpInsuranceHTML,
     '{{DOCTORS_HTML}}': lpDoctorsHTML,
     '{{DOCTORS_SUBTITLE}}': escapeHTML(lp.doctors_subtitle || 'Todos os exames são laudados por médicos radiologistas com título de especialista.'),

@@ -2,6 +2,7 @@
   "slug": "ressonancia-magnetica",
   "exam_name": "Ressonância Magnética",
   "exam_short": "Ressonância",
+  "accepts_insurance": false,
   "seo": {
     "title": "Ressonância Magnética em Maracanaú | Uno Diagnóstico",
     "description": "Ressonância magnética em Maracanaú: crânio, coluna, joelho, ombro e pelve, em alta definição e sem radiação. Particular {{PRICE_FROM}}.",
@@ -21,7 +22,7 @@
       "Aqui em Maracanaú, sem ir a Fortaleza",
       "Exame sem radiação ionizante",
       "Laudo por médico radiologista",
-      "Convênios e atendimento particular"
+      "PIX, cartão, débito e dinheiro"
     ]
   },
   "about": {
@@ -86,8 +87,8 @@
         "text": "Recepção confortável e equipe treinada para acompanhar pacientes com ansiedade ou claustrofobia durante todo o exame."
       },
       {
-        "title": "Convênios + particular",
-        "text": "Atendemos convênios e também particular, com PIX, cartão de crédito (com parcelamento), débito e dinheiro."
+        "title": "Atendimento particular",
+        "text": "A ressonância é feita apenas no particular, com PIX, cartão de crédito (com parcelamento), débito e dinheiro."
       }
     ]
   },
@@ -111,7 +112,7 @@
       {
         "number": "1",
         "title": "Agende pelo WhatsApp",
-        "text": "Envie o pedido médico pelo WhatsApp. Nossa equipe verifica o convênio ou o valor particular e retorna com os horários disponíveis."
+        "text": "Envie o pedido médico pelo WhatsApp. Nossa equipe informa o valor particular e retorna com os horários disponíveis."
       },
       {
         "number": "2",
@@ -177,7 +178,7 @@
     },
     {
       "question": "Vocês aceitam convênio para ressonância?",
-      "answer": "Atendemos convênios e também particular. A cobertura varia conforme o plano e o tipo de exame solicitado, e muitos convênios exigem autorização prévia. Envie o pedido médico e a carteirinha pelo WhatsApp que verificamos a cobertura para você."
+      "answer": "No momento, não. A ressonância magnética da Uno Diagnóstico é feita apenas no atendimento particular: {{PRICE_FROM}}. Aceitamos PIX, cartão de crédito com parcelamento, débito e dinheiro."
     },
     {
       "question": "Preciso de pedido médico para fazer ressonância?",
